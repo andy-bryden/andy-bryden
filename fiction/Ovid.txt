@@ -268,7 +268,7 @@ PETRONIUS
 Then Intercisa broke. A thousand Syrian horse-archers from Emesa—Alexander's own countryman, his family built their temples. The minute the vicus heard what happened on the Rhine, the veterans rioted, dragged our tax collectors through the streets, burned the requisition rolls, and stoned the escort back onto the road. They'd closed their gates up on the loess bluffs and declared not a single modius of wheat was moving off their cliffs to feed Alexander's killers! And since the highway runs straight beneath their towers, any wagon column trying to slip past would've been shot to pieces—right after the Classis Pannonica lost two grain barges near Lussonium with their crews picked off from the reeds!
 
 VALENS
-And they hadn't stay upriver, either. By midsummer they'd worked straight past Lugio, Altinum, and Teutoburgium, cutting courier relays and burning watchtowers, then east past Cornacum and Acumincum right up to the Moesian border—and three weeks before that council, they even hit Sirmium itself! Butchered a harvest convoy outside the city gates, burned the tax mansio to the stones with every district roll inside, and left the municipal magistrates barricaded behind their walls swearing the horrea were bare!
+And they hadn't stayed upriver, either. By midsummer they'd worked straight past Lugio, Altinum, and Teutoburgium, cutting courier relays and burning watchtowers, then east past Cornacum and Acumincum right up to the Moesian border—and three weeks before that council, they even hit Sirmium itself! Butchered a harvest convoy outside the city gates, burned the tax mansio to the stones with every district roll inside, and left the municipal magistrates barricaded behind their walls swearing the horrea were bare!
 
 MARCIANUS 
 For ten blessed days we actually fooled ourselves into thinking they'd crossed the Sava past Singidunum into Moesia—Moesia Superior certainly believed it, locking its own river booms and granaries. Then, four days before Maximinus's dispatch hit my desk, fresh riders stumbled in from upstream.
@@ -407,8 +407,8 @@ There were two cavalrymen riding twenty paces ahead of the lead oxen, two more b
 TIGRATAVA 
 The fool was letting them walk so close to the outer drainage ditch that it would have been impolite not to make him aware of the danger.
 
-TIGRATAVA 
-Didn't even need to kill the beasts—just give one of them a little prod with a trilobate! I loosed first, slicing a heavy trilobate shaft neatly across the upper flank of the lead inside ox, just deep enough to burn. That brute bellowed, threw its whole weight sideways, shoving his yoke-mate straight off the track! Over went four tons of wagon onto its side in the ditch, splitting sacks of wheat right across the mud!
+TARAN 
+Didn't even need to kill the beasts—just give one of them a little prod with a trilobate! Tigratavā loosed first, slicing a heavy trilobate shaft neatly across the upper flank of the lead inside ox, just deep enough to burn. That brute bellowed, threw its whole weight sideways, shoving his yoke-mate straight off the track! Over went four tons of wagon onto its side in the ditch, splitting sacks of wheat right across the mud!
 
 TIGRATAVA
 And before the second carter could haul his team up, you lodged a nasty big broadhead high in the shoulder of his inside ox.
@@ -447,7 +447,7 @@ Oh, okay. Fair enough.
 I guess we're probably going to be talking about the end of the day.
 
 GAVIUS 
-Well that would the most sensible. Not much happened for us earlier in the day.
+Well that would be the most sensible. Not much happened for us earlier in the day.
 
 LUCIANUS 
 True, but by dusk, the chisels out in the forum had finally gone quiet, and that ghastly white limestone dust was getting into everything. We were parked up in the basilica under two oil lamps, logging the first day's grain tallies and waiting for the horn from the Porta Occidentalis to announce Sabinus's first five wagons rolling in from the Antonii estates.
@@ -531,7 +531,7 @@ He wasn't going to reach them.
 TOVE
 (Chuckle)
 Exactly. Tacita, here, pulls this nasty little Roman plumbata out of her saddle pouch—just for the horse, mind—no point killing the fellow when leaving him alive to limp home holding Roman iron would do twice the damage!
-Then she vanishes down into the willows by the ford, waits till the bay clears the water, and then burys that dart deep in its shoulder.
+Then she vanishes down into the willows by the ford, waits till the bay clears the water, and then buries that dart deep in its shoulder.
 
 TIGRATAVA 
 That poor beast just folded onto its nose mid-stride and flung the man clean over its ears!
@@ -1516,7 +1516,7 @@ Forty-two thousand modii of wheat in the Sirmium horrea is what I told you, Augu
 
 MAXIMINUS
 (raging)
-Six hundred thousand modii of wheat. Two hundred thousand of barley. Three thousand remounts. That was the order out of Moguntiacum before the equinox. Behind me on that Savaria road—two days back in your mud—forty thousand armed men were coming. Rhine veterans, Britons, Germans, and Moors. They had cut Severus Alexander's throat in his tent because he left them on half-rations of rotting barley while trying to buy off Germanic tribes with silver. I had doubled their pay, and I had promised them full bellies, dry roofs, and sixty days of wheat waiting on the Sava before frost locked the roads. So I grabbed a fistful of you disgustingly clean, gilded scale and wool cloak, and hauled you straight up onto your toes until your boots slid in the slush.
+Six hundred thousand modii of wheat. Two hundred thousand of barley. Three thousand remounts. That was the order out of Moguntiacum before the equinox. Behind me on that Savaria road—two days back in your mud—forty thousand armed men were coming. Rhine veterans, Britons, Germans, and Moors. They had cut Severus Alexander's throat in his tent because he left them on half-rations of rotting barley while trying to buy off Germanic tribes with silver. I had doubled their pay, and I had promised them full bellies, dry roofs, and sixty days of wheat waiting on the Sava before frost locked the roads. So I grabbed a fistful of your disgustingly clean, gilded scale and wool cloak, and hauled you straight up onto your toes until your boots slid in the slush.
 
 You didn't seem to comprehend that forty-two thousand modii wouldn't feed that army for four days. And when forty thousand hungry soldiers marched into Sirmium and found bare stone floors, they were not going to stop to read whose seal sat on which travel warrant. They were going to tear the city down brick by brick—and then they would come looking for my throat.
 
@@ -1766,71 +1766,139 @@ TOVE
 (Shrugging, sitting back down)
 Can't say I blame him—between us and a dead Roman poet, he earned it. Come on, sit back down. If he isn't coming back, we'll just tell the last bit ourselves.
 
-TOVE
-Right then. Spring, two seventy-one AD. Thirty-eight years after Byzantium—and wouldn't you know it, we're right back under an overhang above Lederata with me kneeling over a dented bronze kettle of salt pork and dried peas.
+THILDA
+(Gathering the sheets off the desk, squinting)
+Hold on. There's another page tucked under the Historical Note.
+
+TIGRATAVA
+Let me look. Epilogue — The Last Crossing. Spring, two seventy-one AD.
+
+TORIA
+Thirty-eight years later?! Hey! Narrator! You missed a bit!
 
 THANA
-(Smirking)
+He's long gone. Coat's off the hook, and he's probably halfway down a flagon of sour wine by now.
+
+TOVE
+(Shrugging, sitting back down)
+Can't say I blame him—between us and a dead Roman poet, he earned it. Come on, sit back down. If he isn't coming back, we'll just tell the last bit ourselves.
+
+TOVE
+Right then. Spring, two seventy-one AD. Thirty-eight years after Byzantium.
+
+(Mimicking an aged voice)
+and wouldn't you know it, we're right back under an overhang above Lederata with me kneeling over a dented bronze kettle of salt pork and dried peas.
+
+THANA
+(Smirking, mimicking an aged voice)
 And your left knee popping loud enough to startle the horses! You sounded like an ox-cart breaking an axle.
 
 TOVE
+(Mimicking an aged voice)
 Keep talking, Greek. Wait till the river damp gets into your knuckles—you won't be doing arithmetica on your fingers so fast then!
 
 TIGRATAVA
+(Mimicking an aged voice)
 Thilda and I weren't paying much attention to your knees anyway. We were flat on our bellies behind the hazel stems watching the road dropping down from Tibiscum—choked from ditch to ditch.
 
 THILDA
+(Mimicking an aged voice)
 Not an army marching out to fight, either. No outriders on the ridges, no cavalry screens—just miles of heavy freight wagons piled with archive chests, temple silver, and bronze statues lashed under canvas, crawling south behind weary cohorts with their standards cased.
 
 TIGRATAVA
+(Mimicking an aged voice)
 And trailing right behind the main column was one flat-bed cart carrying the provincial land office's iron tools—bundles of oak boundary stakes, coiled bronze measuring chains, and a wooden groma sighting cross bound tight beneath grey canvas, hauled off like unwanted rubbish.
 
 THILDA
+(Mimicking an aged voice)
 Down on the flats, half a dozen wide barges and a swaying pontoon bridge were groaning under the baggage train of Legio Thirteen Gemina out of Apulum—men, mules, and carts crowding steadily across onto the Moesian bank. They'd stripped every stone fort from the Mureș down to the gorge.
 
 TORIA
-(Grinning widely)
+(Grinning widely, mimicking an aged voice)
 What a sight! Shouting centurions shoving a stalled scribe's cart down onto the pontoon ramp! No burning roofs, no arrows in the ditches, no horse-lines cut—Rome was just packing up its inkpots and walking out the door!
 
 TARAN
-(Sighing fondly, nostalgic)
+(Sighing fondly, mimicking an aged voice)
 Two hundred and forty paces from that brush line to the stern of the last barge, with a steady wind out of the north. I still reckon I could've dropped a broadhead straight into that iron brazier by the steering sweep—spilled hot coals right down the tribune's neck, just for old times' sake.
 
 TORIA
+(Mimicking an aged voice)
 You should have done it. You hadn't hit a brazier since Dalkingen!
 
 TOVE
-(Laughing)
+(Laughing, mimicking an aged voice)
 They were already sweating hard enough hauling thirty years of tax rolls across wet planks. Besides, the last time you two went looking for trouble on a road, I had to spend six weeks sewing Toria's arm back together!
 
 TORIA
+(Mimicking an aged voice)
 Hey, I healed clean, didn't I? Anyway, I wasn't missing the first bowl of peas over an argument.
 
 THANA
-(Quietly amazed, wry)
+(Quietly amazed, mimicking an aged voice)
 Thirty-eight years. From the day we scaled the wall at Byzantium to the last legionary boot leaving Dacia. Not bad at all for eight women with no supply train and nobody to write our dispatches.
 
 TOVE
-(Roaring with laughter)
+(Roaring with laughter, mimicking an aged voice)
 Thirty-eight years! Nearly knocked Taran straight into the coals clapping her on the back—and all of Rome still thought fifty renegade horsemen and a seven-foot reaper giantess chased them off the Rhine!
 
 TARAN
-(Grinning)
+(Grinning, mimicking an aged voice)
 Don't forget the blue banshee! Though the woad looks a bit different over wrinkles!
 
 THILDA
+(Mimicking an aged voice)
 Down below, the last baggage wagon rolled clear of the northern gravel. A bugle sounded three thin little notes from the Moesian shore, and the rear-guard began unshackling the pontoons to swing them adrift—leaving the whole road north to Tibiscum, Sarmizegetusa, and the Mureș empty and unbroken.
 
 TORIA
+(Mimicking an aged voice)
 And sitting on that last ferry pushing out into the brown current were Rome's groma and boundary chains, leaving the northern bank for good. I walked up behind Tiata and reminded her softly what she told us back in that first snow—that we'd make sure those boundary stones stayed right where they were.
 
 TIATA
-(Quiet, steady, complete calm)
+(Softly, mimicking an aged voice)
 And that's just what we did.
 
 TACITA
-(Soft, dry chuckle)
+(Soft, dry chuckle, mimicking an aged voice)
 Took them long enough.
 
 TOVE
+(Warmly, mimicking an aged voice)
 Sitting around those low coals, we were eight grey-haired ghosts clinking wooden bowls together—and laughing straight into the open Dacian wind.
+
+<pause>
+
+TORIA
+(Dropping the aged voice, bursting into delighted laughter)
+Oh, bravo! Did you hear Tove?! That creaky little croak on river damp in your knuckles—you sounded just like a cosy northern Mormor scolding her grandkids!
+
+TOVE
+(Beaming, back in her normal voice)
+Why, thank you! I thought my Mormor voice had real warmth to it! Though Taran's rusty old crow wasn't bad either—now that was a proper Scottish Granny!
+
+TARAN
+(Grinning, back in her normal voice)
+Aye, plain Granny! Always plain with me, no fancy title tacked onto the front of it! Still, did you catch my wobble on two hundred and forty paces? Pure theatrical craft! And Thilda's weathered rumble on Apulum—a true Germanic Oma!
+
+THILDA
+(Chuckling warmly)
+I just lowered my shoulders and let the frost do the work. Tigratavā was the convincing one, though. Smooth as river ice, like a proper steppe Bibi with forty extra years behind her.
+
+TIGRATAVA
+(Dryly amused)
+Not hard to sound like an old Bibi after four books riding behind Abuela Toria's complaints. Ages a woman naturally.
+
+TORIA
+(Mock outraged, then grinning)
+Hey! At least my Abuela has fire in her! Look at Thana—she barely even had to change hers, she already sounded like a sour old Greek Yah-yah back in Byzantium!
+
+THANA
+(Dryly)
+So very charming, Abuela. Though I will admit, our Bunica Tiata sounded genuinely majestic there at the end—properly venerable.
+
+TIATA
+(Smiling warmly)
+Careful calling a Dacian majestic, Yah-yah. Still, I think our Roman Nonna over there wins the prize. That little weathered rasp on took them long enough might be the finest granny voice in the room.
+
+TACITA
+(Completely deadpan)
+Wait thirty-eight years. You'll see what Nonna can still do.
