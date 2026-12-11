@@ -1732,6 +1732,7 @@ A strix?! Don't threaten me with my own Fasti, you barbarian—
 
 TARAN
 (A sharp, blood-curdling screech)
+Aaaaaaaaaaaaaaaaaaaaargh!
 
 OVID
 (Shrieking, ducking wildly)
@@ -1766,117 +1767,100 @@ TOVE
 (Shrugging, sitting back down)
 Can't say I blame him—between us and a dead Roman poet, he earned it. Come on, sit back down. If he isn't coming back, we'll just tell the last bit ourselves.
 
-THILDA
-(Gathering the sheets off the desk, squinting)
-Hold on. There's another page tucked under the Historical Note.
-
-TIGRATAVA
-Let me look. Epilogue — The Last Crossing. Spring, two seventy-one AD.
-
-TORIA
-Thirty-eight years later?! Hey! Narrator! You missed a bit!
-
-THANA
-He's long gone. Coat's off the hook, and he's probably halfway down a flagon of sour wine by now.
-
-TOVE
-(Shrugging, sitting back down)
-Can't say I blame him—between us and a dead Roman poet, he earned it. Come on, sit back down. If he isn't coming back, we'll just tell the last bit ourselves.
-
 TOVE
 Right then. Spring, two seventy-one AD. Thirty-eight years after Byzantium.
 
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 and wouldn't you know it, we're right back under an overhang above Lederata with me kneeling over a dented bronze kettle of salt pork and dried peas.
 
 THANA
-(Smirking, mimicking an aged voice)
+(Smirking, Mimicking a very old lady voice)
 And your left knee popping loud enough to startle the horses! You sounded like an ox-cart breaking an axle.
 
 TOVE
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 Keep talking, Greek. Wait till the river damp gets into your knuckles—you won't be doing arithmetica on your fingers so fast then!
 
 TIGRATAVA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 Thilda and I weren't paying much attention to your knees anyway. We were flat on our bellies behind the hazel stems watching the road dropping down from Tibiscum—choked from ditch to ditch.
 
 THILDA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 Not an army marching out to fight, either. No outriders on the ridges, no cavalry screens—just miles of heavy freight wagons piled with archive chests, temple silver, and bronze statues lashed under canvas, crawling south behind weary cohorts with their standards cased.
 
 TIGRATAVA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 And trailing right behind the main column was one flat-bed cart carrying the provincial land office's iron tools—bundles of oak boundary stakes, coiled bronze measuring chains, and a wooden groma sighting cross bound tight beneath grey canvas, hauled off like unwanted rubbish.
 
 THILDA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 Down on the flats, half a dozen wide barges and a swaying pontoon bridge were groaning under the baggage train of Legio Thirteen Gemina out of Apulum—men, mules, and carts crowding steadily across onto the Moesian bank. They'd stripped every stone fort from the Mureș down to the gorge.
 
 TORIA
-(Grinning widely, mimicking an aged voice)
+(Grinning widely, Mimicking a very old lady voice)
 What a sight! Shouting centurions shoving a stalled scribe's cart down onto the pontoon ramp! No burning roofs, no arrows in the ditches, no horse-lines cut—Rome was just packing up its inkpots and walking out the door!
 
 TARAN
-(Sighing fondly, mimicking an aged voice)
+(Sighing fondly, Mimicking a very old lady voice)
 Two hundred and forty paces from that brush line to the stern of the last barge, with a steady wind out of the north. I still reckon I could've dropped a broadhead straight into that iron brazier by the steering sweep—spilled hot coals right down the tribune's neck, just for old times' sake.
 
 TORIA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 You should have done it. You hadn't hit a brazier since Dalkingen!
 
 TOVE
-(Laughing, mimicking an aged voice)
+(Laughing, Mimicking a very old lady voice)
 They were already sweating hard enough hauling thirty years of tax rolls across wet planks. Besides, the last time you two went looking for trouble on a road, I had to spend six weeks sewing Toria's arm back together!
 
 TORIA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 Hey, I healed clean, didn't I? Anyway, I wasn't missing the first bowl of peas over an argument.
 
 THANA
-(Quietly amazed, mimicking an aged voice)
+(Quietly amazed, Mimicking a very old lady voice)
 Thirty-eight years. From the day we scaled the wall at Byzantium to the last legionary boot leaving Dacia. Not bad at all for eight women with no supply train and nobody to write our dispatches.
 
 TOVE
-(Roaring with laughter, mimicking an aged voice)
+(Roaring with laughter, Mimicking a very old lady voice)
 Thirty-eight years! Nearly knocked Taran straight into the coals clapping her on the back—and all of Rome still thought fifty renegade horsemen and a seven-foot reaper giantess chased them off the Rhine!
 
 TARAN
-(Grinning, mimicking an aged voice)
+(Grinning, Mimicking a very old lady voice)
 Don't forget the blue banshee! Though the woad looks a bit different over wrinkles!
 
 THILDA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 Down below, the last baggage wagon rolled clear of the northern gravel. A bugle sounded three thin little notes from the Moesian shore, and the rear-guard began unshackling the pontoons to swing them adrift—leaving the whole road north to Tibiscum, Sarmizegetusa, and the Mureș empty and unbroken.
 
 TORIA
-(Mimicking an aged voice)
+(Mimicking a very old lady voice)
 And sitting on that last ferry pushing out into the brown current were Rome's groma and boundary chains, leaving the northern bank for good. I walked up behind Tiata and reminded her softly what she told us back in that first snow—that we'd make sure those boundary stones stayed right where they were.
 
 TIATA
-(Softly, mimicking an aged voice)
+(Softly, Mimicking a very old lady voice)
 And that's just what we did.
 
 TACITA
-(Soft, dry chuckle, mimicking an aged voice)
+(Soft, dry chuckle, Mimicking a very old lady voice)
 Took them long enough.
 
 TOVE
-(Warmly, mimicking an aged voice)
+(Warmly, Mimicking a very old lady voice)
 Sitting around those low coals, we were eight grey-haired ghosts clinking wooden bowls together—and laughing straight into the open Dacian wind.
 
 <pause>
 
 TORIA
-(Dropping the aged voice, bursting into delighted laughter)
+(bursting into delighted laughter)
 Oh, bravo! Did you hear Tove?! That creaky little croak on river damp in your knuckles—you sounded just like a cosy northern Mormor scolding her grandkids!
 
 TOVE
-(Beaming, back in her normal voice)
+(Beaming)
 Why, thank you! I thought my Mormor voice had real warmth to it! Though Taran's rusty old crow wasn't bad either—now that was a proper Scottish Granny!
 
 TARAN
-(Grinning, back in her normal voice)
+(Grinning)
 Aye, plain Granny! Always plain with me, no fancy title tacked onto the front of it! Still, did you catch my wobble on two hundred and forty paces? Pure theatrical craft! And Thilda's weathered rumble on Apulum—a true Germanic Oma!
 
 THILDA
@@ -1889,7 +1873,7 @@ Not hard to sound like an old Bibi after four books riding behind Abuela Toria's
 
 TORIA
 (Mock outraged, then grinning)
-Hey! At least my Abuela has fire in her! Look at Thana—she barely even had to change hers, she already sounded like a sour old Greek Yah-yah back in Byzantium!
+Hey! At least my Abuela has fire in her! Look at Thana—she barely even had to change hers, she already sounded like a sour old Greek Yahyah back in Byzantium!
 
 THANA
 (Dryly)
@@ -1897,7 +1881,7 @@ So very charming, Abuela. Though I will admit, our Bunica Tiata sounded genuinel
 
 TIATA
 (Smiling warmly)
-Careful calling a Dacian majestic, Yah-yah. Still, I think our Roman Nonna over there wins the prize. That little weathered rasp on took them long enough might be the finest granny voice in the room.
+Careful calling a Dacian majestic, Yahyah. Still, I think our Roman Nonna over there wins the prize. That little weathered rasp on took them long enough might be the finest granny voice in the room.
 
 TACITA
 (Completely deadpan)
