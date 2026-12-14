@@ -1,194 +1,4 @@
 NARRATOR
-I speak with the voice of Iapetus
-Narrator. Scottish accent
-
-THANA
-I speak with the voice of Capella
-Thana. Staccato Koine Greek accented English. A thick, rhythmic cadence with sharp, elongated vowels and a hard, dental-stopped pronunciation of consonants. Sardonic personality, cynical, calculating, smug, and coldly precise
-
-TORIA
-I speak with the voice of Aoede
-Toria. Rapid Iberian Spanish accented English. A high-velocity, syllable-timed cadence marked by crisp, rolled 'r's and sharp, dentalized 't' and 'd' sounds. Fierce, impatient personality, fiery, rapid, aggressive, and fiercely spontaneous
-
-TACITA
-I speak with the voice of Leda
-Tacita. Strong Roman Italian accented English. A rhythmic, vowel-heavy cadence marked by trilled "r" sounds, explosive consonants, and extra vowels attached to the ends of words. Quiet, hoarse, rasping voice, low, chillingly calm, raspy, and hushed with disciplined economy
-
-TIGRATAVA
-I speak with the voice of Zephyr
-Tigratavā. Breathy Sarmatian accented English. A guttural, ancient Iranian cadence layered with sharp, archaic Eurasian consonants and a rhythmic, nomadic lilt. Patient, watchful personality, cool, unhurried, laconic, and razor-sharp
-
-TIATA
-I speak with the voice of Kore
-Tiata. Paletal Balkan Dacian  accented English. A deeply resonant, rhythmically abrupt speech style marked by sharply rolled Rs, clipped vowels, and heavily hardened consonant sounds. Dominant, decisive personality, grounded, authoritative, mature, and naturally commanding
-
-TOVE
-I speak with the voice of Vega
-Tove. Melodic Swedish accented English. A sing-song, lilting cadence with soft, breathy consonants and rhythmic, bouncing vowels. Happy, jovial personality, robust, hearty, warm, and mockingly confident
-
-THILDA
-I speak with the voice of Polaris
-Thilda. Thick, guttural Alemannic German accented English. A heavy, throaty Germanic accent marked by raspy, friction-heavy consonants and deeply resonant vowels. Solid, steady personality, weathered, rugged, direct, and frontier-hardened
-
-TARAN
-I speak with the voice of Achernar
-Taran. Heavily Rhotic Doric Scottish accented English. A heavily rhotic dialect, with a strong, percussive phonetic quality, and a pronounced alveolar tap. Excitable, outspoken personality, fierce, intense, proud, and simmering with suppressed fury
-
-AULUS
-I speak with the voice of Achird
-Aulus. Young Italian-Roman fort decurion accent, brisk, earnest, alert, and respectful
-
-VETTULENUS
-I speak with the voice of Iapetus
-Vettulenus. Weathered Maritime-Alpine Roman auxiliary decurion accent, gravelly, cynical, unhurried, and flat with twenty years of camp routine
-
-BARGEE
-I speak with the voice of Charon
-Bargee. Coarse Upper-Danube Pannonian riverman accent, loud, superstitious, boisterous, and insistent
-
-RIVERMAN
-I speak with the voice of Fenrir
-Riverman. Rough Raetian river-pilot accent, sharp, agitated, projecting, and superstitious
-
-TEAMSTER
-I speak with the voice of Orus
-Teamster. Gruff Illyrian wagon-teamster accent, gravelly, nervous, mocking, and harsh
-
-COURIER
-I speak with the voice of Puck
-Courier. Roman military courier accent, hoarse, winded, mud-spattered, and urgent
-
-CRISPUS
-I speak with the voice of Puck
-Crispus. Roman military camp clerk accent, formal, brisk, tense, and strictly procedural
-
-MARCIANUS
-I speak with the voice of Orus
-Marcianus. Consular provincial governor accent, stately, dry, strategic, and imperious
-
-VALENS
-I speak with the voice of Charon
-Valens. Provincial procurator accent, outraged, blustering, furious, and politically threatened
-
-LUCIANUS
-I speak with the voice of Fenrir
-Lucianus. Veteran Italian legionary tribune accent, scarred, clipped, cold, disciplined, and razor-sharp
-
-STAFF OFFICER
-I speak with the voice of Iapetus
-Staff Officer. Young Roman headquarters staff accent, smooth, theoretical, and deferential
-
-PETRONIUS
-I speak with the voice of Achird
-Petronius. Elderly equestrian camp prefect accent, steady, gruff, pragmatic, and measured
-
-GAVIUS
-I speak with the voice of Iapetus
-Gavius. Rough Danube-frontier Roman centurion accent, blunt, weathered, tireless, and fiercely loyal
-
-SEVERINUS
-I speak with the voice of Achird
-Severinus. Pannonian urban auxiliary decurion accent, crisp, formal, wary, and matter-of-fact
-
-PRISCUS
-I speak with the voice of Orus
-Priscus. Wealthy Sava-valley equestrian magistrate accent, patrician, smooth, dignified, and calculating
-
-MACER
-I speak with the voice of Puck
-Macer. Junior provincial colonial magistrate accent, pale, nervous, deferential, and defensive
-
-TROOPER
-I speak with the voice of Achird
-Trooper. Roman cavalry trooper accent, practical, sombre, blunt, and observant
-
-FIRST SENTRY
-I speak with the voice of Charon
-First Sentry. Weary Pannonian legionary sentry accent, low, muttering, bored, and resentful
-
-SECOND SENTRY
-I speak with the voice of Achird
-Second Sentry. Curt Roman legionary sentry accent, quiet, cautious, clipped, and disciplined
-
-SERTORIUS
-I speak with the voice of Charon
-Sertorius. Veteran Second Legion centurion accent, hoarse, gritty, waterfront-weathered, and hard-edged
-
-LEGIONARY
-I speak with the voice of Puck
-Legionary. Young Pannonian legionary recruit accent, pale, jumpy, terrified, and earnest
-
-SABINUS
-I speak with the voice of Achird
-Sabinus. Veteran legionary cavalry decurion accent, dust-choked, blunt, disgusted, and weary
-
-BITO
-I speak with the voice of Charon
-Bito. Sirmium master blacksmith accent, gruff, gravelly, proud, and irritable
-
-CELSUS
-I speak with the voice of Orus
-Celsus. Upper Rhine comitatus staff tribune accent, crisp, arrogant, harsh, and impatient
-
-GALLUS
-I speak with the voice of Charon
-Gallus. Thick-voiced Gallic-Rhine supply praepositus accent, blunt, skeptical, hoarse, and bureaucratic
-
-SMITH
-I speak with the voice of Charon
-Smith. Sirmium town blacksmith accent, low, gruff, muttering, and resentful
-
-GRAIN FACTOR
-I speak with the voice of Puck
-Grain Factor. Sirmium Greek-speaking grain merchant accent, hushed, anxious, gossipy, and nervous
-
-RHINE TROOPER
-I speak with the voice of Fenrir
-Rhine Trooper. Rough Rhine legionary cavalryman accent, grunting, blunt, impatient, and skeptical
-
-URBAN CORPORAL
-I speak with the voice of Achird
-Urban Corporal. Pannonian urban auxiliary corporal accent, bitter, muttering, and resentful
-
-CASSIUS
-I speak with the voice of Achird
-Cassius. Brigetio First Legion staff officer accent, cold, dry, calculating, and uncompromising
-
-DECURION
-I speak with the voice of Puck
-Decurion. Roman auxiliary post decurion accent, anxious, soot-stained, reporting, and defensive
-
-SCOUT
-I speak with the voice of Fenrir
-Scout. Germanic-Pannonian cavalry scout accent, brisk, weathered, factual, and direct
-
-GROOM
-I speak with the voice of Puck
-Groom. Young Pannonian auxiliary stable groom accent, sleepy, timid, startled, and hesitant
-
-STABLE-BOY
-I speak with the voice of Puck
-Stable-boy. Young Pannonian mansio stable-boy accent, sleepy, startled, and hurried
-
-GATE SENTRY
-I speak with the voice of Achird
-Gate Sentry. Second Legion fortress gate sentry accent, sharp, loyal, alert, and shocked
-
-VARRO
-I speak with the voice of Fenrir
-Varro. Rhine cavalry duplicarius accent, hoarse, wind-burned, exhausted, and blunt
-
-GATE GUARD
-I speak with the voice of Puck
-Gate Guard. Aquincum legionary gate guard accent, tight, breathless, and urgent
-
-MAXIMINUS
-I speak with the voice of Charon
-Maximinus. Massive Thracian borderlands soldier-emperor accent, thick, guttural, booming like grinding millstones, and menacing
-
-
-
-NARRATOR
 Erysichthon
 Rome devouved by its emperor
 
@@ -693,7 +503,7 @@ NARRATOR
 The city basilica stood on the northern side of the forum, its high limestone portico offering deep shade from the afternoon sun. Inside, behind a carved oak balustrade, the senior magistrates of Sirmium were gathered over municipal tax rolls and land registers.
 At their head stood Marcus Antonius Priscus, senior duovir of the colonia. He was sixty years old, a wealthy landowner whose family held thousands of jugera of arable land along the Sava, dressed in a clean, heavy linen toga with the broad purple stripe of the equestrian order. Beside him sat his colleague, Lucius Cornelius Macer, and four municipal decurions. Priscus rose and inclined his head with practiced dignity.
 
-PRISCUS
+DUOVIR PRISCUS
 (measured, dignified)
 Tribune Lucianus. The council welcomes the Second Legion. Though if Legatus Marcianus intended to clear the river reaches of brigands, we might have expected naval galleys from the fleet rather than six hundred heavy infantry to billet in our markets.
 
@@ -703,7 +513,7 @@ Lucianus stepped to the center of the flagstones, his spurs clinking softly.
 LUCIANUS
 I have not come to police your river, duovir. I have come to secure the imperial annona under consular mandate.
 
-PRISCUS
+DUOVIR PRISCUS
 (calm)
 The annona. You passed the burned mansio on the western road, Tribune. When our harvest convoy was struck and the post-house destroyed, the river pilots took fright and refused to work the reaches toward Taurunum without armed naval escorts. The provincial administration failed to provide them. Under municipal law, the council voted to suspend long-distance grain movements outside the territory to ensure the city's winter supply was not lost to bandits. Our estate holders have kept their harvests in their own granaries until security can be guaranteed on the roads.
 
@@ -715,7 +525,7 @@ MACER
 (nervous, defensive)
 Tribune, with the succession unsettled since spring, those yields remain private property until the treasury settles the municipal tariff at the harvest reconciliation--
 
-PRISCUS
+DUOVIR PRISCUS
 (quiet, steady, assured)
 Quiet, Macer. <pause> The empire has been in confusion since Alexander was killed, Tribune. If the provincial administration expects sixty thousand modii of grain moved across roads where an imperial post was fired in daylight, our landowners require formal promissory warrants stamped by the procurator, backed by provincial credit. That is the established procedure.
 
@@ -739,7 +549,7 @@ The silence in the basilica deepened until the iron chisel of a stonecutter at w
 LUCIANUS
 I am not here on a routine audit. I am here on an advance requisition to prepare this city for the Emperor's wintering. Maximinus requires six hundred thousand modii of wheat, two hundred thousand of barley, and three thousand remounts waiting in the stone horrea of this city before the first winter snow falls. If those bins are half-empty when forty thousand soldiers march across that bridge because local landowners hoarded their crop behind legal excuses, do you imagine he will consult your established procedures?
 
-PRISCUS
+DUOVIR PRISCUS
 (softly, shaken)
 <pause> He would treat the shortfall as treason.
 
@@ -749,7 +559,7 @@ He would crucify your bailiffs along the river road. He would declare your estat
 NARRATOR
 Priscus looked down at the diptych for a long moment, then looked up at Macer. The junior magistrate gave a slow, numb nod.
 
-PRISCUS
+DUOVIR PRISCUS
 What does Legatus Marcianus require?
 
 LUCIANUS
@@ -758,7 +568,7 @@ Total martial requisition. I am seizing the riverfront horrea under legionary se
 NARRATOR
 Priscus rose and bowed his head.
 
-PRISCUS
+DUOVIR PRISCUS
 The council will provide the registers.
 
 LUCIANUS
@@ -934,7 +744,7 @@ NARRATOR
 Before Gavius could answer, footsteps sounded along the outer colonnade.
 Marcus Antonius Priscus stepped between the columns into the lamplight, his junior colleague Macer a pace behind him. Priscus wore a plain dark wool mantle over his tunic instead of his magistrate's toga, though his expression carried the same measured composure he had shown at midday.
 
-PRISCUS
+DUOVIR PRISCUS
 (even, composed)
 Tribune. A farmhand from my family's western holding reached my house half an hour ago by the river path. I came to inquire after your cavalry.
 
@@ -944,7 +754,7 @@ Lucianus covered both arrowheads with the corner of a parchment sheet, keeping h
 LUCIANUS
 Two wagons ditched outside your gate, duovir. Your wheat is back inside the stone wall, and my cavalry holds the yard.
 
-PRISCUS
+DUOVIR PRISCUS
 (even, measured)
 And my bailiff informs me the oxen are bruised, an axle is strained, and the carters refuse to yoke a fresh team onto the Sava road at dawn. You assured the council this morning that the valley was quiet, Tribune. You sent thirty horsemen across the estate lanes without a single shield-wall behind them. My tenants will not haul sixty thousand modii into this city to have their teams shot out from under them in the ditches.
 
@@ -952,7 +762,7 @@ LUCIANUS
 (hard)
 They will haul it tomorrow. At first light, I am putting heavy infantry on that road.
 
-PRISCUS
+DUOVIR PRISCUS
 (smooth, polite)
 The council trusts your judgement, Tribune. We only ask that the farms be kept safe while we empty our barns for the Emperor.
 
@@ -1212,14 +1022,14 @@ SERTORIUS
 (snapping)
 Tell the Tribune.
 
-LEGIONARY
+SENTRY
 (nervous, tight)
 Third watch, sir. Just past midnight. I was pacing east from the center brazier. I heard a sharp crack under the planks--like wet rope popping--then a dull wooden thump against the fender.
 
 LUCIANUS
 And you looked over.
 
-LEGIONARY
+SENTRY
 (nervous, earnest)
 I leaned out past the merlon, sir. Held there ten breaths. All I saw was dark water under the shadow. There were no torches, no sweeps moving, nothing on the timber below. I thought a drift-log had bumped the pilings and gone on.
 
@@ -1265,14 +1075,14 @@ By the second hour of daylight, the rhythmic clink-clink-clink of iron chisels h
 Down on the stone terrace above the riverfront horrea, Marcus Antonius Priscus stood beneath the water-gate portico with Macer beside him. Behind the two magistrates, a knot of civilian boatmen and dock pilots leaned against the granary wall, staring down at empty timber pilings where the three barges had sat at dusk.
 Lucianus came up the stone steps from the river lane, mud drying grey across his greaves and tunic hem.
 
-PRISCUS
+DUOVIR PRISCUS
 (even)
 A regrettable night, Tribune.
 
 LUCIANUS
 One hull split on the bend snags. Two jammed against it. My men are pulling the dry tiers ashore now.
 
-PRISCUS
+DUOVIR PRISCUS
 (smooth, immovable)
 And the river pilots have seen the hulls from the parapet. Those were the only three flat-bottomed grain boats moored at this quay, Tribune. Even if your legionaries clear the wheat before midday, the wrecks block half the narrow channel at the shoal. No barge master in Sirmium will load his own boat or work a sweep down that reach while an unknown band can slip beneath an armed legionary wall and loose thirty-ton vessels from under your sentries' boots.
 
@@ -1280,7 +1090,7 @@ LUCIANUS
 (flatly)
 The city has local carters. And stone floors inside the horrea.
 
-PRISCUS
+DUOVIR PRISCUS
 (smooth, courteous)
 The stone floors are open to your men. But every heavy freight wagon in your park is out on the estates, Tribune. Fifteen west with your first cavalry turma, fifteen east with your second. And by your own count, four of your centuries are marching down those same roads. If you wish to haul wet wheat half a mile from a gravel spit and clear three wrecked hulls out of the channel before the grain rots, your own soldiers will have to carry it on their backs.
 
@@ -1434,7 +1244,7 @@ Sertorius acted immediately. A squad of legionaries descended on the dockside ta
 At the fourth hour past midnight, the double doors of the council room opened, and Gavius ushered in the two duoviri.
 Priscus wore a dark travelling cloak over his tunic, his grey hair uncombed, his patrician face rigid with cold fury. Macer followed a pace behind, pale and shivering in the damp night air. Behind them, two legionaries dumped four heavy wicker hampers of pine tablets and papyrus rolls onto the floor beside the map.
 
-PRISCUS
+DUOVIR PRISCUS
 (trembling with suppressed rage)
 This is an outrage against the dignity of a Roman colonia, Tribune. You surround an equestrian's home with armed soldiers in the middle of the night. You terrorize my household slaves. You seize private family registers as though I were a common provincial criminal.
 
@@ -1442,7 +1252,7 @@ LUCIANUS
 (flat, unmoved)
 An imperial courier lies in the hospital with a Roman dart in his shoulder, Priscus. Three grain barges sit split on a gravel shoal because someone untied the hawsers without touching a guard. And my armory clerk swears your urban auxiliaries drew crates of plumbatae that do not appear on the municipal rolls. <pause> You sat in that chair this morning and told me your carters wouldn't roll because the road wasn't safe. You knew my wagons were ditched before my rider cleared the gate. You have held back sixty thousand modii of wheat behind legal excuses while the Rhine army starves.
 
-PRISCUS
+DUOVIR PRISCUS
 (spitting, bitter)
 I held back the crop because the roads are infested with brigands! And instead of hunting them, you lock the magistrates of Sirmium in a cellar and ransack our desks!
 
@@ -1531,14 +1341,14 @@ Lucianus had three separate lists laid out before him, marked in red ink.
 LUCIANUS
 Item four on the imperial manifest. Two hundred pounds of refined silver plate and sixty pounds of gold coin, to be collected from this district toward the army's acclamation bonus. The town treasury contains eighteen pounds of base copper and forty silver denarii. The rest of the civic wealth sits in the temple of Jupiter Capitolinus.
 
-PRISCUS
+DUOVIR PRISCUS
 (measured)
 The temple treasury contains private deposits, Tribune. Widows' portions, trust funds for municipal orphans, and endowments left by five generations of provincial citizens to maintain the public sacrifices. Under the Flavian municipal statutes, those chests are protected from civil seizure. If you force the doors without a senatorial decree, every municipal magistrate who signs the warrant commits sacrilege under Roman law.
 
 LUCIANUS
 The Emperor's acclamation bonus is not a civil seizure. Maximinus doubled the military pay when the Rhine legions declared him Augustus. That money must be in Sirmium when the army arrives. If the imperial treasury arrives here to find copper pennies, do you think the Emperor will debate the Flavian statutes?
 
-PRISCUS
+DUOVIR PRISCUS
 The law establishes the authority of the empire, Tribune. If you set the law aside to seize temple gold, you become an armed garrison plundering an allied provincial city. The moment you take the silver by force, the town council ceases to function, the tax records lose their validity, and no estate holder in this valley will recognize an imperial debt warrant.
 
 NARRATOR
@@ -1589,7 +1399,7 @@ He turned back to Priscus.
 LUCIANUS
 You and Macer will remain in this room. You will draft letters to the estate bailiffs along the Sava, instructing them to return the herds from the marshes to the river meadows under imperial protection. If those letters are not sealed and dispatched by the sixth hour, I will declare the Antonii estates in default of the annona and dispatch infantry details to seize the cattle for slaughter.
 
-PRISCUS
+DUOVIR PRISCUS
 (thin, bitter)
 The bailiffs will not obey a letter carried by an armed legionary, Tribune. They will think it was written with a sword at my throat. Which it is.
 
@@ -2024,7 +1834,7 @@ NARRATOR
 Gavius's breath caught softly by the map, though neither he nor Sertorius moved a muscle. Lucianus stared across the table at the silver badge on Celsus's shoulder for three long heartbeats, his face draining to the colour of chalk dust. Slowly, his fingers unbuckled the brass belt-plate and laid his spatha and iron signet ring onto the ledger beside the three arrowheads.
 
 CELSUS
-Centurion Gavius. You and Sertorius answer to me from this hour. Draw six of my troopers off the market billets and saddle spares from the fabri park. Tribune Lucianus rides north to Aquincum at dawn under armed guard--and he carries my sealed accounting straight to Legatus Marcianus. <pause> Your governor can explain to the Rhine headquarters why his senior tribune turned an imperial granary into a locked cage over three dead horses and a broken rope. Take him out.
+Centurion Gavius. You and Sertorius answer to me from this hour. Draw six of my troopers off the market billets and saddle spares from the fabri park. Tribune Lucianus rides north to Aquincum at dawn under armed guard--and he carries my sealed accounting straight to Legatus Marcianus. <pause> Your governor can explain to the Rhine headquarters why his senior tribune turned an imperial granary into a locked cage over three arrows and a broken rope. Take him out.
 
 NARRATOR
 Two silver-badged troopers stepped forward, closed firm hands around Lucianus's forearms, and marched him out into the damp twilight of the basilica portico.
@@ -2046,7 +1856,7 @@ GALLUS
 (hoarse, worn)
 Forty-two thousand modii of wheat. Eighteen thousand of barley. Eleven hundred cured hams. And barely ninety horses dragged out of the Drina scrub.
 
-CASSIUS
+LUCIUS CASSIUS
 (harsh, dry)
 Six hundred thousand modii required, Praepositus. You haven't filled a tenth of the horrea, and the vanguard cohorts crossed the Drava at Poetovio six days ago.
 
@@ -2054,7 +1864,7 @@ GAVIUS
 (exhausted, bitter)
 We marched every wagon to the mud-rims for three weeks. Half our mules went lame pulling four-ton carts through October mire after the smithies stalled. The river pilots we dragged back from the lower town refuse to run barges upriver past Lugio without Classis galleys ahead of them, and Aquincum sent word yesterday that Intercisa's Syrian archers still haven't opened their gates.
 
-CASSIUS
+LUCIUS CASSIUS
 (sharply)
 And the estates?
 
@@ -2066,7 +1876,7 @@ NARRATOR
 Outside in the forum, a sharp argument flared near the fountain basin--metal striking wood, followed by the angry shouts of the newly arrived Rhine troopers shoving a crowd of townsmen back from the curia steps.
 Cassius walked to the shuttered window and cracked the timber an inch, looking down across the grey square toward the marble porch of the Temple of Jupiter Capitolinus, where two legionary sentries still stood before barred oak doors.
 
-CASSIUS
+LUCIUS CASSIUS
 (quietly)
 How much silver?
 
@@ -2077,7 +1887,7 @@ Thirty-eight pounds in the military strongbox. Half the provincial tax carts nev
 NARRATOR
 Cassius pushed the shutter shut with a solid thud and turned back to Celsus across the ink-stained table.
 
-CASSIUS
+LUCIUS CASSIUS
 (flat, cold)
 More metatores are riding in from Cibalae tonight. The Pannonian treasury auditor arrives from Savaria before the week is out, and the Emperor's Praetorian quartermasters won't be ten days behind him. They are bringing forty thousand soldiers with doubled pay due on the Kalends and empty bellies after a forced autumn march. <pause> If you intend to keep your head on your shoulders when Maximinus rides through that western gate, Celsus, you had better stop begging municipal bailiffs for grain receipts and start looking at what sits behind those temple doors.
 
@@ -2223,7 +2033,7 @@ Where did that come from?
 GAVIUS
 Over the gatehouse. Two hundred and fifty paces out, if they stood in the willow belt. Maybe more. Loosed high into the grey, straight over your pickets' heads.
 
-CASSIUS
+LUCIUS CASSIUS
 (sharply)
 Bring the box from the council desk.
 
@@ -2240,7 +2050,7 @@ GALLUS
 (whispering)
 That's Sabinus's ambush. Word for word. Iron for iron.
 
-CASSIUS
+LUCIUS CASSIUS
 (low, ugly)
 Three weeks. Three weeks you told the treasury auditor, the metatores, and half the staff from Carnuntum that there was no Limesgruppe in this valley. You called it three stray incidents. You told me Lucianus lost his nerve over farm-lane bandits and let the duoviri play him for a fool.
 
@@ -2266,7 +2076,7 @@ Along the western portico, two bakers were shouting wildly at the four legionari
 Under Lucianus, fear had lived outside the walls--in the willow creek, on the dark river quay, along the muddy estate lanes. Now an iron arrow had fallen straight out of the midday sky into the heart of a garrisoned Roman colonia, with Germanic pickets camped outside the ditch and the Emperor's advance staff standing on the stones.
 Half an hour later, the western wicket groaned open to admit the returning Germanic decurion, mud splattered to his throat and no prisoner behind him.
 
-DECURION
+GERMANIC DECURION
 (curt, breathless)
 We found where they loosed from. Inside a tight pocket of scrub two hundred and fifty paces out, tucked behind the bare willows where the grass was pressed flat. Fresh droppings, scarcely cold. Roughly eight mounts stood there watching this gate.
 
@@ -2274,7 +2084,7 @@ CELSUS
 (sharply)
 And the trail out?
 
-DECURION
+GERMANIC DECURION
 (hesitant, grim)
 Lost, Tribune. When your horn blew, the turmae hit that willow belt at a full gallop from both flanks looking for archers in the brush. Between the queued ox-carts, the metatores' horse-lines, and thirty heavy mounts churning back and forth across the meadow, there isn't an unbroken yard of grass left outside that thicket. Whatever way they rode out, our own horses trampled it clean before a man dismounted to read the mud.
 
@@ -2294,7 +2104,7 @@ High on the northern ridge. Under a limestone shelf two miles north of the easte
 NARRATOR
 For several heartbeats, nobody in the chamber spoke. Outside, rain began ticking lightly against the closed wooden shutters, while two Rhine troopers stood motionless inside the heavy oak door.
 
-CASSIUS
+LUCIUS CASSIUS
 (flat, cold)
 Packed at dawn. Dropped an iron point into the forum at midday, and vanished straight back into our own hills while we tore up the pasture looking for them. They aren't gone, Celsus. They just moved camp.
 
@@ -2455,7 +2265,7 @@ Here lay the headquarters of Legio II Adiutrix. Here stood four cohorts of his o
 Gavius dug his numb heels into the bay's flanks one final time.
 The horse broke onto the wet gravel apron before the southern portal at a stumbling, wide-legged gallop, blowing blood-flecked foam across its chest, and nearly dropped beneath him ten paces short of the oak barrier.
 
-GATE SENTRY
+GATE GUARD
 (sharp, calling out)
 Halt! Who rides--
 
@@ -2464,7 +2274,7 @@ Two legionaries in red wool cloaks dropped their spears across the gateway as Ga
 Gavius did not even try to swing his leg clear. He simply let go of the pommel and slid sideways out of the saddle. His battered knee folded instantly on the wet stone, and he would have pitched flat onto his face if the lead sentry hadn't dropped his spear and caught him hard under both arms.
 The guard stared into the filthy, frost-bitten face beneath the sodden hood, then stiffened in shock.
 
-GATE SENTRY
+GATE GUARD
 (shocked)
 By Mars--Centurion Gavius?
 
@@ -2517,7 +2327,7 @@ The chamber fell dead silent except for the steady hiss of the oil lamps.
 VARRO
 Do the arithmetic, Tribune. When we turned round above Cibalae yesterday afternoon, Gavius was already across the Drava, six or seven hours ahead of us, pulling fresh cursus mounts out of his own legion's road stations. Nobody in Pannonia rides faster than one desperate man killing relay horses ahead of pursuit. If we'd chased him all the way to Gorsium, we'd only have ruined six Rhine mounts looking at cold hoofprints.
 
-CASSIUS
+LUCIUS CASSIUS
 (softly)
 He's running straight to Marcianus.
 

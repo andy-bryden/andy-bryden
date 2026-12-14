@@ -1,181 +1,10 @@
 NARRATOR
-I speak with the voice of Iapetus
-Narrator. Scottish accent
-
-THANA
-I speak with the voice of Capella
-Thana. Staccato Koine Greek accented English. A thick, rhythmic cadence with sharp, elongated vowels and a hard, dental-stopped pronunciation of consonants. Sardonic personality, cynical, calculating, smug, and coldly precise
-
-TORIA
-I speak with the voice of Aoede
-Toria. Rapid Iberian Spanish accented English. A high-velocity, syllable-timed cadence marked by crisp, rolled 'r's and sharp, dentalized 't' and 'd' sounds. Fierce, impatient personality, fiery, rapid, aggressive, and fiercely spontaneous
-
-TACITA
-I speak with the voice of Leda
-Tacita. Strong Roman Italian accented English. A rhythmic, vowel-heavy cadence marked by trilled "r" sounds, explosive consonants, and extra vowels attached to the ends of words. Quiet, hoarse, rasping voice, low, chillingly calm, raspy, and hushed with disciplined economy
-
-TIGRATAVA
-I speak with the voice of Zephyr
-Tigratavā. Breathy Sarmatian accented English. A guttural, ancient Iranian cadence layered with sharp, archaic Eurasian consonants and a rhythmic, nomadic lilt. Patient, watchful personality, cool, unhurried, laconic, and razor-sharp
-
-TIATA
-I speak with the voice of Kore
-Tiata. Paletal Balkan Dacian  accented English. A deeply resonant, rhythmically abrupt speech style marked by sharply rolled Rs, clipped vowels, and heavily hardened consonant sounds. Dominant, decisive personality, grounded, authoritative, mature, and naturally commanding
-
-TOVE
-I speak with the voice of Vega
-Tove. Melodic Swedish accented English. A sing-song, lilting cadence with soft, breathy consonants and rhythmic, bouncing vowels. Happy, jovial personality, robust, hearty, warm, and mockingly confident
-
-THILDA
-I speak with the voice of Polaris
-Thilda. Thick, guttural Alemannic German accented English. A heavy, throaty Germanic accent marked by raspy, friction-heavy consonants and deeply resonant vowels. Solid, steady personality, weathered, rugged, direct, and frontier-hardened
-
-TARAN
-I speak with the voice of Achernar
-Taran. Heavily Rhotic Doric Scottish accented English. A heavily rhotic dialect, with a strong, percussive phonetic quality, and a pronounced alveolar tap. Excitable, outspoken personality, fierce, intense, proud, and simmering with suppressed fury
-
-GUARD
-I speak with the voice of Achird
-Guard. Roman frontier toll-guard accent, flat, indifferent, stubborn, and routine
-
-VINDEX
-I speak with the voice of Fenrir
-Vindex. Roman cavalry staff officer accent, arrogant, explosive, sharp, and snarl-laced
-
-MARCUS
-I speak with the voice of Charon
-Marcus. Veteran Roman drover accent, gruff, loud, barking, and aggressive
-
-VIBIUS
-I speak with the voice of Puck
-Vibius. Provincial Roman recruit accent, young, eager, nervous, and stammering with panic
-
-SEXTUS
-I speak with the voice of Achird
-Sextus. Young Roman cavalry recruit accent, boastful, shivering, and defensive
-
-FAUSTINIANUS
-I speak with the voice of Iapetus
-Faustinianus. Imperial freedman customs officer accent, portly, pedantic, smooth, and unravelling into hysterical wailing
-
-FLORIANUS
-I speak with the voice of Orus
-Florianus. Roman counter-scribe accent, sour, rigid, dry as parchment, and uncompromisingly bureaucratic
-
-HILARUS
-I speak with the voice of Achird
-Hilarus. Legionary clerk accent, timid, croaking, hurried, and intimidated
-
-TREBONIUS
-I speak with the voice of Orus
-Trebonius. Veteran Roman garrison prefect accent, deep, commanding, blunt, and unflinching
-
-COURIER
-I speak with the voice of Puck
-Courier. Roman military courier accent, hoarse, winded, mud-spattered, and urgent
-
-HERMIAS
-I speak with the voice of Fenrir
-Hermias. Imperial financial auditor accent, lean, skeptical, demanding, and coldly sharp
-
-LICINIUS
-I speak with the voice of Orus
-Licinius. Senior legionary staff tribune accent, authoritative, decisive, precise, and dangerously level
-
-DOMITIUS
-I speak with the voice of Charon
-Domitius. Veteran legionary cavalry centurion accent, disciplined, firm, and curt
-
-APER
-I speak with the voice of Iapetus
-Aper. Senior Roman road police officer accent, cynical, methodical, cold, and dismissive of panic
-
-DECURION
-I speak with the voice of Puck
-Decurion. Roman auxiliary post decurion accent, anxious, soot-stained, reporting, and defensive
-
-OPTIO
-I speak with the voice of Charon
-Optio. Roman cavalry scout officer accent, winded, disciplined, reporting, and direct
-
-TROOPER
-I speak with the voice of Achird
-Trooper. Roman cavalry trooper accent, practical, sombre, blunt, and observant
-
-CORNICULARIUS
-I speak with the voice of Puck
-Cornicularius. Roman military administrative clerk accent, formal, hesitant, and strictly procedural
-
-HELIUS
-I speak with the voice of Fenrir
-Helius. Imperial transit clerk accent, fussy, high-strung, frantic, and shrill with administrative terror
-
-BLESCIUS
-I speak with the voice of Charon
-Blescius. Grizzled veteran wagon driver accent, gravelly, blunt, weary, and practical
-
-CALPURNIUS
-I speak with the voice of Orus
-Calpurnius. Roman legionary auxiliary optio accent, grim, level-headed, steady, and burdened by impossible circumstances
-
-RUFUS
-I speak with the voice of Puck
-Rufus. Young Breucian recruit sentry accent, jumpy, terrified, breathy, and strained with pain
-
-VARIANUS
-I speak with the voice of Iapetus
-Varianus. Roman equestrian post decurion accent, cold, unyielding, rigid, and severe
-
-CENSORINUS
-I speak with the voice of Achird
-Censorinus. Imperial tax collector accent, aggressive, cynical, accusing, and sharply bureaucratic
-
-VALENS
-I speak with the voice of Charon
-Valens. Provincial procurator accent, outraged, blustering, furious, and politically threatened
-
-MARCIANUS
-I speak with the voice of Orus
-Marcianus. Consular provincial governor accent, stately, dry, strategic, and imperious
-
-AFER
-I speak with the voice of Fenrir
-Afer. Veteran legionary camp prefect accent, scarred, gravelly, blunt, and perceptive
-
-TITIANUS
-I speak with the voice of Charon
-Titianus. Consular provincial governor accent, patrician, icy calm, politically shrewd, and uncompromising
-
-RIDER
-I speak with the voice of Achird
-Rider. Roman cavalry dispatch rider accent, mud-stained, winded, formal, and reporting under strain
-
-CAECILIUS
-I speak with the voice of Iapetus
-Caecilius. Roman senatorial magistrate accent, haughty, impatient, cynical, and politically sharp
-
-VETTIUS
-I speak with the voice of Charon
-Vettius. Roman veteran officer and administrative accent, booming and authoritative on the frontier, brisk and procedural in the archives
-
-POMPONIUS
-I speak with the voice of Orus
-Pomponius. Imperial grain prefect accent, high-ranking, explosive, panicked, and pacing with agitation
-
-PUPIENUS
-I speak with the voice of Achird
-Pupienus. Senior Roman senator and urban prefect accent, grave, dignified, measured, and calculating
-
-
-
-
-NARRATOR
 Leemess-groopa
 The Ghosts of the Empire
 
 1 — North of the Wall
 
-Deep snow had settled over the Swabian ridges before the year died, burying the tracks in knee-deep drifts and weighting the spruce boughs until they brushed the horses’ withers. Moving eight mounts through the timber meant keeping below the crests where the wind stripped the stone bare, picking a slow line through frozen birch and hazel scrub.
+After a year harassing the Upper Germanic limes, the women turned back toward the east. Deep snow had settled once more over the Swabian ridges before the year died, burying the tracks in knee-deep drifts and weighting the spruce boughs until they brushed the horses’ withers. Moving eight mounts through the timber meant keeping below the crests where the wind stripped the stone bare, picking a slow line through frozen birch and hazel scrub.
 
 TORIA
 (looking back over her shoulder)
@@ -196,7 +25,7 @@ Up ahead, Thilda checked her mount where the timber thinned against a shelf of w
 
 Ahead, the forest sloped gently south towards the cleared apron of the Raetian border. Through the bare trees, the ruins of Dalkingen sat fifty paces below.
 
-Three months had done little to soften the wreckage. Snow had drifted over the collapsed sandstone arch, turning the imperial monument into an ugly mound of yellow rubble jutting from the ditch. Six feet of crushed ashlar choked the road, the toppled bronze emperor buried somewhere beneath the ice and stone.
+A full year had done little to soften the wreckage. Snow had drifted over the collapsed sandstone arch, turning the imperial monument into an ugly mound of yellow rubble jutting from the ditch. Six feet of crushed ashlar choked the road, the toppled bronze emperor buried somewhere beneath the ice and stone.
 
 On the catwalk above the wall, two auxiliaries huddled under a wicker windbreak, their cloaks pulled over their ears, staring into a three-legged iron brazier between their boots. Neither looked north.
 
@@ -1075,7 +904,7 @@ Trebonius did not move. He looked down at Vindex’s hand resting on the hilt of
 
 TREBONIUS
 (quietly)
-The Emperor is at Moguntiacum because the frontier is unravelling. The Danube couriers talk. The riverboat men from Castra Regina talk louder. Fort Lorch burned to the ground and its garrison fled to the Rhine. Fort Dalkingen collapsed into rubble. The heavy horse at Aalen spent the winter behind their stone walls because someone was houghing cavalry mounts in the defiles. <pause> Now thirty miles from my post, an imperial customs house goes up in flame, five war-stallions drown in the current, and you arrive at my ditch demanding stabling without a scrap of wax to your name.
+The Emperor is at Moguntiacum because the frontier is unravelling. The Danube couriers talk. The riverboat men from Castra Regina talk louder. Fort Lorch burned to the ground and its garrison fled to the Rhine. Fort Dalkingen collapsed into rubble. The heavy horse at Aalen spent the winter behind their stone walls because someone was houghing cavalry mounts in the defiles. <pause> And right across the road from my ditch, an imperial customs house goes up in flame, five war-stallions drown in the current, and you arrive at my ditch demanding stabling without a scrap of wax to your name.
 
 VINDEX
 (with a short, bitter laugh)
@@ -2076,7 +1905,7 @@ Beside the track stood a square stone pillar, four paces high, carved with the w
 
 They crossed the line at a slow walk, the mules blowing grey froth from their bits.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 Three miles to the mansio at Ad Mures. A dry yard, a roof, and hot wine before sundown.
 
 HELIUS
@@ -2096,7 +1925,7 @@ The wagon lurched violently to the left, throwing Helius sideways against the hi
 
 The draught mules lunged against their collars, squealing in terror as the wagon tongue drove into the mud.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (bellowing)
 Hold them! Get to their heads! Cut the traces if they thrash!
 
@@ -2116,14 +1945,14 @@ The hampers! The grain tallies! We are stranded in the road!
 NARRATOR
 Calpurnius looked at the western sky. The sun had already dipped behind the distant ridge of the Bakony hills, leaving the flat willow scrub washed in cold, violet twilight. The nearest station at Ad Mures was two hours away on foot through freezing mud, and no carter could move four tons of imperial records on three wheels.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 Uncouple the mules. Unship the spare baulks from the undercarriage. We wedge the axle on timber and bivouac on the verge.
 
 HELIUS
 (shrieking)
 Here? In the ditch? We are in Pannonia Superior! The jurisdiction is unconfirmed!
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (coldly)
 The axle is broken, clerk. Unless your parchment can grow four legs and haul this timber out of the mud, we stay right here until daylight.
 
@@ -2237,7 +2066,7 @@ The camp erupted.
 
 Calpurnius sprang from the tub, his spatha raised. Across the road verge, four infantrymen scrambled out of their cloaks, slipping in the clay, clutching shields and spears against an unseen enemy. Down by the ditch, the four draught mules went wild, braying in terror, throwing their heavy chests against the picket ropes until the hemp groaned.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (roaring)
 Form line! Shields up! Where are they?
 
@@ -2253,7 +2082,7 @@ The hampers! The Aquincum rolls! The receipts!
 NARRATOR
 He reached for the burning wood with his bare hands, but Calpurnius caught him by the collar of his tunic, hauling him backward into the slush with enough force to knock the breath from his ribs.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (barking)
 Hold fast, fool! The hoops are coming down!
 
@@ -2261,7 +2090,7 @@ HELIUS
 (shrieking, thrashing in the mud)
 The grain! The procurator's vouchers! The duplicate manifests! Pull them out!
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (yelling back)
 With what?
 
@@ -2288,28 +2117,28 @@ The recruit was sitting on an upturned baulk of birch, shivering violently, his 
 
 Calpurnius walked over, his iron-studded boots crunching on the frozen crust, stopping a pace away.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (voice quiet, flat, and hard)
 You had the watch.
 
 RUFUS
 Optio—
 
-CALPURNIUS
+OPTIO CALPURNIUS
 A torch. Inside an enclosed cattle-hide tilt. Two hours past midnight.
 
 RUFUS
 (stammering)
 It was an arrow, sir. I swear it by the standards of the legion. An arrow struck the leather.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 An arrow.
 
 RUFUS
 (breath hitching)
 It punched through the hide. I heard the tear. I thought the lashings had given way under the tilt. I brought the torch from the hearth to inspect the timber. I peeled the flap back, and I saw it, sir—an ash shaft standing right in the lid of the forward chest.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 And then you threw your brand into the papyrus.
 
 RUFUS
@@ -2345,10 +2174,10 @@ Forty thousand bushels. The receipts for the Fourth Cohort. The barge manifests 
 (whispering, voice rising into a sharp, thin rasp)
 We are two miles inside Pannonia Superior. The stone pillar is behind us. Do you know what the Governor at Carnuntum will say when we march into his headquarters with four empty mules and an iron tire?
 
-CALPURNIUS
+HELIUS
 He will say Pannonia Inferior never shipped the grain. He will say our procurator embezzled the wheat, sold it to the river merchants, and sent an escort across the provincial border to burn an empty wagon. He will call it fraud! Treason against the imperial treasury!
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (opening his fist to show the warped broadhead)
 There was an arrow.
 
@@ -2372,7 +2201,7 @@ The Limesgruppe.
 
 Calpurnius looked at the weeping clerk, then at Rufus clutching his raw palm in the freezing dawn.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (voice steadying through the dread)
 Get the mules in hand. Cut the harness from the wreck. We march for the station at Ad Mures.
 
@@ -2401,7 +2230,7 @@ He was fifty years old, born to an equestrian family in Savaria, with thirty yea
 
 Calpurnius swung down from his saddle, his boots sinking into the wet gravel, and climbed the stone steps.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 Optio Marcus Calpurnius. Detachment of Legio II Adiutrix, out of Brigetio. Escorting the grain transit records of Pannonia Inferior.
 
 NARRATOR
@@ -2410,13 +2239,13 @@ Varianus looked past Calpurnius at the courtyard. He counted the four mules, the
 VARIANUS
 You have four mules and ten men. The manifest sent ahead three days ago listed a four-wheeled freight wagon carrying six chests, ten hampers of papyrus, and forty diptychs. Where is the cargo?
 
-CALPURNIUS
+OPTIO CALPURNIUS
 Destroyed.
 
 CENSORINUS
 Destroyed? Those were the harvest reconciliations for three administrative districts.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 The wagon broke an axle half a mile past the boundary stone yesterday afternoon. We wedged the bed on timber and bivouacked on the verge. Two hours past midnight, an arrow struck the cattle-hide tilt. A second arrow struck the sentry’s torch, knocking the burning head into the forward hamper. The papyrus caught. The vehicle burned to the iron tires before the guard could draw water from the ditch.
 
 CENSORINUS
@@ -2444,7 +2273,7 @@ An archer in the dark who shoots a torch out of a sentry's hand to burn tax roll
 NARRATOR
 Calpurnius reached into the leather pouch at his belt. He pulled out the warped, heat-annealed iron broadhead and laid it on the balustrade.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 Found in the ashes of the forward chest. And the sentry’s hand is flayed raw where the wood was wrenched from his grip.
 
 NARRATOR
@@ -2453,7 +2282,7 @@ Varianus picked up the iron head. He turned it over, tested the bent tip with hi
 VARIANUS
 A blacksmith in Brigetio makes ten of those a day. You bring an iron point and a sentry with a blistered thumb, and expect a clearance receipt for forty thousand bushels of wheat.
 
-CALPURNIUS
+OPTIO CALPURNIUS
 (keeping voice level)
 I command a detachment of the Second Legion under the mandate of the Governor of Pannonia Inferior. You have no authority to detain Roman soldiers on an imperial road.
 
@@ -2540,7 +2369,7 @@ Twelve grain barges sit tied to the banks at Solva. The wheat is rotting in the 
 NARRATOR
 He turned to his camp cornicularius.
 
-MARCIUS
+MARCIANUS
 Summon two centurions from the Second Legion. Tell them to take sixty infantrymen and twenty cavalry to the boundary stone at the Concubia. They do not cross the line, but they throw up an earthen rampart across the highway. If a single merchant cart or imperial dispatch rider out of Pannonia Superior attempts to cross into my province, turn them back at lance-point.
 
 NARRATOR

@@ -1,167 +1,4 @@
 NARRATOR
-I speak with the voice of Iapetus
-Narrator. Scottish accent
-
-THANA
-I speak with the voice of Capella
-Thana. Staccato Koine Greek accented English. A thick, rhythmic cadence with sharp, elongated vowels and a hard, dental-stopped pronunciation of consonants. Sardonic personality, cynical, calculating, smug, and coldly precise
-
-TORIA
-I speak with the voice of Aoede
-Toria. Rapid Iberian Spanish accented English. A high-velocity, syllable-timed cadence marked by crisp, rolled 'r's and sharp, dentalized 't' and 'd' sounds. Fierce, impatient personality, fiery, rapid, aggressive, and fiercely spontaneous
-
-TACITA
-I speak with the voice of Leda
-Tacita. Strong Roman Italian accented English. A rhythmic, vowel-heavy cadence marked by trilled "r" sounds, explosive consonants, and extra vowels attached to the ends of words. Quiet, hoarse, rasping voice, low, chillingly calm, raspy, and hushed with disciplined economy
-
-TIGRATAVA
-I speak with the voice of Zephyr
-Tigratavā. Breathy Sarmatian accented English. A guttural, ancient Iranian cadence layered with sharp, archaic Eurasian consonants and a rhythmic, nomadic lilt. Patient, watchful personality, cool, unhurried, laconic, and razor-sharp
-
-TIATA
-I speak with the voice of Kore
-Tiata. Paletal Balkan Dacian  accented English. A deeply resonant, rhythmically abrupt speech style marked by sharply rolled Rs, clipped vowels, and heavily hardened consonant sounds. Dominant, decisive personality, grounded, authoritative, mature, and naturally commanding
-
-TOVE
-I speak with the voice of Vega
-Tove. Melodic Swedish accented English. A sing-song, lilting cadence with soft, breathy consonants and rhythmic, bouncing vowels. Happy, jovial personality, robust, hearty, warm, and mockingly confident
-
-THILDA
-I speak with the voice of Polaris
-Thilda. Thick, guttural Alemannic German accented English. A heavy, throaty Germanic accent marked by raspy, friction-heavy consonants and deeply resonant vowels. Solid, steady personality, weathered, rugged, direct, and frontier-hardened
-
-TARAN
-I speak with the voice of Achernar
-Taran. Heavily Rhotic Doric Scottish accented English. A heavily rhotic dialect, with a strong, percussive phonetic quality, and a pronounced alveolar tap. Excitable, outspoken personality, fierce, intense, proud, and simmering with suppressed fury
-
-SENECIO
-I speak with the voice of Achird
-Senecio. Roman cavalry decurion accent, steady, practical, observant, and grounded with quiet integrity
-
-RAETICUS
-I speak with the voice of Orus
-Raeticus. Patrician Roman accent, proud, grandiose, haughty, and unravelling into feverish religious dread
-
-BROCCHUS
-I speak with the voice of Puck
-Brocchus. Roman auxiliary sentry accent, cold, routine, weary, and brisk
-
-OFFICER
-I speak with the voice of Charon
-Officer. Provincial Roman military accent, complacent, indifferent, and blunt
-
-BASSUS
-I speak with the voice of Fenrir
-Bassus. Roman cavalry trooper accent, anxious, superstitious, defensive, and rattled
-
-URSIO
-I speak with the voice of Puck
-Ursio. Roman cavalry trooper accent, incredulous, agitated, and superstitious
-
-SOLDIER
-I speak with the voice of Fenrir
-Soldier. Roman rank-and-file auxiliary accent, rough, alarmed, and urgent under sudden attack
-
-SECOND SOLDIER
-I speak with the voice of Charon
-Second Soldier. Roman rank-and-file auxiliary accent, skeptical, gruff, sharp, and dismissive
-
-LUCIUS
-I speak with the voice of Puck
-Lucius. Roman cavalry auxiliary accent, lighthearted, bantering, casual, and teasing
-
-SECUNDUS
-I speak with the voice of Fenrir
-Secundus. Roman frontier auxiliary accent, insolent, sarcastic, grumbling, and irreverent
-
-RIDER
-I speak with the voice of Charon
-Rider. Roman cavalry auxiliary accent, hearty, mocking, amused, and loud
-
-TERENTIUS
-I speak with the voice of Achird
-Terentius. Roman auxiliary sentry accent, watchful, chilly, defensive, and alert
-
-FLAVUS
-I speak with the voice of Puck
-Flavus. Roman auxiliary sentry accent, curious, uneasy, cautious, and startled
-
-VETTIUS
-I speak with the voice of Charon
-Vettius. Roman veteran officer and administrative accent, booming and authoritative on the frontier, brisk and procedural in the archives
-
-MARCIUS
-I speak with the voice of Fenrir
-Marcius. Veteran Roman decurion accent, seasoned, disciplined, professional, and battle-hardened
-
-SENTRY
-I speak with the voice of Puck
-Sentry. Roman garrison watchman accent, sharp, vigilant, reporting, and strained
-
-TROOPER
-I speak with the voice of Achird
-Trooper. Roman cavalry trooper accent, practical, sombre, blunt, and observant
-
-SEVERUS
-I speak with the voice of Iapetus
-Severus. Roman auxiliary infantry centurion accent, soot-stained, blunt, weary, and commanding under crisis
-
-CORNICULARIUS
-I speak with the voice of Puck
-Cornicularius. Roman military administrative clerk accent, formal, hesitant, and strictly procedural
-
-AUXILIARY
-I speak with the voice of Puck
-Auxiliary. Roman infantry detail accent, coughing, strained, alarmed, and panicked
-
-VALERIUS
-I speak with the voice of Puck
-Valerius. Young Roman legionary staff tribune accent, polished, confident, and fracturing under extreme combat trauma into desperate denial
-
-FLACCUS
-I speak with the voice of Charon
-Flaccus. Senior Roman legionary legate accent, authoritative, strategic, calm, and dignified
-
-CALPURNIUS
-I speak with the voice of Iapetus
-Calpurnius. Senior legionary camp prefect accent, practical, administrative, calculating, and skeptical
-
-CAECILIUS
-I speak with the voice of Iapetus
-Caecilius. Roman senatorial magistrate accent, haughty, impatient, cynical, and politically sharp
-
-CASSIUS
-I speak with the voice of Puck
-Cassius. Aristocratic Roman tribune accent, youthful, polished, confident, and slightly detached
-
-RUFINUS
-I speak with the voice of Charon
-Rufinus. Veteran Roman accent, deep, gruff, steady, and respectfully firm
-
-LIGARIUS
-I speak with the voice of Iapetus
-Ligarius. Administrative Roman accent, methodical, deliberate, cold, and observant
-
-PRISCUS
-I speak with the voice of Achird
-Priscus. Senior Roman clerk accent, weary, conversational, precise, and bureaucratic
-
-OPTIO
-I speak with the voice of Charon
-Optio. Roman cavalry scout officer accent, winded, disciplined, reporting, and direct
-
-ALEXANDER
-I speak with the voice of Achird
-Alexander. Young Syrian-Roman emperor accent, pampered, tremulous, weeping, panicked, and fragile
-
-MAMAEA
-I speak with the voice of Capella
-Mamaea. Imperial Roman Augusta accent, cold, imperious, domineering, sharp, and fiercely resolute
-
-
-
-
-NARRATOR
 Pride Before Leemess-fahl
 An empire undermined by hubris
 
@@ -485,7 +322,7 @@ NARRATOR
 Raeticus laid both hands flat on the table.
 
 RAETICUS
-Then consider it. One archer might account for the first three shots, or two if they were very good. But nobody does that and is also waiting at a stream miles down the road, and again outside my own walls, ahead of a column riding at a canter. It isn't two men. Nor is it a war-party, or every one of you would be dead. It's a band, twenty or thirty of them, spread out along the road and placed there deliberately, every one of them able to do that with a bow.
+Then consider it. One archer couldn't account for the first three shots, perhaps two if they were very good. But nobody does that and is also waiting at a stream miles down the road, and again outside my own walls, ahead of a column riding at a canter. It isn't two men. Nor is it a war-party, or every one of you would be dead. It's a band, twenty or thirty of them, spread out along the road and placed there deliberately, every one of them able to do that with a bow.
 
 
 
@@ -664,7 +501,7 @@ SENECIO
 Nothing came at us, sir. Not an arrow, not a man, the whole day. We found this, though. In the road, at the stream crossing. This is the arrow I told you about yesterday, that almost tripped my horse.
 
 NARRATOR
-Raeticus took it into the lamplight spilling from the doorway behind him. A heavy shaft, a three-bladed head, the same as the one he'd turned over on this table two nights before.
+Raeticus took it into the lamplight spilling from the doorway behind him. A heavy shaft, a three-bladed head, the same as the one he'd turned over on this table the previous night.
 
 RAETICUS
 Buried how deep?
@@ -1214,7 +1051,7 @@ Ho! At the gate! Look to the road! Something's running blind out of the woods!
 NARRATOR
 The men below scrambled, kicking the brazier aside in a shower of sparks. From the doorway of the guardroom, Optio Vettius emerged, one hand on his belt, blinking up into the dim light.
 
-VETTIUS
+OPTIO VETTIUS
 What is it, Terentius?
 
 TERENTIUS
@@ -1231,7 +1068,7 @@ Bar the way! Turn them!
 NARRATOR
 Two auxiliaries ran out through the wicket onto the road, shields raised, instinctively trying to form a line.
 
-VETTIUS
+OPTIO VETTIUS
 (bellowing)
 Get back, you fools! Get off the road!
 
@@ -1246,7 +1083,7 @@ In that brief moment, as they crossed the torchlight, Terentius saw trailing fro
 
 The heavy drumming of hooves receded rapidly down the road to the south, until there was only the distant clink of iron trace chains fading into the mist.
 
-VETTIUS
+OPTIO VETTIUS
 (spinning round in the dust, arm thrust out, bellowing)
 Hey! What's that on the horizon? That's fire! Terentius! Flavus! Do you two think you're at the circus? That must have been burning for several minutes now!
 
@@ -1257,7 +1094,7 @@ TERENTIUS
 (defensively, calling down)
 Sir, we saw it. We were just about to—
 
-VETTIUS
+OPTIO VETTIUS
 (shouting back)
 You were watching a pair of runaway nags like boys at the games! That's not brushwood and it's not a camp brazier. That's right up at the bend.
 
@@ -1266,14 +1103,14 @@ He stopped. His hand stayed in the air, pointing at the red glow rising over the
 
 Then he looked down at the ruts gouged into the road at his feet, and back up the valley towards the smoke.
 
-VETTIUS
+OPTIO VETTIUS
 (quietly)
 The draught team. The big coldbloods from the wall pen.
 
 FLAVUS
 Sir?
 
-VETTIUS
+OPTIO VETTIUS
 (turning pale)
 Dalkingen. Those horses came from Dalkingen. The gate is on fire.
 
@@ -1426,13 +1263,13 @@ TERENTIUS
 (squinting against the smoke)
 Can we reach them, sir?
 
-VETTIUS
+OPTIO VETTIUS
 Reach what? They're dead. And that stone is coming down.
 
 NARRATOR
 Another piece of the cornice sheared off with a dry snap and smashed onto the road.
 
-VETTIUS
+OPTIO VETTIUS
 Check the ditch. Watch the tree line.
 
 NARRATOR
@@ -1445,7 +1282,7 @@ The draught team. Ruts run straight south towards the fort. Swingle-tree gouged 
 NARRATOR
 Vettius walked over.
 
-VETTIUS
+OPTIO VETTIUS
 They didn't bolt. They were harnessed. Hooked to the bronze and driven.
 
 NARRATOR
@@ -1454,7 +1291,7 @@ Terentius looked into the dark forest bordering the road.
 TERENTIUS
 Whoever did it could still be in the timber.
 
-VETTIUS
+OPTIO VETTIUS
 They're not in the timber. They had two heavy horses and all the time they needed. They're long gone.
 
 TERENTIUS
@@ -1463,13 +1300,13 @@ Do we try the fire?
 NARRATOR
 Vettius turned his back on the heat.
 
-VETTIUS
+OPTIO VETTIUS
 With thirty men and no buckets? It's pitch and oak. It'll burn till midday. <pause> Flavus, take Marcus. Run back to Buch. Tell the prefect the post is destroyed, the eight are dead, and the monument is on the ground. Tell him we need carts for the ashes and a century to hold the road.
 
 TERENTIUS
 What about Aalen, sir?
 
-VETTIUS
+OPTIO VETTIUS
 Those horses had twelve miles of open road and nothing to stop them. Aalen would already know. Form the men across the track, facing the trees. When Raeticus gets here, I want this road secure.
 
 
@@ -1496,7 +1333,7 @@ MARCIUS
 You want thirty men held back, sir?
 
 RAETICUS
-I want five hundred. A draught team doesn't drag an iron swingle-tree twelve miles at a gallop because someone dropped a torch. Lorch is gone, Marcius. If Dalkingen is being assaulted, thirty horsemen will ride straight into a ditch full of spears.
+I want one thousand. A draught team doesn't drag an iron swingle-tree twelve miles at a gallop because someone dropped a torch. Lorch is gone, Marcius. If Dalkingen is being assaulted, thirty horsemen will ride straight into a ditch full of spears.
 
 NARRATOR
 He turned towards the principia.
@@ -1511,7 +1348,7 @@ CORNICULARIUS
 Praefectus, turning out the full ala requires an entry in the provincial log. If the governor asks why a thousand cavalry left the fort—
 
 RAETICUS
-Lorch burnt two days ago. The Upper Germanic command hasn't sent a single dispatch explaining why, and Buch hasn't sent a courier all morning. If the limes has broken at the bend, I am not answering to the governor from behind a wooden gate.
+Lorch burnt four days ago. The Upper Germanic command hasn't sent a single dispatch explaining why, and Buch hasn't sent a courier all morning. If the limes has broken at the bend, I am not answering to the governor from behind a wooden gate.
 
 NARRATOR
 He pointed at the dead coldblood on the road.
@@ -1544,7 +1381,7 @@ SENECIO
 If it's a general breach, sir, they could be south of Dalkingen already.
 
 RAETICUS
-Then we meet them in the open. An auxiliary foot cohort might fold under a charge in the woods. Five hundred heavy horse will break them.
+Then we meet them in the open. An auxiliary foot cohort might fold under a charge in the woods. One thousand heavy horse will break them.
 
 NARRATOR
 He took his helmet and walked out into the yard.
@@ -1753,7 +1590,7 @@ Thilda brought them out onto the wooded spur rising directly above the fort's no
 
 Aalen sat below them on the valley terrace. The fort covered fifteen acres, laid out to house an ala milliaria—twenty-four turmae of cavalry. With the regiment gone, the scale of the empty base was obvious. The four long stable blocks stood open and deserted. The blacksmith forges had no smoke, the watering troughs sat unused, and the horse-lines were bare dirt.
 
-Outside the north gate, the dead draught horse lay in the outer ditch, swollen in the heat. The swingle-tree still sat in the gravel where it had fallen.
+Outside the north gate, the dead draught horse lay swollen in the outer ditch. The swingle-tree still sat in the gravel where it had fallen.
 
 On the north gate walkway, three men were on watch. One sat on a tub with a splinted leg. The other two were older auxiliaries in tunics without armour, leaning on spears. Across the central yard, two boys were shovelling manure from the principia courtyard into a handcart. Around the rest of the half-mile perimeter, only three other sentries were visible on the catwalks, and the south gate towers were completely unmanned.
 

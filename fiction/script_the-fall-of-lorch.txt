@@ -1,103 +1,4 @@
 NARRATOR
-I speak with the voice of Iapetus
-Narrator. Scottish accent
-
-THANA
-I speak with the voice of Capella
-Thana. Staccato Koine Greek accented English. A thick, rhythmic cadence with sharp, elongated vowels and a hard, dental-stopped pronunciation of consonants. Sardonic personality, cynical, calculating, smug, and coldly precise
-
-TORIA
-I speak with the voice of Aoede
-Toria. Rapid Iberian Spanish accented English. A high-velocity, syllable-timed cadence marked by crisp, rolled 'r's and sharp, dentalized 't' and 'd' sounds. Fierce, impatient personality, fiery, rapid, aggressive, and fiercely spontaneous
-
-TACITA
-I speak with the voice of Leda
-Tacita. Strong Roman Italian accented English. A rhythmic, vowel-heavy cadence marked by trilled "r" sounds, explosive consonants, and extra vowels attached to the ends of words. Quiet, hoarse, rasping voice, low, chillingly calm, raspy, and hushed with disciplined economy
-
-TIGRATAVA
-I speak with the voice of Zephyr
-Tigratavā. Breathy Sarmatian accented English. A guttural, ancient Iranian cadence layered with sharp, archaic Eurasian consonants and a rhythmic, nomadic lilt. Patient, watchful personality, cool, unhurried, laconic, and razor-sharp
-
-TIATA
-I speak with the voice of Kore
-Tiata. Paletal Balkan Dacian  accented English. A deeply resonant, rhythmically abrupt speech style marked by sharply rolled Rs, clipped vowels, and heavily hardened consonant sounds. Dominant, decisive personality, grounded, authoritative, mature, and naturally commanding
-
-TOVE
-I speak with the voice of Vega
-Tove. Melodic Swedish accented English. A sing-song, lilting cadence with soft, breathy consonants and rhythmic, bouncing vowels. Happy, jovial personality, robust, hearty, warm, and mockingly confident
-
-THILDA
-I speak with the voice of Polaris
-Thilda. Thick, guttural Alemannic German accented English. A heavy, throaty Germanic accent marked by raspy, friction-heavy consonants and deeply resonant vowels. Solid, steady personality, weathered, rugged, direct, and frontier-hardened
-
-TARAN
-I speak with the voice of Achernar
-Taran. Heavily Rhotic Doric Scottish accented English. A heavily rhotic dialect, with a strong, percussive phonetic quality, and a pronounced alveolar tap. Excitable, outspoken personality, fierce, intense, proud, and simmering with suppressed fury
-
-PRAEFECTUS
-I speak with the voice of Orus
-Praefectus. Patrician Roman accent, arrogant, demanding, unraveling into panicked fury
-
-MARCELLUS
-I speak with the voice of Fenrir
-Marcellus. Roman military accent, proud and disciplined, shifting into dazed, hollow disorientation
-
-LIGARIUS
-I speak with the voice of Iapetus
-Ligarius. Administrative Roman accent, methodical, deliberate, cold, and observant
-
-RUFINUS
-I speak with the voice of Charon
-Rufinus. Veteran Roman accent, deep, gruff, steady, and respectfully firm
-
-DRACO
-I speak with the voice of Puck
-Draco. Roman provincial military accent, brisk, practical, urgent, and focused under pressure
-
-PRISCUS
-I speak with the voice of Achird
-Priscus. Senior Roman clerk accent, weary, conversational, precise, and bureaucratic
-
-CASSIUS
-I speak with the voice of Puck
-Cassius. Aristocratic Roman tribune accent, youthful, polished, confident, and slightly detached
-
-RECRUIT
-I speak with the voice of Puck
-Recruit. Provincial Roman accent, youthful, stammering, breathless, and terrified
-
-AIDE
-I speak with the voice of Achird
-Aide. Roman orderly accent, curt, dismissive, and officially hurried
-
-VILLICUS
-I speak with the voice of Fenrir
-Villicus. Roman domestic accent, nervous, apologetic, and tentatively deferent
-
-SENTRY
-I speak with the voice of Puck
-Sentry. Roman garrison soldier accent, strained, watchful, and reporting with cautious alertness
-
-RIDER
-I speak with the voice of Achird
-Rider. Roman cavalry auxiliary accent, exhausted, shaken, hesitant, and intimidated
-
-RUNNER
-I speak with the voice of Fenrir
-Runner. Roman soldier accent, breathless, winded, and desperately urgent
-
-SECOND SOLDIER
-I speak with the voice of Charon
-Second Soldier. Roman garrison soldier accent, clipped, alarmed, and solemn
-
-SOLDIER
-I speak with the voice of Achird
-Soldier. Roman rank-and-file infantry accent, rough, startled, and overwhelmed
-
-
-
-
-NARRATOR
 The Fall of Lorch
 When Rome was Hamstrung in 2 33 AD
 
@@ -172,7 +73,11 @@ It would be some time before Byzantium realised that their search party was not 
 NARRATOR
 3 — The Wrong Wind
 
-Traversing the goat tracks through the Haemus mountains took almost three weeks. The deep ravines and limestone scree was ground the three women soon mastered, learning how to use the natural landscape to hide their movement from Roman patrols. Several isolated waypoints along the military road unwittingly provided sustenance, and there were many Roman sentries whose last conscious sensation was cold steel on the throat.
+Traversing the goat tracks through the Haemus mountains took almost three weeks. The deep ravines and limestone scree were ground the three women soon mastered, keeping high above the paved military road and using the natural landscape to hide their movement from Roman patrols. Where the pass narrowed to a blind bend or a steep defile, they dropped down onto the track before a file could form or turn, then vanished back up the slope where hobnailed sandals lost purchase on loose stone.
+
+Several isolated waypoints along the military road unwittingly provided sustenance, and there were many Roman sentries whose last conscious sensation was cold steel on the throat. Tacita moved into those posts ahead of the others, crossing the scree without turning a pebble and clearing the watch before a cry could carry off the rock. Baldrics and scabbards stripped from the dead relieved Thana and Tacita of carrying bare steel in hand, while Toria cut a stiff leather frog from a sentry's belt to hang her falcata at her hip. On the narrow road, Toria's speed and Thana's cold precision ended most encounters before the men at the front of a column had even turned to face them.
+
+In the second week, they stopped a northbound merchant cart hauling ironwork and arena gear out of Thrace toward Marcianopolis. Its driver and his escorts were down before the mules had come to a halt. From beneath the tarps, they lifted what they could never have hauled over Byzantium's walls — Thana claimed a Greek oval shield of hammered bronze with a lion's head at the boss, a xiphidion already secreted behind it; Toria took a round bronze buckler, battered and light enough to match her speed; and Tacita chose a dark, leather-bound buckler rimmed in bronze, compact and quiet against her arm. Spare harness straps gave each shield a sling for their backs on the climb north.
 
 As they reached the northern slopes, the rock fell away, opening out onto the steppe, where the ground flattened into wide pasture cut by dry washes, with long swells of yellow grass stretching toward the Danube. There were no limestone clefts to break sightlines here, so the women needed to alter their tactics, keeping low along the folds of the land and timing their movement between the ridges.
 
@@ -186,7 +91,7 @@ You're standing in the wrong wind. They'll smell you before they see you.
 NARRATOR
 Three heads turned together, but none of them flinched. These weren't women who startled.
 
-A woman stood on the lip of the bank, holding the lead of a bay mare. She wore a lamellar cuirass of hardened leather plates, bronze-edged and embossed with medallion motifs at the shoulders, chest, and belt, along with leather greaves and boots, banded to match the cuirass. A baldric worn across her chest supported the gorytos at her hip, which held a composite recurve bow and a quantity of heavy, fletched arrows. Her horse stood still, ears turned toward the dust on the road.
+A woman stood on the lip of the bank, holding the lead of a bay mare. She wore a lamellar cuirass of hardened leather plates, bronze-edged and embossed with medallion motifs at the shoulders, chest, and belt, along with leather greaves and boots, banded to match the cuirass. A gorytos hung from her belt at her left hip, holding a composite recurve bow and a quantity of heavy, fletched arrows. Her horse stood still, ears turned toward the dust on the road.
 
 THANA
 You've been tracking us.
@@ -208,7 +113,7 @@ In close quarters, no doubt. Out here in the open it's different. They'll catch 
 NARRATOR
 4 — The Falx
 
-Weeks on the steppe had taught four women to move as a unit. Tigratavā still scouted alone, vanishing for hours at a stretch and coming back with information about the richest pickings. Pillaging a pair of Roman courier stations had provided grain and three sturdy mounts, putting each woman on a horse of her own.
+Weeks on the steppe had taught four women to move as a unit. Tigratavā still scouted alone, vanishing for hours at a stretch and coming back with information about the richest pickings. Pillaging a pair of Roman courier stations had provided grain and three sturdy mounts with Roman saddles, putting each woman on a horse of her own, their shields strapped over the saddle pouches. From one of the stations, Tacita also took a stash of plumbatae and kept them in her saddle pouch.
 
 By midwinter the Danube had frozen solid, the ice thick enough to support the horses. Tigratavā had crossed this way many times before to reach her lands on the northern bank, and she led them now, a little further west, through into the mountains.
 
@@ -2605,7 +2510,7 @@ Seven fires, and not one man in that yard had seen a single one start.
 
 That was when the shouting reached him from beyond the wall.
 
-It couldn't be the column. They'd barely been gone two hours — nowhere near long enough to have found the western band, destroyed them all, and ridden back. Whoever was out there at the gates weren't friendly.
+It couldn't be the column. They'd barely been gone an hour — nowhere near long enough to have found the western band, destroyed them all, and ridden back. Whoever was out there at the gates weren't friendly.
 
 The Alemanni had been pressing this whole stretch of frontier for a season now. Other forts along the line had gone the same way — overrun in an hour, garrisons that should have held for at least a day were gone before help could reach them. Draco had seen some of the reports. Now, with more than half the garrison outside the walls and the remnant fighting fires, it looked exactly like the kind of attacks those reports described.
 
@@ -2795,27 +2700,31 @@ The wider collapse of the frontier referenced in this book is also historical, k
 NARRATOR
 Character Index
 
+NARRATOR
 Thana
 Origin - Greek
 Meaning - "death"
 Thana is the first of the eight introduced to us on the sand of the Kynegion arena in Byzantium. One of Servius's many gladiatrices, she had been taken by pirates from her hometown on the coast of Greece. She was fourteen at the time, from a family of good standing and modest means.
 As a child, she had excelled in her lessons, her exacting and analytical nature finding its true passion in arithmetica. This preternatural ability to solve problems instantly, using any means available, served her well in her role as gladiatrix, allowing her to walk victorious from eleven death matches. Over time, her ruthless calculating directness hardened into a smug, cynical outlook on life.
-In combat, she handles her xiphos with calculated dexterity, unafraid to step into close hand-to-hand bouts, prepared to fall back on her xiphidion if required. Even at a distance, she is deadly accurate with her akontia.
+In combat, she handles her xiphos with calculated dexterity, stepping unafraid into close hand-to-hand bouts behind the cover of her oval shield, and is always prepared to fall back on her xiphidion if required.
 
+NARRATOR
 Toria
 Origin - Iberian
 Meaning - "conqueror"
 Toria is the second of the eight we see, first shown to us as opponent of Thana, set to battle to the death, before Tacita intervenes. She has been under the brutal hand of Servius for longer than the others, having been taken as a small child when Roman soldiers were sent to quell unrest in her native province on the Iberian Peninsula. She remembers little more than the sound of her mother's voice being cut off mid-word, and the smoke that did not belong in that hillside village.
 Her outgoing, fun-loving nature was severely curtailed during her years at the Kynegion in Byzantium, forcing an underlying dominance to the fore. This served her well during those years, building in her a fiery spontaneity, a quick eye and a lethally fast hand.
-In combat, she will face down the toughest of enemies, her falcata leaving a trail of destruction. Through her hastiness, she is prone to put herself in harm's way, but rarely does she remain there long enough for harm to reach her. So ready is she to lead in close combat, that the spear she carries seldom serves any greater purpose than to simply be there if required.
+In combat, she will face down the toughest of enemies, her falcata and bronze buckler leaving a trail of destruction. Through her hastiness, she is prone to put herself in harm's way, but rarely does she remain there long enough for harm to reach her.
 
+NARRATOR
 Tacita
 Origin - Roman
 Meaning - "silent" or "secret"
 Tacita is introduced in the Kynegion arena in Byzantium. Owned by Servius, she has been a gladiatrix there for three years, after being sold by her father to settle a debt.
 Although she was already a quiet girl by nature, the betrayal of paternal duty forced her to build an unbreakable resilience through silence. She has an unplumbed depth of emotion — a unique understanding of hardship that, though silent, does not refrain from offering her own peculiar form of compassion. She had always been steady and precise, but due to her past and her extreme self-discipline, these features have sharpened to lethality.
-Her role in combat is never on display. She is the silent steady hand holding the blade that doesn't so much appear as just suddenly exist at a throat. She acts as the silencer of the survivor, and the extractor of the hostage. Her gladius is more an extension of her presence than a weapon, when in close combat, and a handful of plumbatae carried at the belt are reserved for silencing from a distance.
+Her role in combat is never on display. She is the silent steady hand holding the blade that doesn't so much appear as just suddenly exist at a throat. She acts as the silencer of the survivor, and the extractor of the hostage. Paired with a leather-bound buckler, her gladius is more an extension of her presence than a weapon, when in close combat, and the plumbatae kept in her saddle pouch are reserved for silencing from a distance.
 
+NARRATOR
 Tigratavā
 Origin - Sarmatian
 Meaning - "with the strength of an arrow"
@@ -2823,13 +2732,15 @@ We first see Tigratavā as she tracks a Roman patrol on the Sarmatian steppes. B
 Her natural analytical precision served her well through those lonely years, and her patient observation allowed her to choose her battles well. This same reserved caution has made her the ideal scout for the band.
 Tigratavā is often the one to open combat, precisely placing one of her trilobate arrow heads through the throat of an enemy, sending it from her composite recurve bow, and usually from concealment. When called upon to assist in close combat, she is no less adept at wielding her long sword.
 
+NARRATOR
 Tiata
 Origin - Dacian
 Meaning - "daughter of the strong"
 Tiata is a larger-than-life mystery, first seen openly displaying her latest victim. The mystery is her past, which she has never cared to share, and has never been asked to reveal, however, hints of it are visible in her unmitigated vendetta against the Roman surveyor — any Roman surveyor. It hints at a past that has built in her a controlled yet bitter resentment of the Roman partitioning of the Dacian territory.
 Her self-sufficiency is predominant when we are introduced to her personal campsite, where everything is arranged decisively to serve its most practical use. She wears her dominance openly, yet her natural conscientiousness leads her to seek the opinions of others before making her final decisions. This habit of leading by listening softens her otherwise superior bearing, making of her a trusted and trusting unranked commander.
-In combat, her initial role is in planning. Her direct and decisive manner ensures everyone plays their part correctly. When it comes to the battlefield, her size and her two-handed falx leave nothing standing before her. So meticulous is she in her preparedness that she also carries a long sword at her left hip, though she rarely finds cause to use it.
+In combat, her initial role is in planning. Her direct and decisive manner ensures everyone plays their part correctly. When it comes to the battlefield, her size and her two-handed falx leave nothing standing before her.
 
+NARRATOR
 Tove
 Origin - Scandinavian
 Meaning - "beautiful thunder"
@@ -2837,6 +2748,7 @@ Tove is first seen in the forest between the Iazyges pastures and the Hasdingi h
 Tove's warmth and affability are her most disarming traits, inviting the band to join her on their first meeting and willingly sharing her meal. She's the first to welcome a newcomer, and the first to offer help to the wounded.
 In combat, Tove is willing to lead the strike, her raw focus and the brutality of her axe carrying the weight of her past into every battle. She discovered that revenge alone offered no relief to the pain of her past, and even her affability can be weaponised by using it as a patronising corrosion to an enemy iron soul.
 
+NARRATOR
 Thilda
 Origin - Germanic
 Meaning - "strength in battle"
@@ -2844,6 +2756,7 @@ Thilda comes onto view scouting along a stretch of border, when she comes across
 Whatever the hardships were that she faced during her early years, they had only served to strengthen and stabilise a quiet confidence in her own ability to read the landscape. The caution first seen in her covert observation of the others around their campfire was no less present in her bold approach, after deciding they were worth investigating.
 In combat, Thilda holds the line, her tower shield planted as solidly as herself, an immovable object against which seemingly unstoppable forces break themselves. She is unafraid to use her framea in direct attacks and will turn to the spatha when close combat requires it.
 
+NARRATOR
 Taran
 Origin - Caledonian
 Meaning - "thunder"
