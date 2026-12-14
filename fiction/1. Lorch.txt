@@ -171,7 +171,6 @@ TIGRATAVA
 You were standing in the wrong wind. They would have smelled you before they saw you.
 
 TORIA
-(Snapping her head around)
 Nobody sneaks up on me!
 
 THANA
@@ -184,7 +183,6 @@ TIGRATAVA
 You smelled of sweat, olive oil, and three weeks of mountain campfires. Out on the steppe, the north wind carries a carcass scent across half a valley. In the city, in the rocks, you kill well enough in the dark. Out here in the open, the steppe has its own rules. Those auxiliaries were eighty paces from your bend; fifty paces more and the officer's mount would have caught your wind, wheeled, and pinned you in that ditch with six javelins before you cleared the rim.
 
 THANA
-(A short, amused laugh)
 She wasn't wrong, Toria. The wind was coming right off our shoulders toward the road. It was sloppy.
 
 TORIA
@@ -248,7 +246,6 @@ TIGRATAVA
 I took the time to read what was in front of me. She had a fitted leather cuirass over a dark tunic, a wolf-fur mantle, and high winter boots. Local make. And in her hand, she was leaning on a falx—a forward-curving Dacian war-scythe. Right at her boots was a dead Roman in a surveyor's cloak, face down in the red snow, with his wooden measuring cross smashed beside him.
 
 THANA
-(Amused)
 And she was dragging the corpse into the scrub?
 
 TIGRATAVA
@@ -321,7 +318,6 @@ TIATA
 That's why I said, Then tell me.
 
 THANA
-(Soberly)
 Yeah. <pause> That's when the history came tumbling out. I said I wasn't born to a cage. My family had standing—not wealth, but standing, in a town on the coast that many thought too small for pirates to bother with. We were wrong about that. I was fourteen. They didn't take the town. A dozen men came ashore at night, took what they could carry that breathed, and were gone before anyone could raise an alarm.
 
 TIATA
@@ -357,7 +353,6 @@ TORIA
 The cuts add up!
 
 THANA
-(A dry snort)
 They add up to nothing. It's like swatting horseflies off an ox.
 
 TORIA
@@ -378,7 +373,6 @@ TIATA
 Which is why I told you flat, That's not a plan. That's an appetite with a direction.
 
 TORIA
-(Groaning)
 I hated that line.
 
 TIATA
@@ -426,11 +420,9 @@ TIATA
 You didn't drop him immediately. You paused half a breath before the iron took his neck. And when he hit the snow, you stood over him looking like you'd seen a ghost from your own cradle. I asked if you understood what he said.
 
 TORIA
-(Voice dropping, tight and raw)
 I understood every syllable. He said, It isn't personal. I only walk the lines.
 
 THANA
-(Quiet, cynical)
 They always say that.
 
 TORIA
@@ -466,7 +458,6 @@ TORIA
 The whole camp went cold as iron. Even the horses stopped chewing. I thought Tacita was going to draw on her right across the embers.
 
 TACITA
-(Voice low, hoarse, like dry gravel turning over)
 I told you that I was always quiet.
 
 THANA
@@ -475,7 +466,6 @@ Hearing her voice for the first time… it sounded like a door opening that had 
 TIATA
 I told her the truth, quiet is nature, but silence like hers is an iron wall. I asked what made the difference, and... <pause>
 
-(Soberly)
 Yeah, she told us.
 
 TACITA
@@ -485,15 +475,12 @@ Rome bought what he sold.
 That was all there was to tell.
 
 TIATA
-(Gently)
 That was enough. You didn't need to say more.
 
 TORIA
-(A tight, shuddering exhale)
 Gods. It still gives me a shiver, even now.
 
 THANA
-(Looking down into the fire, voice subdued)
 Sold by your own blood to settle a Roman tax ledger. And tossed into Servius's kennels because a daughter wasn't worth the silver.
 
 TIATA
@@ -524,7 +511,6 @@ TIATA
 Kicked the barracks door straight off its leather hinges.
 
 THANA
-(A cold, amused smirk)
 Nine men asleep on straw pallets. Some of them reached for their tunics before they reached for their swords. You don't need a strategy when men are stumbling over their own bedrolls in the pitch dark. Toria took the left bunks, Tiata took the right, and I stood in the doorway to catch the ones who tried to bolt.
 
 TORIA
@@ -558,7 +544,6 @@ TIGRATAVA
 Until I caught the smoke. Half a mile through the spruce, tucked in a hollow. One woman, dressing a wild boar over a spit. Quilted leather, tall boots, and a wolf-fur collar at the throat. Not a Gothic brooch on her, and no kinship markers anywhere near the clearing.
 
 TOVE
-(A hearty, booming laugh)
 And you sat on a dead spruce trunk for a full hour watching me cut pork!
 
 TIGRATAVA
@@ -583,7 +568,6 @@ TIATA
 You don't meet many women alone in those woods who speak Latin that clean. I asked where a Rugian ended up so far south of the Baltic Sea.
 
 TOVE
-(Tossing a pine cone into the flame, tone softening with easy nostalgia)
 Lovely cold water, bitterly cold winters. Beautiful coast. Rome never once bothered sending an eagle up there—nothing to conquer but ice, seal fat, and people who like freezing. But the Goths wanted it. They raided south, swept through our villages, and dragged half of us away in ropes.
 
 TORIA
@@ -667,7 +651,6 @@ TORIA
 Until we hit Dalkingen. That was the stupidest thing I've ever seen a human being build in the woods.
 
 TOVE
-(Laughing)
 A palace gate! In the middle of nowhere! Fine sandstone, carved mouldings, shrines, and a massive bronze statue of Emperor Caracalla perched right over the archway, glaring down the road with his back to the wilderness.
 
 TORIA
@@ -765,7 +748,6 @@ TIATA
 Dacia. Hispania. Greece. Rome. The Baltic. A circle of women who had all left a trail of dead empire behind them. But when I looked at Tigratavā, I realised we'd ridden together across half the continent, and I'd never once asked what drove her off the eastern steppe.
 
 TIGRATAVA
-(Quiet, breathy cadence)
 You never asked.
 
 TIATA
@@ -886,7 +868,6 @@ TIATA
 And I told you to hold.
 
 TORIA
-(Groaning)
 I wanted to drop him! You leave a Roman breathing, he brings the legion back on your heels!
 
 TIATA
@@ -911,11 +892,9 @@ TIATA
 Exactly, because a forgotten outpost in the forest tells its own story when it stops sending reports. But a three-hundred-man fortress? A fortress needs a story it can't control. If you kill five men, the commander writes down barbarian raiders and doubles the rations. But if a shaking recruit walks through the main gate, stripped naked, stammering that seven women slaughtered his file without drawing a breath on ground the commander swore was secure?
 
 THANA
-(A cold, satisfied grin)
 That report doesn't get filed away. That report rots a commander's spine from the inside out. Let them sit behind their high stone walls and wonder what's waiting in the trees.
 
 TOVE
-(Mock offended)
 It was a beautiful little campsite, and the Romans came along and fouled it up with their dead bodies.
 
 TORIA
@@ -949,11 +928,9 @@ NARRATOR
 Right, my turn now. Chapter fifteen - The Tigress of Lorch.
 
 TARAN
-(A raw, mocking laugh)
 Ha! Is that what your notes call me? Probably not wrong. Forget it, I'll tell the story.
 
 NARRATOR
-(A weary sigh)
 Okay.
 
 TARAN
@@ -970,7 +947,6 @@ Watching everything. That morning, two junior officers rode in from Raetia on so
 Taken in Caledonia three years past, he told them. Fought three of my best men to a standstill before they netted her. And even now, three years tamed, she could probably put an edge through a man's throat if you gave her the chance.
 
 THANA
-(Dryly)
 An idiot showing off a wolf he keeps by the hearth.
 
 TARAN
@@ -987,7 +963,6 @@ Then came dusk. Cook-fires burning in the yard, mist rolling in off the western 
 Suddenly, the heavy oak doors banged open. Two sentries hauled a recruit into the hall.
 
 TORIA
-(Grinning)
 Our boy!
 
 TARAN
@@ -1037,11 +1012,9 @@ Suspended in mid-air?
 TARAN
 Hanging straight down into the dark. And right above my knuckles, two sets of hobnailed sandals came marching along the planks.
 
-(A sharp, breathless grin)
 They met right over my head. I could smell the stale garlic on their breath. One of them tapped his spear butt on the wood—two inches from my thumb—and grunted something about the cold wind coming off the hills. The other laughed, spat over the rail, and both turned their backs to walk the other way.
 
 THANA
-(A faint, approving smirk)
 The furthest point of their rotation.
 
 TARAN
@@ -1152,7 +1125,6 @@ TARAN
 I looked around that circle. Seven pairs of eyes, not one of them soft. I didn't beg, and I didn't embellish. I told them, three years ago, Rome dragged me out of Caledonia. Since then, I'd belonged to the Praefectus at Lorch—paraded in front of his dinner guests like a prized hound to prove what the empire does to things it can't kill outright. Then a recruit limped into the hall with a tale about seven women and four dead legionaries on the western road. I didn't wait to hear it a second time. Lifted weapons from the armoury, hid until the deep hours, scaled the rampart, and dropped over the wall. Nobody in that fort knew I was gone yet.
 
 THANA
-(Arms crossed, eyeing her up and down)
 I told you then, a woman doesn't cross unfamiliar ground in the dark on a soldier's rumour unless she's either got nothing left to lose, or she's very good at making people believe she doesn't.
 
 TARAN
@@ -1192,7 +1164,6 @@ THANA
 The wild Caledonian tigress practically dissolved into Tove's wolf mantle.
 
 TARAN
-(A quiet, ragged laugh)
 My whole chest caved in. The red hair, the cold face, the rage—it all just broke for ten heartbeats. A solid, warm arm around my back that didn't want anything from me, didn't want to show me off, didn't order me to swing a wooden blade. For the first time since they took me out of the glens, I let my breath all the way out.
 
 TIATA
@@ -1264,7 +1235,6 @@ The villicus was up before the household.
 VILLICUS
 That wasn't unusual. Same every day. I worked through the morning's accounting—stores, staff, bread, water, the kitchen fires.
 
-(Nervously clearing his throat, wringing his hands)
 And I always check the doorposts. Every morning, without fail. That Caledonian woman—Taran—she should have been standing beside her door by the time the kitchen fires were lit.
 
 I didn't think much of it at first, truly I didn't! The whole household was completely off its rhythm after that half-naked recruit came howling into the hall the night before. Nobody had slept properly. I simply thought she'd dropped five minutes behind. A domestic matter, nothing to trouble the Praefectus with.
@@ -1273,7 +1243,6 @@ PRAEFECTUS
 You should have troubled me immediately!
 
 VILLICUS
-(Cringing slightly, deeply apologetic)
 I tried to, sir! Forgive me, sir, I went back to the stores to tally the oil jars, and when I checked again a quarter-hour later, there was still no sign of her near your quarters, nor anywhere in the kitchens. So I went to her small chamber, eased the latch up as quietly as I could—and my stomach dropped straight into my sandals.
 
 The room was bare. Not messy, not tossed in a struggle—just empty. The straw mattress hadn't even been pressed flat for sleep. And the few pitiful scraps she kept for herself were gone. I stood there in the doorway staring at an empty cot, then I ran straight for your door!
@@ -1297,7 +1266,6 @@ You didn't even look at my face when I hurried up beside you. You just growled, 
 So I told you. Everything. The untouched bed, the empty room, not a trace of her since the evening meal.
 
 PRAEFECTUS
-(Voice dropping, tight with humiliated memory)
 I remember my fingers stopping dead on the bronze strap of my shoulder-plate. I couldn't pull the buckle through.
 
 First, seven women ambush a patrol on ground nobody watches. Now, a Caledonian captive who's stood mute against my wall for three years simply vanishes from her locked chamber inside my own compound.
@@ -1341,7 +1309,6 @@ THANA
 I watched him from the trees. Touching the wounds with two fingers, frowning at the clean steel marks. Then he stood up, chest puffed out, and gave the grand Roman speech, Recover them. Gently. They rode out as my men. They come home as my men.
 
 TOVE
-(Snorting)
 So touching. And to load four dead bodies onto the carts, half his brave boys laid their shields and spears right down in the grass.
 
 TIATA
@@ -1357,7 +1324,6 @@ TIGRATAVA
 He didn't make thirty paces into the pines. I waited until his point man cleared a spruce trunk, drew to my cheek, and loosed. The trilobate head took him dead centre in the throat, buried right down to the goose fletching.
 
 TORIA
-(Grinning)
 His own boots tripped him as he went down. The rest of his squad threw themselves flat in the moss screaming Down! Cover!
 
 THANA
@@ -1418,7 +1384,6 @@ THANA
 And that's when a hand clamped onto his left shoulder from behind, and a gladius teased his jugular.
 
 TACITA
-(A faint, raspy whisper)
 Don't.
 
 THANA
@@ -1467,7 +1432,6 @@ TORIA
 Four mounts down before those fools even understood what hit them! I've never seen a Roman line unravel that fast. One moment they were loading corpses, the next they were screaming in the dirt under their own horses.
 
 TIGRATAVA
-(Quietly)
 They never had a chance to hold formation. They broke their own ranks chasing two shouts that weren't even where the real steel was waiting. By the time Marcellus realised the horses were the target, half his century was still belly-down in the northern trees looking the wrong way.
 
 TIATA
@@ -1486,7 +1450,6 @@ TOVE
 I reached over and knocked my shoulder square against hers. First time with us, and already cleaner than half the recruits a Roman drillmaster claims credit for.
 
 TARAN
-(Running a thumb slowly down the bow's wood, smile softening)
 I've held a bow longer than I've held anything else in this life. This very stave. Just not for three years.
 
 TIATA
@@ -1591,7 +1554,6 @@ TOVE
 I walked over and dropped a folded bundle of grey wool right on the moss in front of his knees. That's the choice, I said. Wear it, or don't. I don't care either way, but you might.
 
 THANA
-(Amused)
 A peasant girl's rough wool dress. Frayed at the hem, worn soft at the seams. He stared at it like it was a coiled viper and turned his chin away.
 
 I'll manage, he muttered.
@@ -1621,7 +1583,6 @@ I stopped, bent down, and scooped the grey wool off the dirt. Can't have you cat
 I called across the fire to Taran. Help me dress the sweet lad, if you don't mind. I think he took his virtus off with his armour and he wants his dress on now.
 
 TARAN
-(A sharp, bright grin)
 Oh, I didn't mind at all! I came right over, drew the Praefectus's own dagger from my belt, and held it right in front of Marcellus's nose while I sliced the cord off his wrists.
 
 He watched my hands the whole time. He knew those hands—three years standing idle by his cousin's wall, only allowed to hold wood for his dinner guests' amusement. And he knew the brass pommel on that knife, too.
@@ -1644,11 +1605,9 @@ TIGRATAVA
 So I explained it to her. It's the Romans' idea of what makes a man. They think only men have the ability to act decisively under pressure.
 
 TORIA
-(Bursting into laughter)
 I fell about laughing at that! Well, he made a decision all right!
 
 THANA
-(Laughing through her nose)
 I tell you, Virtus! He looked more like a virgin then!
 
 TOVE
@@ -1812,7 +1771,6 @@ And beside a silver birch at the edge of the grass… a figure curled in the dir
 
 I was the first out of the saddle. First across the moss. I dropped to both knees beside him, caught his shoulder, and turned his face up out of the pine needles.
 
-(Voice going hollow)
 The same Marcellus I'd grown up beside. The same cousin whose arm I'd gripped at my own gate six days earlier. Wearing a ragged grey peasant woman's dress. No ropes on his wrists. No shackles on his ankles. Nothing holding him there at all.
 
 His eyes came up and met mine. Flat. Empty. Not a flicker of recognition. I said his name—twice—and he didn't make a sound. Didn't even blink.
@@ -1826,7 +1784,6 @@ I stood up like a man made of lead while two soldiers stooped and lifted him bet
 We didn't search the brush. We didn't count the bedrolls twice. We turned around and marched straight back to the fort the way we came, every single man among us sweating through his wool, certain that several pairs of merciless eyes were watching our backs.
 
 TORIA
-(Bursting out)
 We're back!
 Oh, and we were watching! The second the last terrified legionary stumbled out of earshot down that track, I thought I was going to split my ribs laughing!
 
@@ -1848,7 +1805,6 @@ THILDA
 It wasn't going to stay buried at Lorch, though. Whatever he wrote would go up the road to some desk clerk who's never breathed this forest's air. That man reads numbers he can't square, and he gets two choices, believe it, and admit the frontier is rotting from the inside; or doubt it, and wait for the next courier to prove him wrong. Either way, he loses sleep. Fear climbs a chain of command slower than it drops down one, but it climbs all the same.
 
 TOVE
-(Grinning wide)
 That's the part I like best! Not just Lorch. Whoever sits above the man who sits above the Praefectus. Some soft-handed magistrate who's never even heard of this place, staring at a parchment that says eight women tore up a century and sent a Roman officer home in a girl's dress, and nobody can explain how! That's not a bad week for one fort anymore. That's the whole of Rome on its head!
 
 THANA
@@ -1858,7 +1814,6 @@ TOVE
 Was I? Rome's whole trick is convincing everybody alive that the ladder can never flip. Man over woman. Master over slave. Citizen over everyone else. Put one officer in the exact rag he'd throw at one of us, tether him to a tree the exact way he tethered Taran for three years, and you haven't just broken one centurion. You've proved to every terrified soldier in that yard that the order isn't carved in stone. It only looked fixed because nobody had the nerve to turn it around on them!
 
 THANA
-(Dropping her head back against a fallen log, snorting dryly)
 Maybe not on its head just yet. Still—we had it on its knees, at least.
 
 THILDA
@@ -1870,11 +1825,9 @@ TARAN
 Genu, I told her. The Knee. Every officer in that house cursed it at morning muster. Swore a wall with a crook in its leg was twice the headache to guard.
 
 THANA
-(A short, sharp bark of laughter)
 Too busy watching the knee to see us coming up behind the hamstring.
 
 TARAN
-(Voice dropping, cool and razor-thin)
 I wasn't laughing then. You can stand the whole empire on its head if it pleases you, I told them. I only care what it's done to the brute who used to toss me a wooden stick and call himself generous. Three years he let his cousin parade me across that hall like a dog taught to sit on command. Tonight, half his garrison is lying awake in the dark, staring at their own doors, wondering if the thing they can't see is already inside the room.
 I only wanted that one house to learn it isn't safe.
 
@@ -1930,7 +1883,6 @@ PRISCUS
 So it went on the pile with the rest.
 
 CASSIUS
-(Shrugging)
 I was already turning back to my own desk. We'd had worse off that stretch that month, from officers who kept steadier hands while holding the reed.
 
 PRISCUS
@@ -2089,7 +2041,6 @@ Feminitas outweighs Disciplina, he said. I have seen Virtus in women beyond anyt
 Then his chin dropped back to his chest, and he said nothing more.
 
 PRAEFECTUS
-(Sharp, genuinely caught off guard)
 He spoke to you? You never breathed a word of that to me.
 
 LIGARIUS
@@ -2115,7 +2066,6 @@ LIGARIUS
 I had never seen terror like that in seasoned soldiers. Even you stayed back with them.
 
 RUFINUS
-(Sheepishly)
 Someone had to, sir. If I'd walked in behind you, those four would have bolted straight back to Lorch.
 
 LIGARIUS
@@ -2169,7 +2119,6 @@ THANA
 That was the best part of the morning. The moment our clearing came into view, the escort's nerve snapped clean in half.
 
 TOVE
-(Snorting)
 You didn't need to be within earshot to read that argument! The centurion—Rufinus, was it?—started barking orders, pointing at the trees, clearly laying down the law. Those four legionaries just stood there with their boots nailed to the moss. Wouldn't move an inch.
 
 THILDA
@@ -2197,7 +2146,6 @@ THANA
 Yes, because the boy from the first patrol would have reported seven, and nobody in that second attack would have been able to count anything.
 
 TARAN
-(Jaw tightening slightly)
 I didn't like it. Eight bedrolls meant one too many, and I'd only been gone from Lorch a week. I was sure he'd figure out I was there.
 
 TIATA
@@ -2215,7 +2163,6 @@ THANA
 I still don't know why we didn't send it with the courier boys who'd just left.
 
 TOVE
-(Grinning)
 Yes, because it would be nice to have a warm welcome when we visited.
 
 TARAN
@@ -2263,14 +2210,12 @@ TORIA
 They walked right around the corner into a wall of wood and iron. Thilda planted her tower shield across half the track, and Thana locked her oval shield right beside it. Those five auxiliaries stopped dead and barely got their own shields off their shoulders.
 
 TARAN
-(High-pitched deafening scream)
+Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaarrgh!!!
 
 TIATA
-(Crossly)
 Did you have to do that again? You make me jump every time you do it.
 
 TARAN
-(Laughing)
 Why else do you think I do it?
 
 Anyway, that's the noise I made when I dropped straight out of the oak boughs. I landed right in the middle of their file with both daggers flying.
@@ -2282,11 +2227,9 @@ THANA
 And the last man at the tail of the file didn't even get to turn around before the skin on his neck became intimately acquainted with Domino Gladio.
 
 TACITA
-(Low, harsh rasp)
 Stay.
 
 THANA
-(Laughing)
 He had no option, Tacita!
 
 TIATA
@@ -2300,7 +2243,6 @@ TOVE
 That was when I caught sight of the blood welling out of Toria's right bracer. One of those bastards had clipped her forearm deeper than she let on. I grabbed her wrist, pulled the bracer off, and started wrapping linen round it on the spot. She was grimacing like a gorgon, but trying to make out it was nothing. You'll live, I told her. But you're done for today.
 
 TORIA
-(Grunting)
 I could've kept going! Still, you and Thana hauled me off back toward the new camp. They reckon I was leaning on your shoulder.
 
 TOVE
@@ -2331,7 +2273,6 @@ TIATA
 I looked around the circle at all eight faces in the firelight before I voiced my thoughts. I wondered how soon their visitor would be leaving, because there wasn't a side of that fort he could trust.
 
 NARRATOR
-(Sounding very weary)
 Right, moving on. Where were we? Oh yes, go on.
 
 LIGARIUS
@@ -2428,7 +2369,6 @@ TIATA
 They were indeed. I glanced across at Tove in the dark. You had us move camp yesterday. What did you see that I didn't? I asked.
 
 TOVE
-(Shrugging)
 I really don't know, I admitted. I just didn't like how quiet it had been.
 
 TIATA
@@ -2437,14 +2377,12 @@ So I just said, Keep not liking it. It's useful.
 TORIA
 I wasn't watching the column; I was staring at that wide-open fort sitting down in the valley. More than half that garrison had just walked out its own front door. There I was, cradling my bandaged arm, and in front of us was an opportunity we shouldn't miss.
 
-(Laughing)
 Taran thought I was suggesting we take the fort.
 
 TARAN
 Well, you were talking like you intended to do just that! Single-handed!
 
 TORIA
-(Not impressed)
 Ha-ha, very funny! Don't you go poking fun at my bandaged arm. Besides, nobody was suggesting we take the fort. But we could give them a surprise to come home to.
 
 TIATA
@@ -2548,7 +2486,6 @@ I spotted the returning column first, trotting frantically back up the western r
 Below us, a second volley tore into the road. Even up on the crest we could hear horses shrieking and officers cursing in the dust as the whole proud column broke apart under its own walls.
 
 THANA
-(Laughing)
 We didn't do that part!
 
 TIATA
@@ -2639,7 +2576,6 @@ TOVE
 I shook my head, watching the black smoke stain the evening sky. I couldn't believe they just let it burn. Tacita caught my words. What did you say, again?
 
 TACITA
-(Quiet, steady, final)
 Let it burn. Let all of Rome burn.
 
 NARRATOR
@@ -2717,11 +2653,9 @@ NARRATOR
 They didn't rebuild it because—if you'll let me finish—the last significant excavation was carried out in the nineteen-eighties, and...
 
 TORIA
-(Squinting)
 The nineteen-eighties? What kind of calendar is that?
 
 NARRATOR
-(Impatient and loud)
 ... and found the remains preserved under about one point five metres of hillside silt and more recent construction.
 
 THANA
@@ -2746,7 +2680,6 @@ THANA
 Shut up, Toria. What was that last bit? A sequel? We're doing another one?
 
 TARAN
-(Grinning)
 Does the Praefectus show up in Moguntiacum? Because I still owe him a proper farewell.
 
 NARRATOR
@@ -2760,27 +2693,20 @@ Wait—our own profiles? Without you making stuff up about us?
 NARRATOR
 Every last word of it, yours. Now leave!
 
-
-(Exhaling slowly)
 Thank you.
-
 
 To repeat cleanly, without commentary,
 
-(Speaking very fast and flustered)
 Female gladiators were a genuine feature of the Roman arena, recorded by historians such as Tacita, Thana, and ...
 
-(Wailing)
 I give up.
 
-(Sobbing)
 I can't do it. They're too hard to manage.
 
 TORIA
 Can we come back in now?
 
 NARRATOR
-(Sniffing)
 Do whatever you like, I'm going.
 
 TORIA
@@ -2859,7 +2785,6 @@ TORIA
 And she smells like dried mutton and horse leather. Tove told us.
 
 TIGRATAVA
-(Dryly)
 Only to women who step on dry willow twigs beside Roman galleys.
 
 TIATA
@@ -2871,7 +2796,6 @@ THANA
 You make yourself sound very noble. Don't forget to tell them how you like bossing seven other killers around while calling it listening.
 
 TIATA
-(Unbothered)
 I listen because Tigratavā reads ground better than I do, Thana sees how a fight ends, and Tove knows when a camp needs moving before the rest of us feel the itch. Calling it command doesn't make it wiser. When the talking stops...
 Thank you.
 
@@ -2923,7 +2847,6 @@ The night that trembling boy stumbled in talking about seven women and four dead
 The notes call me a contradiction—patient enough to hold a bow steady for hours on a ridge, and crazy enough to drop screaming out of an oak tree straight onto five armoured men with twin daggers flying. And I've still got my tuagh hanging at my belt—never got to swing it at Lorch, either.
 
 TORIA
-(Grinning)
 Don't worry. We've got a whole sequel ahead of us, and you heard the Narrator—the frontier's falling down.
 
 THANA
