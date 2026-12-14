@@ -40,15 +40,15 @@ Praefectus. Refined Roman Italian accented English. A formal, clipped aristocrat
 
 VILLICUS
 I speak with the voice of Puck
-Villicus. Meek Gallo-Roman accented English. A hurried, apologetic cadence with fluttering pitch, soft consonants, and swallowed endings. Nervous, servile, cringing, and perpetually flustered
+Villicus. Meek Gallo-Roman Italian accented English. A hurried, apologetic cadence with fluttering pitch, soft consonants, and swallowed endings. Nervous, servile, cringing, and perpetually flustered
 
 RUFINUS
 I speak with the voice of Achird
-Rufinus. Veteran Raetian-Roman accented English. A steady, grounded military cadence with firm, unhurried consonants and quiet vocal weight. Pragmatic, loyal, firm, and resolute under crisis
+Rufinus. Veteran Raetian-Roman Italian accented English. A steady, grounded military cadence with firm, unhurried consonants and quiet vocal weight. Pragmatic, loyal, firm, and resolute under crisis
 
 DRACO
 I speak with the voice of Fenrir
-Draco. Hard-edged Germanic-Roman accented English. A brisk, soldierly cadence with blunt stops, rough breath, and soot-worn grit. Stoic, dutiful, shaken by disaster, and fiercely practical
+Draco. Hard-edged Germanic-Roman Italian accented English. A brisk, soldierly cadence with blunt stops, rough breath, and soot-worn grit. Stoic, dutiful, shaken by disaster, and fiercely practical
 
 PRISCUS
 I speak with the voice of Fenrir
@@ -64,11 +64,11 @@ Ligarius. Cold Roman Italian accented English. An even, uninflected, calculating
 
 BROCCHUS
 I speak with the voice of Achird
-Brocchus. Gritty Raetian provincial Latin accented English. A dry, unhurried watchman's cadence with rough edges and slightly cheeky upward inflections. Observant, wry, steady, and plain-spoken
+Brocchus. Gritty Raetian provincial Latin Italian accented English. A dry, unhurried watchman's cadence with rough edges and slightly cheeky upward inflections. Observant, wry, steady, and plain-spoken
 
 SENECIO
 I speak with the voice of Orus
-Senecio. Sturdy Raetian-Celtic Latin accented English. A direct, resonant military cadence with firm, unembellished consonants and blunt honesty. Principled, courageous, grounded, and fiercely contemptuous of cowardice
+Senecio. Sturdy Raetian-Celtic Latin Italian accented English. A direct, resonant military cadence with firm, unembellished consonants and blunt honesty. Principled, courageous, grounded, and fiercely contemptuous of cowardice
 
 RAETICUS
 I speak with the voice of Charon
@@ -76,23 +76,23 @@ Raeticus. Proud Raetian-Roman Italian accented English. A theatrical, booming of
 
 BASSUS
 I speak with the voice of Puck
-Bassus. Excitable Raetian-Latin accented English. A quick, slightly breathless cadence with uneven pacing and defensive bursts. Nervous, superstitious, eager to be proved right, and easily rattled
+Bassus. Excitable Raetian-Latin Italian accented English. A quick, slightly breathless cadence with uneven pacing and defensive bursts. Nervous, superstitious, eager to be proved right, and easily rattled
 
 URSIO
 I speak with the voice of Fenrir
-Ursio. Cheeky Raetian-Germanic accented English. A loose, blunt conversational cadence with amused inflections and sharp interruptions. Irreverent, blasé, darkly humorous, and relentlessly plain-spoken
+Ursio. Cheeky Raetian-Germanic Italian accented English. A loose, blunt conversational cadence with amused inflections and sharp interruptions. Irreverent, blasé, darkly humorous, and relentlessly plain-spoken
 
 TERENTIUS
 I speak with the voice of Puck
-Terentius. Young Germanic-Latin accented English. An earnest, slightly hurried cadence with defensive pitch rises and soft provincial vowels. Green, nervous, literal-minded, and easily startled
+Terentius. Young Germanic-Latin Italian accented English. An earnest, slightly hurried cadence with defensive pitch rises and soft provincial vowels. Green, nervous, literal-minded, and easily startled
 
 FLAVUS
 I speak with the voice of Achird
-Flavus. Weary Gallo-Germanic Latin accented English. A low, grumbling, dragging cadence with heavy vowels and flat, muttering endings. Cynical, cold, irritable, and long-suffering
+Flavus. Weary Gallo-Germanic Latin Italian accented English. A low, grumbling, dragging cadence with heavy vowels and flat, muttering endings. Cynical, cold, irritable, and long-suffering
 
 OPTIO VETTIUS
 I speak with the voice of Fenrir
-Optio Vettius. Sharp Germanic-Latin accented English. A snapping, authoritative NCO cadence with brisk, barked stops and biting sarcasm. Irritable, experienced, sharp-tongued, and realistic
+Optio Vettius. Sharp Germanic-Latin Italian accented English. A snapping, authoritative NCO cadence with brisk, barked stops and biting sarcasm. Irritable, experienced, sharp-tongued, and realistic
 
 MARCIUS
 I speak with the voice of Achird
@@ -100,7 +100,7 @@ Marcius. Seasoned Raetian-Roman Italian accented English. A careful, gravelly ca
 
 SEVERUS
 I speak with the voice of Fenrir
-Severus. Gravelly Thracian-Latin accented English. A thick, tired, soot-stained cadence with blunt, heavy consonants and rough breath. Hardworking, humbled, practical, and matter-of-fact
+Severus. Gravelly Thracian-Latin Italian accented English. A thick, tired, soot-stained cadence with blunt, heavy consonants and rough breath. Hardworking, humbled, practical, and matter-of-fact
 
 VALERIUS
 I speak with the voice of Puck
@@ -124,11 +124,11 @@ Caecilius. Pompous urban Roman Italian accented English. A brisk, clipped patric
 
 ALEXANDER
 I speak with the voice of Puck
-Alexander. Youthful Syrian-Greek accented English. A high, breathy, trembling cadence with rushed, nervous phrasing. Timid, neurotic, terrified, whining, and sheltered
+Alexander. Youthful Syrian-Greek Italian accented English. A high, breathy, trembling cadence with rushed, nervous phrasing. Timid, neurotic, terrified, whining, and sheltered
 
 MAMAEA
 I speak with the voice of Capella
-Mamaea. Imperious Syrian-Greek accented English. A cold, crisp aristocratic cadence with slow, lethal enunciation. Ruthless, controlling, commanding, and utterly unimpressed
+Mamaea. Imperious Syrian-Greek Italian accented English. A cold, crisp aristocratic cadence with slow, lethal enunciation. Ruthless, controlling, commanding, and utterly unimpressed
 
 VINDEX
 I speak with the voice of Orus
@@ -136,15 +136,15 @@ Vindex. Loud Norican-Roman Italian accented English. A blustering, booming caden
 
 GUARD
 I speak with the voice of Charon
-Guard. Thick Bavarian-Norican Celtic accented English. A flat, immovable nasal cadence with stubby, unyielding consonants. Stubborn, literal-minded, petty, and unimpressed by rank
+Guard. Thick Bavarian-Norican Celtic Italian accented English. A flat, immovable nasal cadence with stubby, unyielding consonants. Stubborn, literal-minded, petty, and unimpressed by rank
 
 MARCUS
 I speak with the voice of Fenrir
-Marcus. Coarse Norican-Celtic accented English. A loud, rough, barking cadence with heavy, domineering emphasis. Hierarchical, impatient, blunt, and quick to strike subordinates
+Marcus. Coarse Norican-Celtic Italian accented English. A loud, rough, barking cadence with heavy, domineering emphasis. Hierarchical, impatient, blunt, and quick to strike subordinates
 
 SEXTUS
 I speak with the voice of Puck
-Sextus. Youthful Celtic-Norican accented English. A brash, jaunty, slightly breathless cadence with cocky upward inflections. Cheeky, boastful, frozen, and easily distracted by women
+Sextus. Youthful Celtic-Norican Italian accented English. A brash, jaunty, slightly breathless cadence with cocky upward inflections. Cheeky, boastful, frozen, and easily distracted by women
 
 VIBIUS
 I speak with the voice of Achird
@@ -152,19 +152,19 @@ Vibius. Earnest northern Italian accented English. A melodic, eager, slightly tr
 
 HILARUS
 I speak with the voice of Achird
-Hilarus. Timid Alpine-Germanic accented English. A quiet, rushed, breathless cadence with tight, nervous consonants. Meek, fussy, anxious, and subservient
+Hilarus. Timid Alpine-Germanic Italian accented English. A quiet, rushed, breathless cadence with tight, nervous consonants. Meek, fussy, anxious, and subservient
 
 FLORIANUS
 I speak with the voice of Puck
-Florianus. Acidic Dalmatian-Greek accented English. A thin, pinched, monotonous cadence with sharp, prissy enunciation. Pedantic, sour-faced, self-righteous, and obsessed with regulations
+Florianus. Acidic Dalmatian-Greek Italian accented English. A thin, pinched, monotonous cadence with sharp, prissy enunciation. Pedantic, sour-faced, self-righteous, and obsessed with regulations
 
 FAUSTINIANUS
 I speak with the voice of Iapetus
-Faustinianus. Oily Syrian-Greek accented English. A smooth, unctuous, syrupy cadence that cracks into shrill wailing under ruin. Greedy, smug, pompous, and melodramatic
+Faustinianus. Oily Syrian-Greek Italian accented English. A smooth, unctuous, syrupy cadence that cracks into shrill wailing under ruin. Greedy, smug, pompous, and melodramatic
 
 TREBONIUS
 I speak with the voice of Charon
-Trebonius. Cold Danubian-Illyrian accented English. A deep, flat, unyielding cadence with clipped military precision. Rigid, legalistic, immovable, and contemptuous of tavern rumours
+Trebonius. Cold Danubian-Illyrian Italian accented English. A deep, flat, unyielding cadence with clipped military precision. Rigid, legalistic, immovable, and contemptuous of tavern rumours
 
 LICINIUS
 I speak with the voice of Orus
@@ -172,39 +172,39 @@ Licinius. Snooty Roman Italian accented English. A polished, condescending, text
 
 HERMIAS
 I speak with the voice of Puck
-Hermias. Dry Norican-Greek accented English. A smooth, amused, slightly mocking cadence with unhurried phrasing. Sardonic, observant, sharp-eyed, and cynical
+Hermias. Dry Norican-Greek Italian accented English. A smooth, amused, slightly mocking cadence with unhurried phrasing. Sardonic, observant, sharp-eyed, and cynical
 
 APER
 I speak with the voice of Fenrir
-Aper. Hardbitten Norican-Latin accented English. A gravelly, flat, unbothered veteran cadence with blunt, matter-of-fact stops. Cynical, shameless, ruthlessly pragmatic, and perceptive
+Aper. Hardbitten Norican-Latin Italian accented English. A gravelly, flat, unbothered veteran cadence with blunt, matter-of-fact stops. Cynical, shameless, ruthlessly pragmatic, and perceptive
 
 DECURION
 I speak with the voice of Achird
-Decurion. Rough Norican-Latin accented English. A hesitant, defensive, plain-spoken cadence marked by weary sighs. Bewildered, exasperated, honest, and protective of his men
+Decurion. Rough Norican-Latin Italian accented English. A hesitant, defensive, plain-spoken cadence marked by weary sighs. Bewildered, exasperated, honest, and protective of his men
 
 OPTIO
 I speak with the voice of Puck
-Optio. Blunt Norican-Celtic accented English. A grumbling, bewildered, heavy-footed cadence with flat, weary vowels. Practical, put-upon, plain-spoken, and frustrated
+Optio. Blunt Norican-Celtic Italian accented English. A grumbling, bewildered, heavy-footed cadence with flat, weary vowels. Practical, put-upon, plain-spoken, and frustrated
 
 CORNICULARIUS
 I speak with the voice of Achird
-Cornicularius. Crisp Norican-Latin accented English. A quiet, dry, observant cadence with clipped, dutiful phrasing. Deferential, sharp-eyed, and quietly sardonic
+Cornicularius. Crisp Norican-Latin Italian accented English. A quiet, dry, observant cadence with clipped, dutiful phrasing. Deferential, sharp-eyed, and quietly sardonic
 
 OPTIO CALPURNIUS
 I speak with the voice of Fenrir
-Optio Calpurnius. Coarse Pannonian-Latin accented English. A loud, earthy, foul-tempered cadence with heavy consonants and barking rhythm. Tough, perceptive, loyal, and contemptuous of clerks
+Optio Calpurnius. Coarse Pannonian-Latin Italian accented English. A loud, earthy, foul-tempered cadence with heavy consonants and barking rhythm. Tough, perceptive, loyal, and contemptuous of clerks
 
 HELIUS
 I speak with the voice of Puck
-Helius. Fussy Pannonian-Greek accented English. A high, prim, breathless cadence that tips into shrill panic. Anxious, pedantic, bureaucratic, and terrified of fraud charges
+Helius. Fussy Pannonian-Greek Italian accented English. A high, prim, breathless cadence that tips into shrill panic. Anxious, pedantic, bureaucratic, and terrified of fraud charges
 
 BLESCIUS
 I speak with the voice of Iapetus
-Blescius. Gruff Pannonian-Celtic accented English. A thick, rasping, slow-chewed cadence with gravelly vowels and heavy pauses. Working-class, grumpy, experienced, and practical
+Blescius. Gruff Pannonian-Celtic Italian accented English. A thick, rasping, slow-chewed cadence with gravelly vowels and heavy pauses. Working-class, grumpy, experienced, and practical
 
 RUFUS
 I speak with the voice of Achird
-Rufus. Shaking Breucian-Illyrian accented English. A breathless, stammering youthful cadence with swallowed consonants. Terrified, earnest, shivering, and desperate to be believed
+Rufus. Shaking Breucian-Illyrian Italian accented English. A breathless, stammering youthful cadence with swallowed consonants. Terrified, earnest, shivering, and desperate to be believed
 
 VARIANUS
 I speak with the voice of Orus
@@ -212,7 +212,7 @@ Varianus. Overbearing Roman Italian accented English. A heavy, pompous, measured
 
 CENSORINUS
 I speak with the voice of Charon
-Censorinus. Sour Dalmatian-Latin accented English. A tight, nasal, sneering cadence with sharp, accusatory stresses. Cynical, petty, rigid, and suspicious
+Censorinus. Sour Dalmatian-Latin Italian accented English. A tight, nasal, sneering cadence with sharp, accusatory stresses. Cynical, petty, rigid, and suspicious
 
 MARCIANUS
 I speak with the voice of Iapetus
@@ -220,11 +220,11 @@ Marcianus. Senatorial Roman Italian accented English. A refined, irritable, thea
 
 VALENS
 I speak with the voice of Puck
-Valens. Wheezing Pannonian-Greek accented English. A breathless, blustering, apoplectic cadence with rushed, indignant bursts. Pompous, flustered, furious, and easily overwhelmed
+Valens. Wheezing Pannonian-Greek Italian accented English. A breathless, blustering, apoplectic cadence with rushed, indignant bursts. Pompous, flustered, furious, and easily overwhelmed
 
 AFER
 I speak with the voice of Fenrir
-Afer. Grizzled Pannonian-Latin accented English. A low, steady, gravelly cadence with sharp, knowing inflections. Hard-headed, perceptive, dryly cynical, and experienced
+Afer. Grizzled Pannonian-Latin Italian accented English. A low, steady, gravelly cadence with sharp, knowing inflections. Hard-headed, perceptive, dryly cynical, and experienced
 
 TITIANUS
 I speak with the voice of Charon
@@ -244,31 +244,31 @@ Ovid. Classical Roman Italian accented English. A melodic yet sour, grumpy hexam
 
 VETTULENUS
 I speak with the voice of Orus
-Vettulenus. Grizzled Alpine-Celtic Latin accented English. A low, irritable, gravelly cadence with blunt, cynical stops. Skeptical, hard-headed, tired, and no-nonsense
+Vettulenus. Grizzled Alpine-Celtic Latin Italian accented English. A low, irritable, gravelly cadence with blunt, cynical stops. Skeptical, hard-headed, tired, and no-nonsense
 
 AULUS
 I speak with the voice of Puck
-Aulus. Young Pannonian-Latin accented English. A quick, wide-eyed, breathless cadence with nervous pitch lifts. Credulous, earnest, respectful, and easily spooked
+Aulus. Young Pannonian-Latin Italian accented English. A quick, wide-eyed, breathless cadence with nervous pitch lifts. Credulous, earnest, respectful, and easily spooked
 
 BARGEE
 I speak with the voice of Charon
-Bargee. Coarse Danubian river-Latin accented English. A booming, slurred, dramatic tavern cadence with exaggerated stresses. Loud, indignant, superstitious, and theatrical
+Bargee. Coarse Danubian river-Latin Italian accented English. A booming, slurred, dramatic tavern cadence with exaggerated stresses. Loud, indignant, superstitious, and theatrical
 
 RIVERMAN
 I speak with the voice of Achird
-Riverman. Rough Illyrian-Latin accented English. A hurried, hushed, conspiratorial cadence with flat vowels. Gossipy, superstitious, wide-eyed, and jumpy
+Riverman. Rough Illyrian-Latin Italian accented English. A hurried, hushed, conspiratorial cadence with flat vowels. Gossipy, superstitious, wide-eyed, and jumpy
 
 TEAMSTER
 I speak with the voice of Iapetus
-Teamster. Gravelly Dacian-Pannonian accented English. A harsh, nervous, uneven cadence punctuated by barked laughs. Coarse, jittery, superstitious, and blunt
+Teamster. Gravelly Dacian-Pannonian Italian accented English. A harsh, nervous, uneven cadence punctuated by barked laughs. Coarse, jittery, superstitious, and blunt
 
 COURIER
 I speak with the voice of Fenrir
-Courier. Rasping Gaulish-Latin accented English. A croaking, gasping, half-sobbing cadence with raw, exhausted phrasing. Desperate, bitter, physically spent, and urgent
+Courier. Rasping Gaulish-Latin Italian accented English. A croaking, gasping, half-sobbing cadence with raw, exhausted phrasing. Desperate, bitter, physically spent, and urgent
 
 CRISPUS
 I speak with the voice of Achird
-Crispus. Smooth Pannonian-Roman accented English. A quiet, careful, observant cadence with crisp, subordinate restraint. Deferential, dry, perceptive, and steady
+Crispus. Smooth Pannonian-Roman Italian accented English. A quiet, careful, observant cadence with crisp, subordinate restraint. Deferential, dry, perceptive, and steady
 
 LUCIANUS
 I speak with the voice of Orus
@@ -276,11 +276,11 @@ Lucianus. Crisp Roman Italian accented English. A tight, clipped military cadenc
 
 PETRONIUS
 I speak with the voice of Charon
-Petronius. Seasoned Dalmatian-Latin accented English. A dry, steady, gravelly cadence with calm, pragmatic phrasing. Experienced, realistic, loyal, and grim
+Petronius. Seasoned Dalmatian-Latin Italian accented English. A dry, steady, gravelly cadence with calm, pragmatic phrasing. Experienced, realistic, loyal, and grim
 
 GAVIUS
 I speak with the voice of Fenrir
-Gavius. Rough-hewn Pannonian-Latin accented English. A blunt, hoarse, iron-hard cadence with relentless, driven force. Fiercely loyal, fearless, furious at dishonesty, and tough
+Gavius. Rough-hewn Pannonian-Latin Italian accented English. A blunt, hoarse, iron-hard cadence with relentless, driven force. Fiercely loyal, fearless, furious at dishonesty, and tough
 
 DUOVIR PRISCUS
 I speak with the voice of Charon
@@ -288,31 +288,31 @@ Duovir Priscus. Smooth patrician Pannonian-Roman Italian accented English. A pol
 
 MACER
 I speak with the voice of Puck
-Macer. Meek Pannonian-Greek accented English. A high, flustered, hurried cadence with hesitant, apologetic pauses. Timid, defensive, subservient, and nervous
+Macer. Meek Pannonian-Greek Italian accented English. A high, flustered, hurried cadence with hesitant, apologetic pauses. Timid, defensive, subservient, and nervous
 
 TROOPER
 I speak with the voice of Achird
-Trooper. Winded Pannonian-Celtic accented English. A quick, defensive, breathless cadence with gritty consonants. Blunt, put-upon, grumbling, and exhausted
+Trooper. Winded Pannonian-Celtic Italian accented English. A quick, defensive, breathless cadence with gritty consonants. Blunt, put-upon, grumbling, and exhausted
 
 SERTORIUS
 I speak with the voice of Iapetus
-Sertorius. Hoarse Pannonian-Latin accented English. A strained, defensive, barking cadence with blunt military stops. Dutiful, harried, defensive, and practical
+Sertorius. Hoarse Pannonian-Latin Italian accented English. A strained, defensive, barking cadence with blunt military stops. Dutiful, harried, defensive, and practical
 
 SENTRY
 I speak with the voice of Puck
-Sentry. Rattled Illyrian-Latin accented English. A quick, anxious, defensive cadence with earnest, rushed explanations. Nervous, jumpy, and desperate to avoid punishment
+Sentry. Rattled Illyrian-Latin Italian accented English. A quick, anxious, defensive cadence with earnest, rushed explanations. Nervous, jumpy, and desperate to avoid punishment
 
 SABINUS
 I speak with the voice of Achird
-Sabinus. Weary Pannonian-Roman accented English. A low, groaning, candid cadence with heavy, tired breaths. Practical, honest, overwhelmed, and straightforward
+Sabinus. Weary Pannonian-Roman Italian accented English. A low, groaning, candid cadence with heavy, tired breaths. Practical, honest, overwhelmed, and straightforward
 
 SEVERINUS
 I speak with the voice of Achird
-Severinus. Blunt Dalmatian-Latin accented English. A sharp, exasperated, authoritative cadence with clipped municipal urgency. Protective, irritable, realistic, and bold
+Severinus. Blunt Dalmatian-Latin Italian accented English. A sharp, exasperated, authoritative cadence with clipped municipal urgency. Protective, irritable, realistic, and bold
 
 BITO
 I speak with the voice of Iapetus
-Bito. Gruff Pannonian-Celtic accented English. A thick, slow, surly cadence with heavy, stubborn consonants. Grumpy, practical, proud of his craft, and unimpressed by rank
+Bito. Gruff Pannonian-Celtic Italian accented English. A thick, slow, surly cadence with heavy, stubborn consonants. Grumpy, practical, proud of his craft, and unimpressed by rank
 
 CELSUS
 I speak with the voice of Puck
@@ -320,51 +320,51 @@ Celsus. Cold Gallo-Roman Italian accented English. A sharp, clipped, arrogant st
 
 GALLUS
 I speak with the voice of Achird
-Gallus. Blunt Rhine-Germanic Latin accented English. A heavy, hoarse, exhausted cadence with bleak, unvarnished phrasing. Grim, realistic, tired, and straightforward
+Gallus. Blunt Rhine-Germanic Latin Italian accented English. A heavy, hoarse, exhausted cadence with bleak, unvarnished phrasing. Grim, realistic, tired, and straightforward
 
 LUCIUS CASSIUS
 I speak with the voice of Iapetus
-Lucius Cassius. Ice-cold Brigetio-Roman accented English. A flat, unhurried, razor-sharp cadence with zero emotional warmth. Analytical, incisive, unruffled, and quietly threatening
+Lucius Cassius. Ice-cold Brigetio-Roman Italian accented English. A flat, unhurried, razor-sharp cadence with zero emotional warmth. Analytical, incisive, unruffled, and quietly threatening
 
 GERMANIC DECURION
 I speak with the voice of Orus
-Germanic Decurion. Thick Alemannic-Germanic accented English. A blunt, guttural, unapologetic cadence with rough, heavy stops. Coarse, practical, and annoyed by staff incompetence
+Germanic Decurion. Thick Alemannic-Germanic Italian accented English. A blunt, guttural, unapologetic cadence with rough, heavy stops. Coarse, practical, and annoyed by staff incompetence
 
 GROOM
 I speak with the voice of Puck
-Groom. Nervous Thracian-Pannonian accented English. A fast, defensive, intimidated cadence with swallowed words. Cowardly, anxious, and eager to shift blame
+Groom. Nervous Thracian-Pannonian Italian accented English. A fast, defensive, intimidated cadence with swallowed words. Cowardly, anxious, and eager to shift blame
 
 POSTERN CORPORAL
 I speak with the voice of Charon
-Postern Corporal. Freezing Illyrian-Pannonian accented English. A shivering, grumbling, defensive cadence with flat, unapologetic delivery. Misery-worn, lazy, and blunt
+Postern Corporal. Freezing Illyrian-Pannonian Italian accented English. A shivering, grumbling, defensive cadence with flat, unapologetic delivery. Misery-worn, lazy, and blunt
 
 MANCIPES
 I speak with the voice of Puck
-Mancipes. Flustered Illyrian-Pannonian accented English. An indignant, sharp, officious cadence with quick, offended spikes. By-the-book, rattled, and defensive
+Mancipes. Flustered Illyrian-Pannonian Italian accented English. An indignant, sharp, officious cadence with quick, offended spikes. By-the-book, rattled, and defensive
 
 EXACTOR
 I speak with the voice of Orus
-Exactor. Pompous Norican-Roman accented English. A high, furious, clipped treasury cadence with outraged emphasis. Arrogant, ruffled, and self-important
+Exactor. Pompous Norican-Roman Italian accented English. A high, furious, clipped treasury cadence with outraged emphasis. Arrogant, ruffled, and self-important
 
 STATIONMASTER
 I speak with the voice of Achird
-Stationmaster. Ruffled Pannonian-Celtic accented English. A defensive, breathless, tight cadence with nervous hesitation. Officious, intimidated, and cautious
+Stationmaster. Ruffled Pannonian-Celtic Italian accented English. A defensive, breathless, tight cadence with nervous hesitation. Officious, intimidated, and cautious
 
 GATE GUARD
 I speak with the voice of Charon
-Gate Guard. Earnest Pannonian-Latin accented English. A steady, startled, respectful cadence with clear, simple phrasing. Dutiful, observant, and shocked
+Gate Guard. Earnest Pannonian-Latin Italian accented English. A steady, startled, respectful cadence with clear, simple phrasing. Dutiful, observant, and shocked
 
 VARRO
 I speak with the voice of Fenrir
-Varro. Deadpan Rhine-Germanic accented English. A flat, dead-beat, blunt cadence with rough, tired consonants. Candid, unimpressed, exhausted, and realistic
+Varro. Deadpan Rhine-Germanic Italian accented English. A flat, dead-beat, blunt cadence with rough, tired consonants. Candid, unimpressed, exhausted, and realistic
 
 MAXIMINUS
 I speak with the voice of Charon
-Maximinus. Heavy, booming Thracian accented English. A deep, grinding cadence like millstones with harsh, guttural consonants and brutal, clipped rhythms. Massive, terrifying, raging, ruthless, and utterly impatient
+Maximinus. Heavy, booming Thracian Italian accented English. A deep, grinding cadence like millstones with harsh, guttural consonants and brutal, clipped rhythms. Massive, terrifying, raging, ruthless, and utterly impatient
 
 RECRUIT
 I speak with the voice of Puck
-Recruit. Shaken Gallo-Germanic Latin accented English. A tremulous, breathless youthful cadence with halting stops and nervous stammers. Shell-shocked, terrified, earnest, and completely overwhelmed by trauma
+Recruit. Shaken Gallo-Germanic Latin Italian accented English. A tremulous, breathless youthful cadence with halting stops and nervous stammers. Shell-shocked, terrified, earnest, and completely overwhelmed by trauma
 
 AIDE
 I speak with the voice of Puck
@@ -376,11 +376,11 @@ Marcellus. Hollow patrician Roman Italian accented English. A quiet, ghostly, mo
 
 SOLDIER
 I speak with the voice of Fenrir
-Soldier. Gritty Danubian-Latin accented English. A rough, soldierly, barked cadence with blunt plosives and breathy urgency under fire. Alert, reactive, rough-hewn, and disciplined under crisis
+Soldier. Gritty Danubian-Latin Italian accented English. A rough, soldierly, barked cadence with blunt plosives and breathy urgency under fire. Alert, reactive, rough-hewn, and disciplined under crisis
 
 SECOND SOLDIER
 I speak with the voice of Achird
-Second Soldier. Weary Raetian-Latin accented English. A low, gravelly, sceptical cadence with dry vowels and flat dismissive inflections. Blunt, unbothered, cynical, and argumentative
+Second Soldier. Weary Raetian-Latin Italian accented English. A low, gravelly, sceptical cadence with dry vowels and flat dismissive inflections. Blunt, unbothered, cynical, and argumentative
 
 RUNNER
 I speak with the voice of Puck
@@ -388,7 +388,7 @@ Runner. Gasping urban Italian accented English. A frantic, winded, stammering ca
 
 RIDER
 I speak with the voice of Fenrir
-Rider. Wind-bitten Norican-Latin accented English. A hoarse, road-weary cadence marked by dust-thickened consonants and blunt, unvarnished delivery. Exhausted, plain-spoken, dutiful, and stoic
+Rider. Wind-bitten Norican-Latin Italian accented English. A hoarse, road-weary cadence marked by dust-thickened consonants and blunt, unvarnished delivery. Exhausted, plain-spoken, dutiful, and stoic
 
 OFFICER
 I speak with the voice of Orus
@@ -396,19 +396,19 @@ Officer. Smug Raetian-Roman Italian accented English. A relaxed, indifferent pro
 
 LUCIUS
 I speak with the voice of Puck
-Lucius. Casual Norican-Celtic accented English. A jaunty, loose-tongued cavalry cadence with cheeky upward lilts and amused chuckles. Irreverent, gossipy, relaxed, and cheerful
+Lucius. Casual Norican-Celtic Italian accented English. A jaunty, loose-tongued cavalry cadence with cheeky upward lilts and amused chuckles. Irreverent, gossipy, relaxed, and cheerful
 
 SECUNDUS
 I speak with the voice of Achird
-Secundus. Coarse Pannonian-Latin accented English. A dry, grumbling, irreverent cadence punctuated by rattling dice and cynical snorts. Sarcastic, lazy, outspoken, and contemptuous of officers
+Secundus. Coarse Pannonian-Latin Italian accented English. A dry, grumbling, irreverent cadence punctuated by rattling dice and cynical snorts. Sarcastic, lazy, outspoken, and contemptuous of officers
 
 AUXILIARY
 I speak with the voice of Fenrir
-Auxiliary. Choking Thracian-Latin accented English. A raspy, dust-stifled, shouting cadence with raw consonants and alarmed pauses. Hardworking, strained, frightened, and quick to flee falling stone
+Auxiliary. Choking Thracian-Latin Italian accented English. A raspy, dust-stifled, shouting cadence with raw consonants and alarmed pauses. Hardworking, strained, frightened, and quick to flee falling stone
 
 DOMITIUS
 I speak with the voice of Charon
-Domitius. Stern north-Italian Roman accented English. A commanding, resonant, iron-hard military cadence with crisp, formal consonants. Professional, resolute, disciplined, and strictly by the book
+Domitius. Stern north-Roman Italian accented English. A commanding, resonant, iron-hard military cadence with crisp, formal consonants. Professional, resolute, disciplined, and strictly by the book
 
 STAFF OFFICER
 I speak with the voice of Orus
@@ -416,32 +416,32 @@ Staff Officer. Smooth senatorial Roman Italian accented English. A polished, ten
 
 FIRST SENTRY
 I speak with the voice of Achird
-First Sentry. Low, grumbling Illyrian-Latin accented English. A dragging, cold-weary, muttering cadence marked by tired sighs and flattened consonants. Bored, freezing, cynical, and desperate for his shift to end
+First Sentry. Low, grumbling Illyrian-Latin Italian accented English. A dragging, cold-weary, muttering cadence marked by tired sighs and flattened consonants. Bored, freezing, cynical, and desperate for his shift to end
 
 SECOND SENTRY
 I speak with the voice of Fenrir
-Second Sentry. Curt Pannonian-Latin accented English. A short, snapping, guarded cadence with clipped consonants and hushed discipline. Cautious, superstitious, alert, and strictly vigilant
+Second Sentry. Curt Pannonian-Latin Italian accented English. A short, snapping, guarded cadence with clipped consonants and hushed discipline. Cautious, superstitious, alert, and strictly vigilant
 
 SMITH
 I speak with the voice of Iapetus
-Smith. Gruff Danubian-Celtic accented English. A heavy, soot-worn, rumbling cadence with thick, stubborn vowels and conspiratorial drops. Disgruntled, hardworking, suspicious of soldiers, and blunt
+Smith. Gruff Danubian-Celtic Italian accented English. A heavy, soot-worn, rumbling cadence with thick, stubborn vowels and conspiratorial drops. Disgruntled, hardworking, suspicious of soldiers, and blunt
 
 GRAIN FACTOR
 I speak with the voice of Puck
-Grain Factor. Hushed, gossipy Pannonian-Greek accented English. A quick, whispering, venomous cadence with sharp, secretive inflections. Observant, cynical, nervous, and quick to spread panic
+Grain Factor. Hushed, gossipy Pannonian-Greek Italian accented English. A quick, whispering, venomous cadence with sharp, secretive inflections. Observant, cynical, nervous, and quick to spread panic
 
 RHINE TROOPER
 I speak with the voice of Fenrir
-Rhine Trooper. Blunt Rhine-Germanic Latin accented English. A low, guttural, glottal-stopped soldierly cadence with rough consonants and unimpressed sneers. Hard-bitten, arrogant, weather-beaten, and contemptuous of provincial garrisons
+Rhine Trooper. Blunt Rhine-Germanic Latin Italian accented English. A low, guttural, glottal-stopped soldierly cadence with rough consonants and unimpressed sneers. Hard-bitten, arrogant, weather-beaten, and contemptuous of provincial garrisons
 
 SCOUT
 I speak with the voice of Achird
-Scout. Crisp Gallo-Germanic Latin accented English. A steady, clipped reconnaissance cadence with dry, factual delivery and measured breath. Observant, sharp-eyed, professional, and unflappable
+Scout. Crisp Gallo-Germanic Latin Italian accented English. A steady, clipped reconnaissance cadence with dry, factual delivery and measured breath. Observant, sharp-eyed, professional, and unflappable
 
 STABLE-BOY
 I speak with the voice of Puck
-Stable-Boy. Groggy Pannonian-Celtic accented English. A sleepy, confused, whining cadence with slurred vowels and startled squeaks. Bewildered, intimidated, slow to wake, and easily cowed
+Stable-Boy. Groggy Pannonian-Celtic Italian accented English. A sleepy, confused, whining cadence with slurred vowels and startled squeaks. Bewildered, intimidated, slow to wake, and easily cowed
 
 URBAN CORPORAL
 I speak with the voice of Achird
-Urban Corporal. Bitter Pannonian-Illyrian accented English. A low, muttering, defensive cadence with clipped consonants and resentful undertones. Cynical, put-upon, weary, and eager to shift blame onto the legionaries
+Urban Corporal. Bitter Pannonian-Illyrian Italian accented English. A low, muttering, defensive cadence with clipped consonants and resentful undertones. Cynical, put-upon, weary, and eager to shift blame onto the legionaries
