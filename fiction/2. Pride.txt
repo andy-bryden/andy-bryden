@@ -13,10 +13,9 @@ SENECIO
 Aye, and when I came up the stair after sunrise, I stood looking west for a good while before I asked if it was the same fire from the day before.
 
 BROCCHUS
-(sotto voce, winking)
+(sotto voce)
 As if it would have been a different one. 
 
-(normal voice again)
 It was the same one, as I told you then. Night watch swore it had glowed all night without changing at all towards dawn.
 
 SENECIO
@@ -32,7 +31,6 @@ Every one of them looking straight at a pillar of smoke and logging all quiet. T
 Now, before you meet him, you need to know a few things about him. Praefectus Alae Marcus Aurelius Antoninus Raeticus had been raised in Raetia under the emperor Marcus Aurelius Antoninus Augustus—known in his later years as Caracalla. His father had named him in the emperor's honour, and he had always felt a personal attachment to the Leemess Gate at Dalkingen, where a bronze statue of his namesake stood above the portal. When he received his posting to Aalen, he knew the favour of the gods was with him, because it made him guardian of the monument to his own namesake. Shh... here he is now.
 
 RAETICUS
-(weary)
 I heard that, and there's no denying that it did make me the guardian of the shrine! And I didn't brush your smoke aside for a heartbeat, Senecio, whatever grumbling went round the stables later. Though I did ask why nobody had brought it to my table the day before when the smoke was first sighted.
 
 SENECIO
@@ -200,11 +198,9 @@ THILDA
 Taran and I had the north trees.
 
 TARAN
-(Not hiding the satisfaction in it)
 One shot. I put a broadhead straight into a man's saddle horn, close enough he'd have felt it pass his leg. You should have heard him yelp.
 
 THILDA
-(Dryly)
 He wasn't quiet about it.
 
 TARAN
@@ -223,14 +219,12 @@ THILDA
 That last shot was great. You took the crest clean off the decurion's helmet.
 
 TARAN
-(Laughing)
 Right outside his own gate, in front of however many men watching from the wall.
 
 TOVE
 The rooster lost his tail. He didn't have much left to crow about.
 
 TORIA
-(Still put-out)
 You had all the excitement that day. I just wanted to be closer to the action. Even if I couldn't fight till my arm healed, I could at least watch the fun.
 And you, Tove, pretended to be all heartbroken about me not wanting to stay in your 'nice little hollow with good water and thick cover'.
 
@@ -356,11 +350,9 @@ RAETICUS
 That's because there was nothing to report. I told Senecio to see the men fed, have the horses seen to, and get some rest himself.
 
 SENECIO
-(hesitating)
 Sir, that wasn't all. I couldn't help pointing out that Moguntiacum was bound to hear about Lorch sooner or later from somebody, and suggested word might be better coming from us first.
 
 RAETICUS
-(stiffening)
 You did not need to bring that up again. I made it plain enough then, that word would come from whoever held that command, when they chose to send it. Lorch was never mine to lose, Senecio. I wasn't about to write a dispatch inviting the governor to ask why sixty of my troopers spent a day combing another province's ashes for an enemy that was clearly never there. Not for an arrow and a cold fire. And there was absolutely no need to mention that again now.
 
 NARRATOR
@@ -374,15 +366,12 @@ TOVE
 I was standing by the gap in the trees with a crust of dry bread in one hand, looking east across the open ground, and I nodded toward that low stone square out on the flat. Well, that second fort's still there, I said.
 
 THANA
-(chuckling)
 I couldn't help myself, I mean, what a daft thing to say. I turned to her and said, I guess it would be. Even Lorch didn't get up and move during the night.
 
 TOVE
-(Glaring at her)
 Alright, alright. You're still proud of that comeback, aren't you?
 
 THILDA
-(pacifying)
 Cool down, girls.
 
 I stepped over beside Tove before she decided to hit Thana with the bread, and told them it was Buch—an auxiliary cohort. Part-mounted, though nothing like Aalen's heavy horse. Mostly foot soldiers minding the road and the towers, and taking their turn at the gate at Dalkingen. At the mention of a gate, Taran nearly fell off her log!
@@ -397,7 +386,6 @@ THILDA
 I think you got it after I explained that this one wasn't any ordinary gate—it was a monument. Fine stone, arched, built like an imperial palace right in the middle of the woods so Rome could show the tribes to the north what an emperor looks like.
 
 TORIA
-(Snorting)
 What an emperor's backside looks like! That's all that was visible from the north. 
 
 THANA
@@ -419,11 +407,9 @@ TOVE
 Toria seemed to think she was going with you, but I put a stop to that foolish notion! She was not going anywhere until that arm of hers healed.
 
 TORIA
-(laughing)
 That's right. I tried waving my fingers right under your nose—Look, I can move my fingers fine—OWW! That actually really hurt. Bad.
 
 TOVE
-(Smirking)
 As I said then, You'll learn one day, I suppose. Do you think you have yet?
 
 TORIA
@@ -436,11 +422,9 @@ TARAN
 Yeah, that's when I offered to check out Buch. After three years at Lorch, I'd learned what a Roman garrison sounds like when it changes the watch—I just needed a ridge above the gate, and I'd tell you in no time flat how many men walk it. Then Tiata had the hide to say she was coming with me, like she thought I needed minding, or something. 
 
 TIATA
-(Coolly)
 It wasn't that at all, Taran. I figured you could explain the workings of a fort to me. If we had to touch Buch, I wanted to know how it functioned.
 
 TARAN
-(Half-smiling)
 Uh-huh. That's what you said then, too. I still wasn't entirely convinced.
 
 TIGRATAVA
@@ -476,7 +460,6 @@ TIGRATAVA
 Eight foot soldiers from Buch. When I settled into the scrub, three were sitting on a bench rolling knucklebones with their shields propped against the stone, while a fourth leaned on a spear. A farm wagon loaded with hay rolled up from the south, the driver handed down a copper coin, the sentry pocketed it without blinking, and the wagon creaked straight through into the forest.
 
 TARAN
-(Snorting)
 Sounds like Rome. Half a century of frontier defence for the price of a copper piece.
 
 TIGRATAVA
@@ -484,7 +467,6 @@ Behind the arch sat a timber guardhouse with an empty stair climbing to the catw
 Broad-chested, they were. Heavy-legged frontier beasts—not built for speed, just sturdy, with plenty of weight behind their collars. They were kept there for dragging timber and clearing the ditch along the wall. And hanging right along the pen rail on wooden pegs were their harness collars, heavy hemp traces, and a stout oak swingle-tree, iron-shod for hauling logs.
 
 TOVE
-(Appreciative)
 And that was a very useful detail. A pair of good draught beasts with heavy traces sitting right next to a woodpile.
 
 TIGRATAVA
@@ -533,21 +515,18 @@ TIGRATAVA
 That's what made me listen closer. The guard tossed the dice with a sharp rattle and snapped right back—Tell that to Praefectus Raeticus next time he rides up from Aalen with his nose in the air! He's the one who thinks the bronze belongs to him. Thinks he's Caracalla's long-lost nephew just because his old man burdened him with three names of imperial virtue. Marcus Aurelius Antoninus Raeticus! If he loves the scowling bastard so much, he can send his own cavalry out to scrape the bird lime off his ears!
 
 THANA
-(Laughing)
 Scrape the bird lime off his ears! Oh, pity that guard was a Roman. He actually had a sense of humour.
 
 TIGRATAVA
 Both riders barked a laugh and warned him—You let him hear you say that, Secundus, and you'll be digging ditches at Aalen till the snow flies. And Secundus just muttered back, scooping up his coppers, He won't hear it. He's too busy admiring his own reflection.
 
 THANA
-(Smirking, leaning forward)
 And that, my friends, was our cue. Lorch had been ruined by a cousin. Now we had an emperor's nephew by usurpation.
 
 TIATA
 And he was looking the wrong way. Aalen's commander thought the danger was still sitting in the west.
 
 TOVE
-(Grinning)
 I had said it back on the Danube—that's a lot of good bronze to leave standing in the woods.
 
 TORIA
@@ -568,7 +547,6 @@ TOVE
 You had the best seat in the house, little sister! Straight view down through the branches to the gate, the timber shack, and the empty road to Buch.
 
 TORIA
-(Snorting)
 A lovely view of everyone else having the fun. I whispered, Don't take all morning about it, and you gave me that annoying little pat on the arm and slipped down the slope with the rest of them.
 
 THANA
@@ -586,7 +564,6 @@ TARAN
 Then it was my turn! Six men still snoring behind a heavy bull-hide door-screen, and I still had that Caledonian tuagh hanging at my belt—the one I never even got to swing back at Lorch.
 
 THANA
-(Dryly)
 Oh, she’d been itching to throw that thing for a month.
 
 TARAN
@@ -614,7 +591,6 @@ THANA
 And the last man backed toward the bench with both hands in the air—and walked straight into Tacita behind him. Under a minute, start to finish. Buch still fast asleep a mile and a half down the valley.
 
 TARAN
-(Grinning)
 And I still had to step inside that dark shack to wrench my tuagh back out of the oak post. Wouldn't leave my best iron behind for Rome.
 
 TOVE
@@ -644,7 +620,6 @@ TIATA
 That was the signal. Tove, Thana, and Tacita dropped the halters, and all six of us broke back across the apron toward Toria and the horses—leaving Taran by the woodpile with flint and steel in hand.
 
 TORIA
-(Leaning forward, eyes bright)
 I saw the whole end from the hazel ridge! Taran crouched down, struck the steel once into a handful of birch bark, and—WHOOSH! The flame hit the oil and the pitch-pine went up with a roar you could hear in your teeth! A solid wall of orange fire blew right out of that archway!
 
 TARAN
@@ -657,11 +632,9 @@ TORIA
 I heard the hemp tow-line snap tight with a crack like thunder! Up on the platform, Caracalla jerked forward—those iron dowels groaned against the stone, then sheared clean off with three loud metallic snaps—and the whole bronze emperor tipped straight off his pedestal and smashed face-first into the roaring fire!
 
 THANA
-(Satisfied)
 Eating dirt, just like you promised, Toria.
 
 TORIA
-(Grinning)
 And sizzling nicely on top of it.
 
 NARRATOR 
@@ -724,7 +697,6 @@ OPTIO VETTIUS
 Someone in the yard panicked and yelled, Bar the way! Turn them!—and before I could stop them, two idiots actually ran out through the wicket onto the road with their shields raised, trying to form a line!
 
 TERENTIUS
-(Wincing)
 Against two panicked draught beasts at a dead gallop!
 
 OPTIO VETTIUS
@@ -746,11 +718,9 @@ TERENTIUS
 Which was right about when you spun round and tore our heads off, Optio.
 
 OPTIO VETTIUS
-(Defensively)
 And with good reason! I turned around in the dust and saw half the northern sky lit up like midday! Hey! What's that on the horizon? I roared up at the pair of you! That's fire! Terentius! Flavus! Do you two think you're at the circus? That must have been burning for several minutes now!
 
 FLAVUS
-(Grumbling)
 As if we hadn't noticed!
 
 TERENTIUS
@@ -765,7 +735,6 @@ FLAVUS
 All the colour drained right out of your face, sir.
 
 OPTIO VETTIUS
-(Quietly, soberly)
 And with good reason. It dawned on me. That was the draught team from the wall pen at Dalkingen. And if those horses came from Dalkingen, then the gate was on fire.
 
 NARRATOR 
@@ -823,7 +792,6 @@ Then another trooper pulled the heavy collar back from the dead horse's neck and
 I realised then that these were the timber horses from the wall pen at Dalkingen. They had bolted twelve miles down the road, dragging an iron swingle-tree! It was no wonder one of them had blown its heart out.
 
 RAETICUS
-(Voice dropping, tight and grim)
 That was when I decided to come out and see what was going on. I stopped just short of the carcass, looked at the dead beast, then at the shivering survivor, and down at that oak swingle-tree. Marcius stepped over and told me that they'd run twelve miles from Dalkingen. Then he showed me the frayed, blackened rope. I stared at those soot-crusted strands… and then slowly lifted my eyes past the troopers toward the northern horizon, where a thick black column of smoke was climbing straight into the morning sky.
 My whole frame went cold. I felt sick to the core. That fire ... was Dalkingen.
 
@@ -852,18 +820,15 @@ TERENTIUS
 Looking at that dark forest bordering the road, I didn't fancy standing out in the open. Whoever did it could still be in the timber, I thought.
 
 OPTIO VETTIUS
-(Dryly)
 It was pretty clear they weren't waiting in the timber. Whoever had rigged those two horses had all the time they needed. They were long gone.
 
 TERENTIUS
 Well, you can't fault a man for asking! Same as when I asked if we ought to try fighting the fire!
 
 OPTIO VETTIUS
-(rolling eyes)
 Terentius, you don't need to keep showing your inexperience. With thirty men and no buckets, there was no possible way we could have done a thing. It was pitch and oak—nothing short of a cloudburst was stopping that blaze before midday. I turned my back on the heat and sent Flavus and Marcus sprinting back to Buch.
 
 FLAVUS
-(Grumbling)
 Aye, after pulling the north rampart watch all night! Still, I ran the mile and a half back to tell the prefect the post was destroyed, the eight were dead, the monument was on the ground, and we needed carts for the remains plus a full century to hold the road.
 
 TERENTIUS
@@ -885,7 +850,6 @@ MARCIUS
 Which nearly gave the cornicularius apoplexy right there on the steps. Came hurrying down clutching his wax tablet, stuttering about how turning out the full ala required an entry in the provincial log—what if the governor asked why a thousand cavalry had left the fort?
 
 RAETICUS
-(Snorting)
 Bureaucrats and their logs! Lorch had burnt four days earlier without a single dispatch from Upper Germania explaining why, and Buch hadn't sent a courier all morning. If the Leemess had broken at the bend, I was not going to answer to the governor from behind a wooden gate! I pointed straight at that dead draught horse lying in the road and told him to get the trumpeter blowing.
 
 SENECIO
@@ -894,7 +858,6 @@ Aye, and once those horns rang off the ramparts, the whole yard boiled over insi
 I came to your office door while you were still buckling your cuirass to tell you the first division was formed up on the north apron, with the second and third saddling fast.
 
 RAETICUS
-(disgusted)
 And still not a single rider had come down the road from Buch, which meant one of two things—either Buch was overrun, or their prefect was sitting behind his palisade doing nothing. Either way, we were marching.
 
 SENECIO
@@ -907,7 +870,6 @@ MARCIUS
 By the time you took your helmet and walked out into the yard, the column was already forming beyond the north gate—ranks four abreast, shields slung left, lances upright, and the silver standard of the Ala II Flavia gleaming right at the head of the vanguard. It was a sight to put iron into any man's spine.
 
 RAETICUS
-(Grimly)
 It ought to have been.
 
 RAETICUS
@@ -933,7 +895,6 @@ SEVERUS
 I could only point with a blackened thumb toward the first cart—two heavy hide wagon-cloths thrown across the bed, weighted down with river stones. All eight of them, at least, what remained of them. Two taken on watch, six trapped inside the timber hut. Slit their throats and burnt the shack right over them.
 
 RAETICUS
-(Voice tight, quiet)
 I stopped twenty paces out from the arch. Even at that distance, the heat pouring from the passage stung my face. Those heavy oak gates had burnt down to glowing charcoal beams resting in deep beds of grey ash against the jambs. Above them, the sandstone barrel vault had cracked straight across from the heat, shedding scorched yellow slabs onto the road.
 
 And between the pillars, the stone plinth was bare.
@@ -975,7 +936,6 @@ THANA
 For eight dead auxiliaries and a lump of melted bronze.
 
 TARAN
-(laughing)
 I'd told you before that Raeticus thought Caracalla was his own flesh and blood. Tell him the tribes are across the wall and he'd send a patrol to verify. Tell him someone tipped his emperor into the dirt and he emptied the fort.
 
 TIGRATAVA
@@ -994,7 +954,6 @@ TOVE
 When I poked my head over that limestone ledge and saw helmets and lances filling the valley road all the way back toward Buch, I nearly died!
 
 TORIA
-(laughing)
 The best part was that they were going to look like complete fools when they got up there! A thousand heavy horse lined up with nothing to fight!
 
 TIATA
@@ -1013,19 +972,15 @@ THANA
 And they weren't going to clear that passage in a hurry, either. They'd have to pry out cracked sandstone, shovel ash, and figure out what to do with a melted emperor.
 
 TARAN
-(Dryly)
 Not to mention that Raeticus would never leave him lying in the dirt. He'd stay right there until Caracalla was loaded onto a wagon, even if he had to administer the rites himself.
 
 TORIA
-(Wryly, glancing at Tove)
 And naturally, looking south down that wide-open valley, I was itching to move.
 
 TOVE
-(Smirking)
 And you would have, too, if I hadn't caught you by the good arm and pulled you straight back down onto the pine needles. I was staying right there with Tigratavā to watch the road, and you, little sister, were going to stay put with me. I wasn't about to let you tear that arm open again.
 
 TORIA
-(Muttering)
 Pinned me down like an old sheepdog, you did. Still—didn't stop us finding our own entertainment while you five were gone!
 
 TIATA
@@ -1061,15 +1016,12 @@ Simple! Testing the elevation! And making sure they stayed nicely tucked inside 
 My first shaft dropped straight onto the north gatehouse, slammed into the oak railing with a hard crack, and split the timber right beside that splinted invalid's ear!
 
 THILDA
-(Deadpan)
 Cured his leg in a second flat. The two guards dropped flat on their faces, and the invalid threw himself backwards off his tub and scrambled across the yard like a frightened toad.
 
 TARAN
-(Grinning)
 Then I nocked my second arrow, raised the point three fingers to clear the gatehouse roof, and loosed straight into the interior yard! That heavy broadhead came down in the gravel twenty paces from those stable-boys, skipped off a cobble, and buried itself deep into the oak frame of the horreum door!
 
 THANA
-(Laughing)
 Those two boys dropped their shovels straight into the dung and bolted screaming for the principia! Probably hid in the cellar!
 
 TARAN
@@ -1082,31 +1034,27 @@ TIATA
 It was dusk by the time the five of us climbed back up through the hazel brush to the stream—feeling pretty pleased with ourselves, ready to boast about leaving Aalen convinced three hundred Alemanni were hiding in the latrines, only to find that Toria and Tove had not spent the day quietly in the hollow.
 
 TORIA
-(Smugly)
+
 No way we were going to stay sitting there like stunted pines. While you took your sweet time getting back, I told you that Tove and I had been back for ages.
 
 THANA
 Aye, and I wanted to know where the pair of you had wandered off to—considering Tove was supposed to be keeping you parked in that hollow minding your arm!
 
 TORIA
-(Scoffing)
 We weren't about to miss a thousand Roman cavalrymen looking like absolute idiots! Not a chance! Tove and I had crept straight back up to Dalkingen!
 
 TIGRATAVA
 Leaving me up on the ridge watch alone wondering what had possessed the two of you, I might add.
 
 TOVE
-(Grinning wide)
 Oh, you should've been down in the brush with us, Tigratavā! Sixty paces out west of the wall, wind right in our faces—we had front-row seats for the whole glorious fiasco!
 
 TORIA
 Raeticus came riding up that road like he was marching on Rome itself! Lances in the air, silver armour polished bright enough to blind you, a thousand horsemen four abreast choking the valley. Looked ready to break an entire war-band!
 
-(laughing)
 When he realised there was no enemy... Just eighty miserable foot soldiers from Buch leaning on shovels, two carts, eight dead men under wagon-cloths, and an untouched limestone wall!
 
 TOVE
-(Chuckling, shaking her head)
 You should've seen his face! He dismounted to peer into the archway, and there was his beloved Caracalla—face down in the ash, bent double and melted like an old tallow candle!
 
 Then the centurion from Buch decides to get twelve men with iron pry-bars, spades, and a coil of heavy hemp rope off the supply cart to drag the statue out of the pyre. The archway was still glowing like an oven, sending up white sparks when they tried levering a charred beam off his back.
@@ -1120,7 +1068,6 @@ Two men threw their full weight onto that iron lever under Caracalla's ribs—an
 The old centurion started roaring like a wounded bull—Out! Drop the gear! Get out of the passage!—and those twelve men threw their iron bars clattering into the rubble and tumbled over each other clearing the jambs!
 
 TOVE
-(Slapping her knee)
 The keystone dropped six inches—and the whole barrel vault blew right out! Sounded like a thunderclap!
 
 TIGRATAVA
@@ -1130,11 +1077,9 @@ TOVE
 The heat-stressed pillars buckled, the upper platform dropped, and tons of yellow sandstone blocks came crashing straight down into the passage! Ground slammed so hard beneath our boots it threw the rear auxiliaries flat into the dirt and blasted a blinding cloud of hot grey dust and ash thirty paces down the road—choked the front three ranks of cavalry while their horses reared and plunged in panic!
 
 TARAN
-(Leaning forward)
 And the precious statue was...
 
 TORIA
-(Gloating)
 Under six feet of solid rock! Buried right at the threshold! When the dust finally drifted south into the trees, the whole passage was gone—just a mountain of shattered yellow stone! And there stood Raeticus, coated head-to-spurs in dust, staring blankly at a pile of rocks with a thousand horsemen sitting behind him in dead silence!
 
 They ended up leaving thirty men watching the rubble. Not sure why—it couldn't fall any further. Raeticus, fuming like an angry ox, mounted his horse, turned around, and marched the whole lot straight back to Aalen! Didn't even stay to dig out a bronze finger!
@@ -1169,20 +1114,16 @@ Wait—you’re leaving out how exhausted the garrison was, sir. Twenty-four mil
 I hurried up and caught your arm right at the threshold. Asked if we should stand the men down for the night.
 
 RAETICUS
-(Bristling)
 To this day, I cannot fathom why you would have asked such an insolent question.
 
-(disgusted)
 Stand the men down when we hadn't even begun!
 
 MARCIUS
 Well, we honestly had nothing solid to go on—
 
 RAETICUS
-(angry)
 Do you still believe we had nothing solid?! Did you still not understand what I explained right there on the shrine threshold? For four days my garrison had suffered derision and ridicule from those insolent wretches, whoever they were! Senecio and his patrol had been harassed for twenty miles on the road, the search west was fruitless, that unnatural stillness the next day, and then two draught horses galloping up to my gates! And Dalkingen—Marcius, you knew what Dalkingen meant to me! 
 
-(seething)
 To have that sacred shrine meet with utter destruction right before my eyes— <angry, heavy breathing>
 
 MARCIUS
@@ -1193,7 +1134,7 @@ Marcius... you stop right there.
 I did what I did because someone needed to do something. Whether it was the right thing to do, it was better than inaction.
 
 MARCIUS 
-(muttering, sotto voce)
+(sotto voce)
 I doubt it. Inaction would have saved a lot of trouble.
 
 RAETICUS 
@@ -1212,7 +1153,6 @@ It was a formal obligation. I pressed my bleeding palm straight against the base
 MARCIUS
 I still remember the silence in that alcove when you spoke the oath—Divus Antoninus. Mars Ultor. Witness this obligation. I bind myself and this ala to your vengeance. I pledge to destroy the perpetrators, and to leave their remains exposed to the carrion birds. This command stays in the field until this desecration is expiated.
 
-(Quietly)
 I remember glancing at the cornicularius. Neither of us dared breathe.
 
 RAETICUS
@@ -1227,7 +1167,6 @@ RAETICUS
 Marcius, I will not countenance another insolent remark from you.
 
 MARCIUS 
-(wearily)
 Yes, sir.
 
 NARRATOR 
@@ -1247,18 +1186,15 @@ THILDA
 And when we reached the stream, there was Tove with Toria parked on a boulder, scrubbing at her forearm with a damp cloth like she was scouring a cauldron.
 
 TORIA
-(Wincing at the memory)
 You had been scrubbing the same spot for half an hour! You were actually peeling the skin off!
 
 TOVE
-(Unapologetic)
 Because the edge of that scab was packed with leaf mould! You just needed to stop rolling your arm in the brush every time you turned over, and I wouldn't have needed to scour it. You were treating your limbs as though you kept spares in your saddle-roll.
 
 THANA
 I was sitting against a fallen birch whittling kindling, watching the pair of them. I told Tove to leave her be, because Iberians prefer to bleed. It saves them the trouble of thinking.
 
 TORIA
-(Bristling)
 Don't you start that again! At least some of us wanted to fight that day! Not like you five, spending the whole afternoon lobbing two arrows at an empty gate and giggling in the bushes!
 
 THANA
@@ -1277,7 +1213,6 @@ THILDA
 Every single rider. The lead column was already pushing into the woods above the road eight abreast until the track pinched them into single file, and a second division was swinging east toward the Jagst crossings. Raeticus had obviously ordered them to sweep the whole ridge between the river and the wall.
 
 THANA
-(Snorting)
 Through hazel thickets in the pitch dark. Half those horses were going to break their legs in rabbit burrows while the troopers spent the night cursing their decurions.
 
 TIGRATAVA
@@ -1303,7 +1238,6 @@ TIGRATAVA
 There was a single reserve squadron sitting outside the north gate watching the Buch road. Inside the walls, I'd counted five watchmen on the catwalks, a handful of stable-grooms, and the sick list. Both the south and west gates had completely empty towers.
 
 TARAN
-(Looking up sharply)
 And I knew straight away what sat behind that south wall. Back at Lorch, the Raetian officers never stopped complaining about Aalen's supply line. Keeping a thousand horses shod and fed takes hundreds of bushels of grain and wagonloads of iron every month—all barged up the Kocher from the Danube and unloaded straight through that south postern. Granaries, armoury workshops, storehouses—all lined right up against the southern wall. I knew they would have had iron arrowheads—crates of broadheads, and heavy bodkins built to punch straight through iron plate. Plus medical stores for the cavalry—rolls of woven linen for torn muscles, jars of rendered grease, vinegar for cleaning wounds.
 
 TOVE
@@ -1313,7 +1247,6 @@ TIGRATAVA
 And I was down to six broadheads in my gorytos.
 
 TORIA
-(Eyes bright, grinning)
 Well, that was all I needed to hear! Why were we just sitting there talking about it? Raeticus had ridden three miles into the hills to hunt us, leaving his whole backside bare! Walk right into his storehouse, take the linen and the iron, and fire the rest! Let him ride home to find his winter supplies in ashes!
 <chuckle>
 There you go! That's when I said, Fire the Rest.
@@ -1337,7 +1270,6 @@ THILDA
 We hit the valley bottom where the Kocher ran knee-deep and freezing over grey gravel shoals, moving downstream behind the alder screen right under Aalen's high stone curtain. Fifty paces up the bank from the overhanging willow sat the postern, tucked right beside the corner tower.
 
 TORIA
-(Sighing)
 And once again, Tove slapped the reins into my good hand and banished me to horse-guarding duty. I told her I could hold a blade!
 
 TOVE
@@ -1362,7 +1294,6 @@ THANA
 Smooth as silk. I always admire your precision.
 
 TACITA 
-(modestly) 
 Thank you.
 
 THANA
@@ -1396,11 +1327,9 @@ THANA
 Well, four of us slid straight down. Tiata actually paused for a heartbeat right on the crest of that river bank, torchlight spilling round the fort corner behind her, catching that huge curved falx in the mist—looking like some six-foot underworld reaper before she dropped down the slope after us!
 
 TIATA
-(Dryly)
 I was checking the pursuit, Thana. Nothing mythical about it.
 
 TORIA
-(Grinning)
 Tell that to the Roman watchmen! I bet they're still waking up screaming about you!
 
 NARRATOR 
@@ -1441,15 +1370,12 @@ RAETICUS
 Which made no sense at all. I asked what the sentry on the wall had seen—nothing, naturally. Heard the shout from the lane, ran to the rail, saw only smoke rolling off the eaves. So I looked you straight in the eye and asked about the detail that ran from the stables with torches.
 
 MARCIUS
-(Hesitating, swallowing slightly)
 I didn't relish repeating it then, sir, and I don't relish it now. Those men brought six torches round the corner of the wall, saw the horreum roaring behind the postern, and found those three lying in the dirt—and every last one of them swore there was no band of raiders, only a single figure standing on the river terrace.
 
 RAETICUS
-(A bitter, hollow laugh)
 I honestly thought you were mad! One figure! Across the ditch on the crest of the river terrace in the torchlight—and what's more, they swore it was a woman. An enormous woman holding a great, curved scythe!
 
 MARCIUS
-(Quietly)
 And before they could cross the ditch, she vanished. They ran straight to the lip with their torches and stared down into the riverbed—nothing there at all except river mist rising off the shallows. The men... they swore it seemed as though she had slid straight into the ground.
 
 RAETICUS
@@ -1470,7 +1396,6 @@ The oil flame on the altar of Mars Ultor had sputtered out completely. Cold. Dea
 Then I raised my left hand and tore the linen wrap off the cut.
 
 MARCIUS
-(Wincing)
 I didn't know then what was under that cloth, sir. I only saw your shoulders rigid as stone in the gloom.
 
 RAETICUS
@@ -1482,7 +1407,6 @@ I tried to keep my voice hushed inside the sacred chamber. Told you the morning 
 And you just stood there before the silent bronze emperor, your left fist clenched tight against your breastplate, and never said a word. I asked again—Sir?—and got nothing but the stillness of that cold altar.
 
 RAETICUS
-(Quietly, exhausted)
 There was nothing left to say. Mars Ultor had snuffed out his flame. The curse was already inside my blood.
 
 NARRATOR 
@@ -1507,7 +1431,6 @@ The fact is that a courier rode in, after being in the saddle for twenty-six hou
 I was in the record room behind the basilica with the Legatus Quintus Caecilius Flaccus, when you came waltzing in, presenting the dispatch as though you had carried it personally from Aalen.
 
 VALERIUS
-(Stiffly)
 I brought it in promptly so the Legatus wouldn't be kept waiting by gate clerks. It was marked urgent from Aalen, dispatched at dawn the morning before.
 
 FLACCUS
@@ -1557,26 +1480,22 @@ Looking back at that map, then down at the letter, it hit me cold. If that was t
 FLACCUS
 We didn't know what he'd ridden into—that was the whole trouble. All we had was one twenty-six-hour-old sheet of papyrus saying the premier cavalry wing of my province had emptied its fort and marched north. If he was engaged in that valley, he couldn't hold it indefinitely without infantry.
 
-(Turning calmly toward Valerius)
 Which was when I turned to you, Tribune, asking how many men in our cavalry detachment had their horses shod.
 
 VALERIUS
 At that time it was thirty, sir. I still remember that clearly. The second decuria had finished their rotation that very morning.
 
 CALPURNIUS
-(Dryly)
 Yes, very brisk when there wasn't a forest in sight yet.
 
 VALERIUS
-(whispered)
+(sotto voce)
 Shut up, Corncob-ius.
 
 CALPURNIUS 
-(irritated)
 Hey, you can't ...
 
 FLACCUS 
-(calm)
 Leave him be. His time will come.
 
 VALERIUS 
@@ -1593,7 +1512,6 @@ CALPURNIUS
 Bloody stupid question! 
 
 FLACCUS
-(annoyed)
 <sigh> Will you stop it, please.
 
 Yes, Valerius, if Aalen was empty, then the province was in trouble, and you were to bar the gates and wait for me.
@@ -1618,7 +1536,6 @@ MARCIUS
 That's right, sir. When I had asked which sector to sweep, you had looked at the charred beams of the horreum, looked down at your swollen, weeping palm, and ordered the gates barred and the squadrons kept in their lines. It did seem reasonable. 
 
 RAETICUS 
-(fiery)
 It was more than reasonable! 
 
 MARCIUS 
@@ -1638,11 +1555,9 @@ I knew then that I must order the expiatory sacrifice to be made. <pause> Which 
 Oh, Marcius. If they must know what happened... <pause> you will have to relay the details. I cannot.
 
 MARCIUS 
-(Quietly, respectfully)
 Aye, sir. A black ram was led up the principia steps, and the formal piaculum was offered to Mars Ultor to lift the curse from the command. We stood there watching while the haruspex opened the belly for the reading of the entrails… and the principal lobe of the liver—the caput—was missing entirely. Withered away to a knot of gristle.
 
 RAETICUS 
-(whispered, half-sobbing)
 Oh, Marcius.
 
 MARCIUS 
@@ -1651,7 +1566,6 @@ Yes, sir.
 The haruspex dropped his bronze knife right onto the stone, backed out of the alcove on his knees, and flatly refused to speak the ritual blessing.
 
 RAETICUS
-(Hollowly, slowly)
 The god had refused the offering. The curse remained, and I knew that I was doomed.
 
 MARCIUS
@@ -1682,20 +1596,17 @@ A thousand heavy horse held inside stone walls for two days, with not a single p
 So I laid it out plain as iron—Legatus Flaccus was holding two legionary cohorts under arms at Castra Regina waiting for my rider. I needed to know what word to send him. Were you in contact with an enemy, and did you require the infantry?
 
 RAETICUS
-(Quiet, exhausted, bitter)
 I stood there in the lamplight with the fever throbbing up my arm, and that empty platter in the shrine still hanging over my head like a falling axe. What infantry could fight an offended god?
 
 I told you there was no enemy in sight, Tribune. That the frontier stone stood, the road was open, and to tell the Legatus there was nothing here for his cohorts to fight.
 
 VALERIUS
-(Shaking his head)
 You looked me dead in the eye, rotting on your feet, and swore the border was secure. And I had until sunrise to figure out what was really rotting inside Aalen.
 
 VALERIUS
 Within an hour of riding through that gate, I had the camp medicus brought straight into the principia to shear the soiled linen off his wrist. Looking at a man shaking with fever and clutching a rotting arm while swearing the frontier stood secure wasn't command—it was madness.
 
 MARCIUS
-(Quietly)
 It was black and putrid right down to the bone. By the time the medicus cut that cloth away, the Praefectus wasn't even making sense anymore—just muttering in delirium.
 
 VALERIUS
@@ -1708,11 +1619,10 @@ VALERIUS
 I held the governor's mandate by extension—empowered to restore order and appoint a temporary commander until the governor named a new Praefectus Alae. I assembled the decurions in the principia that morning and placed Senecio in charge. You'd shown steady judgement on the road from Lorch, and you had the spine to tell the truth.
 
 SENECIO
-(Dryly)
+(sotto voce)
 Strange how quickly that particular virtue went out of fashion by the end of the week.
 
 VALERIUS
-(Ignoring him)
 At first light I sent three of my troopers south down the paved road to Castra Regina with the facts—Raeticus incapacitated by blood-poison, Senecio acting commander, and myself remaining at Aalen to oversee the inquiry and await the Legatus's orders.
 
 Then Senecio and I summoned Marcius into the record room to strip every last rumour of omens and underworld spectres off the walls and look at what had actually happened.
@@ -1739,11 +1649,9 @@ VALERIUS
 Five days after I reached Aalen, my courier rode back from Castra Regina with Legatus Flaccus's reply. He approved moving Raeticus to the valetudinarium, confirmed Senecio in temporary command, and ordered me to stay at Aalen until the governor appointed a replacement—keeping the two cohorts of the Third Legion in quarters on the Danube until they had word of an actual enemy. And right at the bottom of the sheet, he wrote a single command—send regular accounts of the true situation along the Leemess.
 
 SENECIO
-(Eyebrows raised)
 The true situation. Yes. Tell them what you wrote back that afternoon, Tribune.
 
 VALERIUS
-(Stiffly)
 I put my stylus to the wax and refused to send shame down the Danube highway! What did you expect me to write, Decurion? That two runaway draught horses dragged an emperor's statue into a bonfire, and a dozen Buch auxiliaries pried the roof down onto their own heads with iron bars?! Writing that down would have brought disgrace onto every officer in Raetia!
 
 MARCIUS
@@ -1753,7 +1661,6 @@ VALERIUS
 I gave the Legatus a coherent military engagement! I assured him the enemy stood repelled, the border remained quiet, and the Ala held the sector firmly in hand.
 
 SENECIO
-(Shaking his head, disgusted)
 Everything neat, tidy, and completely invented. And by dawn the next day, the real world started banging on our gates to prove you a liar.
 
 NARRATOR 
@@ -1766,7 +1673,6 @@ VETTIUS
 Yes, in the Tabularium.
 
 NARRATOR 
-(annoyed) 
 Here we go again. I don't know why I even bother trying. 
 
 VETTIUS
@@ -1780,7 +1686,6 @@ As you wish.
 I guess you were going to tell them about the morning the first dispatch arrived from Moguntiacum. 
 
 NARRATOR 
-(disinterested)
 Probably. The notes are there. You can figure it out.
 
 CAECILIUS 
@@ -1788,7 +1693,6 @@ Ah, yes. Just as I thought.
 Well, I'll just tell them what really happened. 
 
 VETTIUS
-(Dryly, muttering)
 Of course you will. Never mind that I was the one up to my elbows in wet ink before sunrise. The Tiber was running high with early winter rain, sixty grain barges from Ostia were stuck downriver, and Magistrate Caecilius here was already hovering at my elbow demanding harbour manifests before the urban prefect called for them.
 
 CAECILIUS
@@ -1804,7 +1708,6 @@ VETTIUS
 Well, the Praefectus evacuated the post—he reported internal fires destroyed his quarters.
 
 CAECILIUS
-(disgusted)
 He abandoned permanent stone defences because a few timber sheds caught fire! It was obvious what happened. A brazier overturns in the straw, the stables go up, and the commander panics in the smoke. Then he flees thirty leagues back to the Rhine and conveniently leaves the enemy unnamed to excuse his own cowardice!
 
 VETTIUS
@@ -1820,22 +1723,18 @@ VETTIUS
 Until the next report came.
 
 CAECILIUS 
-(annoyed)
 Alright, you're not perfect either. Anyway, don't spoil the story.
 
 VETTIUS 
-(grumpy)
 The reader already knows more than we knew at that stage, so I'm not spoiling anything.
 Well, you told me to follow standard protocol—draft the summary transmittal for the imperial court at Antioch, log it plainly as an internal post fire under investigation by the governor, and route the copy to the eastern post. Neat, proportionate, and nobody panicking over burnt straw.
 
 NARRATOR 
-(talking to himself)
 Hmm... grumpy bunch there in Rome.
 
 Chapter twenty-five brings us back to Aalen. 
 Clearinghouse of Misery.
 
-(Talking to himself)
 Goodness, whatever next.
 
 The quiet at Aalen lasted a single day before reports began arriving, turning the record room into a clearinghouse of misery.
@@ -1855,7 +1754,6 @@ MARCIUS
 Chests split by heavy spears—every last escort lying dead in the ditch, and the teamster dead across his seat. They'd sliced the traces, turned the oxen loose to wander, and left the wagon sitting abandoned in the road ringed with corpses.
 
 VALERIUS
-(Stiffly)
 A timber escort in a narrow gorge. Unfortunate, certainly, but hardly unusual for bandits along the western road.
 
 SENECIO
@@ -1865,7 +1763,6 @@ MARCIUS
 Trilobate heads from three hundred paces. Same heavy shafts that shattered Senecio's girth buckle outside Lorch.
 
 VALERIUS
-(Mutters)
 Coincidence of weapons doesn't prove—
 
 SENECIO
@@ -1876,7 +1773,6 @@ From Buch—a grain wagon hit right outside the fort's own gates. Teamster dead,
 And from Böbingen… well. Tell him what came in from Böbingen, Marcius.
 
 MARCIUS
-(Voice tight, grim)
 Pure butchery. A mounted patrol of four auxiliaries ambushed in a rocky defile three miles west of the fort. The attackers didn't even aim for the riders first—they went straight for the horses. Low blades sweeping out of the scrub, houghing every single mount clean through the hock. All four beasts crashed screaming onto the gravel with their hamstrings severed.
 
 Two riders died crushed beneath their own dying mounts. A third was run through with a spear while he struggled to crawl clear.
@@ -1885,7 +1781,6 @@ SENECIO
 And the fourth? They left him alive on purpose. Stripped off his armour and spatha, left him shivering in his under-tunic, and sent him walking back to Böbingen on foot with a message—Walk. Keep walking. Tell your decurion Rome has lost its legs.
 
 VALERIUS
-(Tight-jawed)
 A patrol panicked in an ambush—survivors always dress it up to excuse losing their mounts.
 
 SENECIO
@@ -1895,18 +1790,15 @@ MARCIUS
 Four days. Four separate strikes across twenty miles of frontier—Böbingen, Dalkingen, Buch, Schirenhof—and every last wax tablet dumping straight onto our cedar table before the ink on the last one had even cooled.
 
 SENECIO
-(Looking hard at Valerius)
 Clearinghouse of misery? Aye, Tribune. That's putting it mildly. And your neat little lie to Castra Regina wasn't even dry on the papyrus yet.
 
 VALERIUS
-(Coldly)
 I was waiting for the pattern to clarify before troubling the Legatus with panic.
 
 SENECIO
 You were waiting for a miracle while our outposts bled to death on the roads!
 
 NARRATOR 
-(talking to himself) 
 Not much love lost there.
 
 Now, chapter twenty-six is called Moguntiacum. 
@@ -1921,11 +1813,9 @@ I was on my way up to speak to him anyway. He'd spotted movement through the riv
 I climbed the stair to the railing, squinted through the mist at the lead files, and caught the tarnished brass of auxiliary helmets. I knew straight away. That was Lorch. So I leaned over the timber rail and shouted down to clear the barrier and open the main portal.
 
 PRISCUS
-(Dryly)
 Ten days earlier, the bare notice of their retreat had sounded clean enough on papyrus. Seeing what actually limped through that gate struck the whole guard detail dead silent.
 
 RUFINUS
-(Grimly)
 We didn't look like a Roman garrison anymore, I'll grant you that. Sandals worn through to raw leather, legs caked to the knees in freezing clay, cavalry troopers riding alongside infantry in cloaks stained black with soot.
 
 CASSIUS
@@ -1935,7 +1825,6 @@ RUFINUS
 We had eighty casualties. Men burned in the stables, and men struck by arrows during the retreat and that friendly-fire farce outside our own gate. 
 
 CASSIUS 
-(surprised)
 The what?!
 
 RUFINUS 
@@ -1969,26 +1858,21 @@ PRISCUS
 I was waiting in the record hall of Legio XXII Primigenia behind my cedar table with three staff centurions along the wall and all the previous weeks' dispatches spread out in front of me. The Praefectus barely made it to an oak stool before he collapsed onto it, both hands trembling against his thighs.
 
 CASSIUS
-(Coldly, glancing at Ligarius)
 I tapped the upper sheets on Priscus's desk and asked Ligarius to explain the small disparity staring us in the face. Twelve days earlier, his first dispatch had reported an investigation well in hand—a contained situation. Then two days later, a second courier comes galloping in announcing the fort is burning and the whole garrison is in full retreat.
 
 LIGARIUS
-(Calm, utterly unapologetic)
 I stood straight, mud flaking off my boots onto their clean flagstones, and gave them the exact operational accounting that Moguntiacum required.
 
 CASSIUS
 You stood there and lied straight through your teeth, Ligarius! You told me the assault fell after your first courier left—that the enemy held their main strength in reserve until your patrol was committed to the trees, and then thousands of Alemannic warriors smashed across the Leemess at dusk, surrounded the stone ramparts, and rained volleys of fire arrows into the interior buildings!
 
 LIGARIUS
-(Smoothly)
 I gave you a coherent frontier collapse, Tribune. When you asked if we'd identified their tribal banners, I told you the assault hit four sectors simultaneously—heavy archers in the tree line, mounts targeted to strip our cavalry, western approach forced, timber stores burned beyond control until the position collapsed and the Praefectus ordered a retreat to preserve the remaining force.
 
 PRISCUS
-(Snorting)
 And the Praefectus sat on his oak stool nodding along in dull agreement the whole time!
 
 PRAEFECTUS
-(Defensive, voice hollow)
 And what precisely would you have had me tell Legio XXII, Priscus?! That eight women sat outside my fort...
 
 LIGARIUS 
@@ -1999,11 +1883,9 @@ PRAEFECTUS
 Seriously, Ligarius. Look at the state of me—look at Marcellus sitting mute in a wagon outside! Which is worse? The truth or a lie? What is the truth, anyway? 
 
 LIGARIUS
-(Shrugging)
 Precisely. You wanted to know why Lorch fell, Cassius. Thousands was an answer Rome could actually process. A general tribal uprising—the opening blow of a coordinated invasion.
 
 CASSIUS
-(Bitterly)
 And I swallowed every word of it. I turned straight to Priscus at the table and ordered him to enter the testimony into the provincial record—classify Lorch as destroyed by an overwhelming Alemannic force, and draft a dispatch for the governor and the legate saying the frontier wall at the bend had fallen and barbarian tribes were massing in the forest.
 
 PRISCUS
@@ -2013,11 +1895,9 @@ CASSIUS
 There was no alternative. You had to send a priority dispatch straight to the capital. The earlier notice had only carried the bare fact of the retreat—this time we gave the Senate and the chancellery the full operational accounting. That the Leemess at the bend had buckled under an invading horde, the auxiliary garrison had fallen back to the Rhine, and Germania Superior required immediate legionary reinforcement.
 
 LIGARIUS
-(Dryly)
 You're welcome, Tribune. Saved you six weeks of pointless inquiries.
 
 CASSIUS
-(sourly) 
 Saved me inquiries, helped set half the empire on fire, and ended up with the assassination of the emperor. Great work, Beneficiarius.
 
 LIGARIUS 
@@ -2027,7 +1907,6 @@ CASSIUS
 And? The readers already know what happened. They've just never been told why. The real why.
 
 NARRATOR 
-(talking to himself) 
 These Romans are crazy.
 
 Chapter twenty-seven is bringing us back to Aalen. Oh dear, doesn't look like anything improved there either.
@@ -2097,20 +1976,17 @@ SENECIO
 Go on then, Valerius—since you're itching to defend yourself. Tell them what you carved into that black wax once I shut the door behind me.
 
 VALERIUS
-(Quietly at first, then defensive)
 What was I supposed to write?! A Roman military dispatch requires order—names of the fallen, tribes engaged, breaches in the line, banners taken! What did I have? Scores of auxiliaries dead, horses hamstrung in gorges, gatekeepers killed by Roman darts, sentries dropped on catwalks, tactical signatures trading ground across twenty miles of wilderness—and the sole description from every witness named a band of women!
 
 If I set that to wax, Legatus Flaccus would have laughed me out of the province or locked me in the hospital alongside Raeticus! If I invented an invading army, it contradicted my own dispatch from five days earlier saying the border stood secure! And if I confessed that twenty-four turmae of heavy horse sat paralysed behind stone while our outposts bled daily, my career was finished!
 
 SENECIO
-(Disgusted)
 So you pressed your iron stylus into the wax and carved a second lie. Words of measured calm! The Leemess stood firm! The wall remained intact! Those daily butcheries were merely isolated friction among native settlements—occasional local disputes causing minor disturbances along the roads! The Ala held the district in hand, and the two cohorts of the Third Legion could sit comfortably at their posts on the Danube!
 
 MARCIUS
 And barely an hour after that courier galloped out for Castra Regina, another dispatch rode in from Moguntiacum detailing the massive assault that had supposedly forced Lorch into full retreat!
 
 VALERIUS
-(Bitterly)
 And nobody at Aalen had mentioned that either, had they?
 
 SENECIO
@@ -2135,14 +2011,12 @@ VETTIUS
 And a grim one—at least on papyrus. An Alemannic war-band forcing the palisade at dawn near Dalkingen, torching the timber guardhouse, slaughtering eight auxiliaries on detachment, and battering the bronze monument of Divus Antoninus straight off its stone plinth! Supposedly the infantry from Fort Buch drove the host back into the northern woods, while Praefectus Raeticus turned out the entire Ala II Flavia from Aalen—a thousand heavy horse—arriving too late to save the bronze.
 
 CAECILIUS
-(Mouth tightening)
 A thousand horse called into the field. That was the line that froze my hand over the grain ledger. The entire Ala.
 
 VETTIUS
 Plus a bronze emperor toppled in the dirt. I couldn't resist reminding him—just gently—that ten days ago he'd sworn Lorch was only an internal kitchen fire.
 
 CAECILIUS
-(Snapping testily)
 I made a reasonable administrative assessment based on the garbage Moguntiacum bothered to send us! And when the facts changed, I moved immediately. I shoved the grain requisition straight off my desk, pulled the frontier ledger over, and told you to bring out the map of the northern Leemess.
 
 VETTIUS
@@ -2155,7 +2029,6 @@ VETTIUS
 Still, I pointed out that Flaccus claimed the raiders were repelled and the border stood secure.
 
 CAECILIUS
-(Scornfully)
 And he also stated his cavalry arrived after the gate was already destroyed! Use your eyes, Vettius—when an auxiliary commander marches a thousand heavy horse into the brush to chase raiders, he isn't secure, he's terrified! The tribes had clearly tested the bend of the Leemess and found it weak. An organised offensive across two separate commands—the frontier wall was breached!
 
 VETTIUS
@@ -2165,7 +2038,6 @@ CAECILIUS
 Because the Senate convened at noon in the Curia! The urban prefect needed that intelligence before the senators started squabbling over bread distributions—an open war in the north would divert the Rhine legions and choke every Italic supply road from the Po to Rome!
 
 VETTIUS
-(Dryly)
 So much for standard protocol. I reminded him our earlier transmittal to Antioch had gone out by ordinary post as an internal post fire.
 
 CAECILIUS
@@ -2188,7 +2060,6 @@ TOVE
 Don't rush the poor man, Toria—though I'll admit, once winter finally settled along the Kocher, things got lively again quickly enough. That stream in our hollow was running under a thin crust of ice, and I had a tidy smokeless fire going between flat stones under the limestone ledge, heating strips of salted meat.
 
 TORIA
-(Flexing her fingers, grinning)
 And I was sitting right beside the coals, testing my arm! Barely pulled at all anymore. I told Tove straight out I could hold a blade again.
 
 TOVE
@@ -2198,7 +2069,6 @@ THANA
 Tove was wasting her time. The locals weren't about to put up much of a fight. Thilda and I had just spent half the day before listening to two teamsters at the lower ford swearing a whole war-band of forest ghosts was haunting the road.
 
 THILDA
-(Laughing)
 Shouting at their oxen like men possessed! One swore he'd seen thirty horsemen in the mist, and the other swore it was fifty. Neither of them had seen a blessed thing, of course—they'd just heard about the dead horses outside Lorch and decided every pine tree had a sword in it.
 
 TARAN
@@ -2228,7 +2098,6 @@ TARAN
 And a heartbeat later, I dropped a shaft from the rock shelf above straight into the stallion's rump!
 
 TORIA
-(Laughing)
 That poor bay squealed and reared so high the four-horned saddle tore right off over its tail! The decurion went tumbling flat on his arse in the frozen bracken with a thud that knocked every breath out of his chest, while his stallion kicked out and bolted straight up the track!
 
 THANA
@@ -2250,7 +2119,6 @@ THANA
 While I ducked straight under a panicked charger and drove my xiphos upward through its ribs.
 
 TORIA
-(Beaming, practically bouncing)
 And I got my turn at last! Two clean swings of my falcata—took down a horse and rider both, and my arm didn't twinge once! Felt so good after four weeks of holding lead ropes!
 
 TIGRATAVA
@@ -2269,7 +2137,6 @@ TIATA
 I spun him by the shoulders toward the valley track and gave him a good shove between the shoulder blades.
 
 TOVE
-(Winking, calling out cheerfully)
 Off you trot now, Decurion. Don't dawdle!
 
 TORIA
@@ -2294,7 +2161,6 @@ Look, I was crossing from the armoury workshops around midday when the north wat
 I climbed the stair without hurrying, took the sentry's spot at the railing, and looked three hundred paces north. The moment I saw him stumbling awkwardly with both hands pulled tight behind his back, I knew who it was.
 
 MARCIUS
-(Quietly, grimly)
 Not my finest hour, marching up to my own gate trussed like a stolen sheep. My face was grey with frost, and my hands had gone dead white from the tension of the rawhide.
 
 VALERIUS
@@ -2339,37 +2205,30 @@ VALERIUS
 I was preserving the regiment!
 
 SENECIO
-(Voice rising, sharp with contempt)
 You were preserving your own neck! I stepped straight up to the cedar table and threw your own ink right back in your teeth! You'd sent a dispatch to Castra Regina telling the Legatus the Leemess was quiet and the disturbances were minor—told him the Third Legion could sit comfortably on the Danube! Then when our senior decurion stumbles home on foot like a stray mule, you wanted to hide behind stone walls and pretend it never happened!
 
 VALERIUS
-(Coldly)
 I had told the Legatus what the provincial administration needed to hear! A staff officer does not panic the high command over rumours and broken patrols!
 
 SENECIO
 You lied to save your standing, Tribune, and you hid behind those walls because you couldn't explain what stood outside them. I was acting commander of that Ala, and the tactical disposition of those twenty-four turmae was my responsibility. I know what your response was, but since you still think you were right, go ahead and tell them. Go on!
 
 VALERIUS
-(acidly)
 I only told you the truth, that you held acting command by MY appointment! I held the seal of Legio III Italica and the mandate of the governor by extension! My authority over that sector was clear, and I told you flat—if you ordered a squadron out of that gate against my judgement, I would relieve you of command immediately and place you under arrest for insubordination!
 
 MARCIUS
-(Dryly)
 I sat there watching the pair of you across those cedar boards in the lamplight. I honestly thought someone was going to draw steel right over the fodder tallies.
 
 SENECIO
-(coldly)
 There was no need for steel. I just looked that snake right in the eye and told him he could relieve me when I returned, then I turned on my heel and left.
 
 VALERIUS
-(thin, cold, arrogant, quiet)
 You insubordinate swine! You totally ignored me, even when I ordered you to stand fast.
 
 SENECIO
 I was past caring about you and your lies. I had men lying in the snow, and I was not leaving them there to rot. Out on the principia steps, I told the duty clerk to sound the muster for the Third Turma.
 
 VALERIUS
-(Bitterly)
 Defiance, plain and simple. You defied a legionary tribune in front of the entire yard.
 
 SENECIO
@@ -2384,7 +2243,6 @@ Never mind, we can pick it up from here.
 We made our way straight back up to the hollow after watching that stupid old fool go stumbling off down the track, and I stood by the frozen stream opening and closing my fingers, bragging to anyone who'd listen—it didn't pull once! Not even when that bastard tried to block me!
 
 TOVE
-(Smiling fondly, shaking her head)
 I walked right over, peeled back the linen to check the skin, and smoothed the cloth back down. It looked clean enough, though I still told her not to go trying anything heroic.
 
 TORIA
@@ -2394,7 +2252,6 @@ TIATA
 Either way, we couldn't stay in that hollow. That decurion would have been staggering through Aalen's north gate by noon, and they'd know straight away we were sitting up on that ridge somewhere.
 
 TARAN
-(Checking her bow)
 I had an itch of my own by then. I told them I wanted to check in on Lorch's northern neighbours—the garrisons north of the Knee along the Upper Germanic line. The Praefectus at Lorch had spent three years grousing about them over dinner—swore they were undermanned, half-asleep, and Rome was wasting good grain keeping them fed.
 
 THILDA
@@ -2422,7 +2279,6 @@ NARRATOR
 Err... sorry, sirs.
 
 SENECIO
-(Grimly)
 Fruitless is right. I led the Third Turma up the same frozen path Marcius had ridden that morning, and it didn't take long to find the carnage.
 
 I dismounted on the track. Put first squad to work loading our dead onto the wagons—cold as iron out there, the poor lads already stiffening in the frost—while ten men slung their shields and climbed up into the scrub to scour the ridge.
@@ -2430,22 +2286,18 @@ I dismounted on the track. Put first squad to work loading our dead onto the wag
 Two hours we waited by those wagons. When the scouts finally climbed back down, the optio just shook his head. Found a hollow half a mile up, he said, but no camp. No fire, no tether marks, no gear left behind—just cold rock. And solid limestone above it, so nothing left to follow. I looked at my seven dead troopers lying in the wagons, and ordered the men to form up. We were going back.
 
 VALERIUS
-(Stiffly)
 And by late afternoon, when your column finally rode back through Aalen's gate, I was already mounted and waiting in the passage with the six remaining legionaries I'd brought from Castra Regina.
 
 SENECIO
 Aye—mounted, packed, and blocking the gate on your way out. Neither of us spoke for a long breath when my column pulled up. I just sat my horse staring straight at you, with seven dead men laid out in plain sight behind my saddle. You couldn't even look at them.
 
 VALERIUS
-(Coldly)
 I had received a dispatch. A courier had arrived from Castra Regina—Legatus Flaccus requested my immediate return. Administrative matters on the Danube.
 
 SENECIO
-(A short, humourless laugh)
 A courier! Strange how not a single sentry at the gate mentioned seeing a courier ride in from Castra Regina all afternoon! Look, Tribune—we both knew why you were running. You couldn't face the truth sitting in those two wagons, and you were terrified of what might happen if the Legatus found out what you'd actually been concealing. I didn't bother arguing. No point trying to reason with a snake. I just told you to ride safe, and let you slither away.
 
 VALERIUS
-(Tight-lipped)
 I rode directly back to report to my commander, Decurion. Which was my duty.
 
 SENECIO
@@ -2464,7 +2316,6 @@ TARAN
 Past Schirenhof, the road finally dropped down toward that dark valley where Lorch lay empty—and the whole road north into the deep forests of Upper Germania sat wide open in front of us.
 
 TOVE
-(shaking her head with a quiet laugh)
 I glanced back one last time toward that whole row of huddled Raetian forts. Foolish lads, I said. They really do outdo themselves. At this rate, they'll have the whole empire down around their ears.
 
 NARRATOR 
@@ -2494,7 +2345,6 @@ CALPURNIUS
 I read the summary right over your shoulder. We both agreed Senecio was holding the command together, keeping the border steady and the timber roads open. You actually put that letter into the provincial archive box and praised Valerius for handling his duties with proper discipline and preventing false alarms!
 
 FLACCUS
-(Wryly)
 Yes, well. That praise aged poorly within twenty-four hours.
 
 CALPURNIUS
@@ -2508,22 +2358,18 @@ At dawn the next morning, I summoned him into the record room behind the basilic
 I didn't mince words. I leaned forward, hands flat on the wood, and laid it out straight—his written report had described a quiet frontier, minor friction among farmers, the Ala holding the sector. Yet twenty-four hours behind his own courier, he'd ridden through my gates leaving Senecio alone with a thousand horses. I told him to explain his presence in Castra Regina.
 
 VALERIUS
-(Swallowing hard, defensive)
 I gave you the truth I couldn't put on wax! Look, the written report preserved public order—but the reality on the Leemess was slaughter! I told you what was happening, that Alemannic war-bands occupied the entire timber belt between the Rems and the frontier wall! Striking from deep cover in rocky defiles, ambushing every patrol, butchering cavalry mounts at the hock with heavy blades and leaving horses screaming in the rocks! Dropping out of overhead branches onto mounted troopers! Slaughtering whole squads and leaving the dead to rot in the brush!
 
 CALPURNIUS
-(Dryly, glaring at him)
 Alemannic war-bands. Strange how you forgot to mention the detail about who the assailants actually were.
 
 VALERIUS
-(Snapping back)
 Every single dead horse, every severed hamstring, every trooper gutted from a tree branch was true! Would you have mobilised two cohorts if I'd told you six forest women were routing the Ala?!
 
 CALPURNIUS
 All I knew that morning was that when I demanded to know what a thousand heavy horse were doing about it, you stood there with sweat gleaming on your temples and swore the Ala was paralysed—Senecio keeping squadrons pinned behind stone walls because mounts were butchered the moment they entered the trees, Buch barring its gates at midday, Böbingen and Schirenhof abandoning the road, outposts bleeding every morning—and you'd heroically ridden south to deliver the true scale of the disaster before the enemy surrounded Aalen!
 
 FLACCUS
-(Sighing heavily, shaking his head)
 I looked at him—swaying on his heels, chest heaving, fingernails digging into his palms, pure dread stamped across his face.
 
 CALPURNIUS
@@ -2535,14 +2381,12 @@ I looked at a dedicated staff officer broken by the horror of savage warfare. I 
 I actually walked around that cedar table, laid a firm hand on his shoulder, and told him—quietly, with genuine respect—that he had shown true virtus.
 
 VALERIUS
-(Quietly, looking down)
 I... I hadn't expected praise. Tears actually came to my eyes right there in front of both of you.
 
 CALPURNIUS
 Real tears! I watched him bow his head, give a shaky salute, and walk out to the medics—and I genuinely pitied the poor bastard!
 
 FLACCUS
-(Voice hardening, bitter)
 I turned straight back to Calpurnius and declared that Raetia faced an organised barbarian invasion—that the Alemanni were systematically destroying our outposts and crippling our cavalry.
 
 CALPURNIUS
@@ -2552,11 +2396,9 @@ FLACCUS
 And worst of all, I swore the chancellery had to receive the full operational reality—and sat down at that very desk to draft the general alarm for the Senate and the imperial court.
 
 CALPURNIUS
-(Looking sideways at Valerius)
 All on the word of a hero who couldn't look at seven dead troopers at Aalen's gate.
 
 VALERIUS
-(Muttering)
 If I hadn't ridden south, you'd still be sitting on the Danube while the frontier burned.
 
 FLACCUS
@@ -2581,7 +2423,6 @@ No, I wasn't—and I didn't spend ten days telling everyone Lorch was an overtur
 Look, it was a full month after that first notice of Lorch's retreat when the official dispatch from Moguntiacum landed on my intake desk. I broke the green wax of the governor of Germania Superior—and every single word inside overturned your neat little stable fire theory flat on its face.
 
 CAECILIUS
-(Mutters, grimacing)
 I didn't have the casualty manifests before then.
 
 VETTIUS
@@ -2590,7 +2431,6 @@ Well, you certainly got them then! Formal testimony from the Lorch garrison—an
 I carried that sheet straight across to your table, and I watched every drop of colour drain right out of your cheeks.
 
 CAECILIUS
-(Quietly, stiffly)
 It wasn't pleasant reading, Vettius. All I could remember was mocking that commander ten days earlier. This was an actual siege, I told you.
 
 VETTIUS
@@ -2614,11 +2454,9 @@ CAECILIUS
 Because panic hit the administrative quarters like wildfire! Word leaked straight into the Forum before noon. The urban prefect called an emergency session of the Senate at the Curia—half the senators on their feet shouting about an open northern border before the sun even peaked!
 
 VETTIUS
-(Dryly)
 And I recall you weren't quite so calm yourself, Magistrate, while packing that imperial cylinder for Syria.
 
 CAECILIUS
-(Defensive, brisk)
 I did my duty! I bundled the Moguntiacum casualty manifests straight together with Flaccus's general alarm and the urgent appeals of the Senate, rolled the entire collection into a lead-lined cylinder, and sealed the cap myself with the red wax of the urban prefecture!
 
 VETTIUS
@@ -2640,7 +2478,6 @@ THANA
 Next came shouting across the cleared apron, and the crash of heavy boots breaking straight through the frozen crust. Over a hundred Alemannic warriors came tearing out into open ground—waving iron axes, framea spears, and burning pitch brands, howling straight at the palisade in one solid mob.
 
 TARAN
-(Shaking her head, unimpressed)
 Subtle as a landslide. Up on the watchtower, two Roman sentries scrambled to the railing and loosed straight into the crowd—dropped three raiders in the chest before they even reached the ditch, staining the trampled snow bright red.
 
 THILDA
@@ -2653,22 +2490,18 @@ TOVE
 And down below the catwalk, those iced-over oak stakes finally gave way under the axes—splintered inward with a crack you could hear clear up on our ridge.
 
 TORIA
-(Critiquing)
 That's when the whole mob swarmed through the breach, howling and hacking at the tower supports. The garrison inside the lower gatehouse tried throwing up a shield wall, but there were simply too many warriors crowding the threshold. Iron blades rose and fell—auxiliaries cut down against the stone footings just as their own roof came crashing down in a shower of burning thatch!
 
 THANA
 The few survivors didn't linger to admire the blaze. Bolted straight south on foot through the snow toward the main fort at Murrhardt.
 
 TOVE
-(Laughing softly)
 And do you remember what the glorious war-band immediately plundered out of that storehouse?
 
 TORIA
-(Snorting)
 Cured hams! Bronze kettles! Bundles of cohort blankets! Cheering round the blazing ruins like they'd just sacked Rome itself—while twelve of their own men lay bleeding out in the ditch!
 
 THANA
-(Dryly)
 Twelve dead for three hams and some laundry. Honestly, such messy, amateur work. We took a three-hundred-man stone fort and toppled an emperor's statue without losing a single braid.
 
 TIATA
@@ -2680,11 +2513,9 @@ Now, from the snow in Upper Germania, we have to travel a very long way south an
 Emperor Marcus Aurelius Severus Alexander had held the purple for twelve years, elevated as a youth of fourteen after the Praetorian Guard killed his cousin Elagabalus in Rome—
 
 ALEXANDER
-(Voice tight, defensive)
 And if anyone here thinks watching your own guards hack your cousin to pieces at fourteen makes you fond of rough soldiers, they can sit on the throne themselves! I never asked for Mesopotamia! I hated the sound of iron boots in the corridors!
 
 MAMAEA
-(Crisply, tired of his whining)
 Quiet, Alexander. You sat inside silk corridors for twelve years because I kept the treasury full, appointed the governors, and decided who walked through the audience doors. You deferred to my judgement in all things—which was just as well, because left to yourself you'd have given half the empire away to anyone carrying a sword.
 
 ALEXANDER
@@ -2700,32 +2531,27 @@ MAMAEA
 Hardly worth pulling your feet away from the coals over. I broke the chancellery seal and read the Tabularium summary—Fort Lorch in Germania Superior evacuated after internal fires.
 
 ALEXANDER
-(Hands shaking at the memory)
 The Germanic frontier had broken! I knew it straight away! I told you right there beside the brazier—the barbarians will cross the Alps!
 
 MAMAEA
 What nonsense, child. A single fort suffered a fire, the local commander fled his own shadows, and the provincial governor had plenty of auxiliary cohorts to rebuild a burned stable. The imperial court was staying in Syria to conclude the Persian treaties.
 
 ALEXANDER
-(Quietly, wiping at his sleeve)
 I tried to believe you. Until ten days later, when the rain came down in torrents—and palace guards escorted a second courier straight into the council chamber!
 
 MAMAEA
 That one carried the joint seal of the Senate and the Urban Prefecture, enclosing Castra Regina's report. I spread it before the council, and I'll grant you—that one looked graver. An Alemannic war-band destroying the gate at Dalkingen, killing the auxiliary detachment, battering down the bronze monument of Caracalla, and the Ala from Aalen marching out in full strength to find only smouldering ruins.
 
 ALEXANDER
-(Voice rising in shrill panic)
 Raetia was burning! The tribes were inside the province! I knew then that we should have sent gold! We should have bought peace!
 
 MAMAEA
-(Scowling fiercely)
 Buy peace! That is always your first thought whenever a spear rattles north of the Alps! We would only buy peace when it suited our treasury! Raetia had eight hundred legionaries sitting at Castra Regina and a thousand heavy horse at Aalen—they could patrol their own woods! Our legions were staying in Syria until the eastern borders were secure!
 
 ALEXANDER
 Except ten days after that, a third imperial relay rode straight in from Brundisium—and you couldn't wave that one onto an ebony table, Mother!
 
 MAMAEA
-(Jaw tightening, cold)
 No. That packet held the formal casualty manifests from Moguntiacum alongside Legatus Flaccus's general alarm. Lorch destroyed, hundreds dead, survivors huddled behind the Rhine; Raetian cavalry crippled, outposts cut off, barbarian war-bands roaming the interior defiles.
 
 And before midday, some loose-tongued clerk in my own chancellery leaked every word of it straight out to the military camps.
@@ -2737,13 +2563,11 @@ MAMAEA
 Yes, their anger turned straight to mutiny.
 
 ALEXANDER
-(Trembling, voice cracking)
 Hundreds of armed legionaries marching through the rain right up to the palace gates! Banging their spathas against their bronze shield bosses! Centurions who tried to stop them shoved face-first into the red mud! Shouting across the Orontes island demanding an urgent march West—threatening to proclaim a new emperor right there in the rain if their homes were abandoned!
 
 I could hear them shaking the palace doors inside the great hall! They were going to kill me! I knew the soldiers were going to tear down the gates!
 
 MAMAEA
-(Coldly, utterly unimpressed)
 You sobbed openly into your hands in front of the entire court while the magistrates cowered behind pillars. I had to step straight in front of you and tell you to quiet yourself before the soldiers heard you crying!
 
 Then I was compelled to tell the Praetorian prefect and the assembled tribunes the only thing left to say—that the Emperor had heard the will of the army, and we would march for the West.
@@ -2773,7 +2597,6 @@ THILDA
 After hearing what happened at Lorch, they were expecting the worst. For all we knew, every fort along the Leemess was bolted shut just like that.
 
 TOVE
-(Quietly satisfied)
 That's when we realised we'd achieved what we set out to achieve. They'd rolled straight over, leaving their soft underbelly exposed. We could let the Alemanni tear them apart now—assuming Rome didn't tear itself apart first.
 
 THILDA
@@ -2784,7 +2607,6 @@ TORIA
 They were alone. The grooms had all run like rabbits.
 
 THANA
-(Smirking)
 Not all like rabbits, Toria. Some ran like hairy goats.
 
 TIATA
@@ -2805,7 +2627,6 @@ TORIA
 Once I'd lifted the heavy oak drop-bar off the paddock gate, the pen was open.
 
 TOVE
-(Smiling)
 So we led those three horses through the gap into the willow brush and left the pen standing wide open behind us. At last, every woman held the reins of her own mount. We swung into our saddles and rode straight back up to the ridge.
 
 TIATA
@@ -2817,7 +2638,6 @@ TORIA
 Just as we reached the trees, we could hear the Roman column finally clanking up toward the breach behind us. It was a pity they'd caved so easily. I'd been hoping to join in the fun again now that my arm had healed.
 
 THANA
-(Dryly, with a slight smile)
 You needn't have fretted, Toria. There were plenty more where they came from. And in Dacia—they didn't even keep them behind a wall.
 
 NARRATOR
@@ -2842,27 +2662,21 @@ TIGRATAVA
 Guarded is generous. Mostly they sat behind barred oak gates listening to a thousand horses gallop past while their own mules got cut loose outside the wall.
 
 NARRATOR
-(Rubbing his temples)
 The Leemess Gate at Dalkingen is the only monument of its kind discovered along the entire Upper Germanic-Raetian frontier. Following Emperor Caracalla's Germanic campaign around two thirteen AD, an existing border gatehouse was transformed into an opulent triumphal arch of dressed sandstone. Over one hundred and forty fragments of a larger-than-life gilded bronze statue of an emperor in military cuirass—widely believed to depict Caracalla—were recovered from the site and are now preserved in the Leemess-museum in Aalen.
 
 TOVE
 Wait—gilded?! He was covered in gold leaf and nobody told me?!
 
 TARAN
-(Laughing)
 One hundred and forty pieces! Not even enough of him left to stick back on a plinth—and they dragged all the shiny scraps twelve miles down the road to Aalen so Raeticus's ghosts can still stare at them in a museum!
 
 THANA
 Think of the poor archaeologist counting a hundred and forty melted lumps of bronze nostril and curled beard. Yes, clearly the emperor's left eyebrow.
 
 NARRATOR
-(Tossing the sheets onto the table)
 You know what? Forget it. I'm done. We're not even halfway down the page and I already have a headache! Finish the damned thing yourselves—I'm going to find a quiet tavern!
 
-(Heavy footsteps, door slamming shut.)
-
 TORIA
-(Snatching the pages off the table before they stop sliding)
 Hah! We broke the Narrator faster than Buch!
 
 TIATA
@@ -2883,7 +2697,6 @@ TORIA
 Archaeological evidence also shows that the portal itself had been walled off and blocked prior to its destruction, ending its function as a gateway.
 
 TOVE
-(Roaring with laughter)
 Walled off and blocked! By six feet of collapsed sandstone roof! Twelve auxiliary crowbars and Severus yelling Out!—no wonder the historians couldn't figure out why nobody could drive a wagon through it!
 
 THANA
@@ -2912,7 +2725,6 @@ TOVE
 —the effective seat of military command lay at Castra Regina (modern Regensburg). Built in one seventy-nine AD as the base of Legio III Italica—the only legion stationed in the province—the fortress served as the headquarters of the governor, who held both military and civil authority. Its northern portal, the Porta Praetoria, remains partially preserved in the old town—surviving alongside Trier's Porta Nigra as one of the few standing Roman stone gate structures in Germany.
 
 THILDA
-(Dryly)
 Only standing because we stayed on the ridge and didn't ride south to Castra Regina.
 
 TIATA
@@ -2930,14 +2742,12 @@ TIATA
 That unrest did not stay contained to the frontier. Emperor Severus Alexander's war against the Sassanid king Ardashir I had kept him, his mother Julia Mamaea, and much of the Rhine and Danube legions stationed in the East since two thirty-one AD. That Persian campaign had wound down without a decisive victory by late two thirty-three AD—
 
 THANA
-(Snorting)
 Wound down without a decisive victory. That's scholar-Latin for getting kicked out of Mesopotamia and hiding behind tapestries.
 
 TIATA
 —against the backdrop of alarming dispatches arriving from the northern governors. In two thirty-four AD, the crisis compelled the imperial court to abandon Syria and march north to establish field headquarters at Moguntiacum to confront the Germanic threat.
 
 TARAN
-(Eyes bright, grinning like a wolf)
 The Emperor himself! Marching all the way from Syria straight to Moguntiacum—right into the Rhine mud where Lorch's Praefectus and Ligarius ran off to hide!
 
 TOVE
@@ -2947,18 +2757,15 @@ TIATA
 The logistical unravelling of this expedition and the final collapse of the Severan dynasty are detailed in the Historical Note of the sequel to this book.
 
 TORIA
-(Jumping up, punching the air with both fists)
 Final collapse of the Severan dynasty! Oh, tell me we get to meet Mamaea and her snivelling little boy in silk!
 
 THANA
 Look at the very bottom line—there's one sentence left. Let Tacita read it.
 
 TACITA
-(Taking the final sheet, eyes scanning it once, voice flat and deadpan)
 Today, the Upper Germanic-Raetian frontier is preserved as part of the UNESCO World Heritage Frontiers of the Roman Empire.
 
 TOVE
-(Staring blankly for two heartbeats, then bursting into a roar of laughter)
 Preserved! We burnt half the timber, dropped Caracalla under six feet of stone, sent Lorch running to the Rhine, and two thousand years later the world gives our ashes a fancy plaque!
 
 TORIA

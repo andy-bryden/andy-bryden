@@ -25,19 +25,15 @@ and, wretched, fed his body by diminishing it."
 And that comes from Ovid, Metamorphoses, Book VIII
 
 OVID
-(Weary, grumpy)
 I really don't know why you folk like to butcher an old man's work and serve it up piecemeal. It was written as a full piece, and that's how it should stay.
 
 NARRATOR 
-(shocked, surprised)
 Good grief!! Who on earth are you?!
 
 OVID
-(weary)
 The author of the work you just dissected, and scattered to the wind.
 
 NARRATOR 
-(apologetic) 
 Oh, my dear sir. Do, please, accept my humblest apologies. I assure you no harm was meant...
 
 Hello...
@@ -61,7 +57,6 @@ AULUS
 Well, you wouldn't even look up from your pine tablets when I came down from the hill fort's gate watch! I had every right to warn you those Carnuntum rivermen were all worked up about the deserters again.
 
 VETTULENUS
-(Snorting)
 A mutiny sixty leagues west! They'd been jabbering about deserters since the ice broke, boy, and you stood there lapping it up like a green recruit!
 
 AULUS
@@ -71,11 +66,9 @@ VETTULENUS
 And I still say it was rubbish! Fifty horsemen don't vanish into thin air. Every decurion on the Danube would've had their names and brands on a tablet. Deserters want coin, remounts, and women—they don't lurk in the woods shooting at wagons and leaving the cargo in the ditch.
 
 BARGEE
-(Indignant)
 Oh, listen to him, still stubborn as a mule! I slammed my cup down on that cask loud enough to rattle your stable doors! They weren't raiding, officer—they were arming a cohort! A guard at Namare swore an imperial convoy was slaughtered in the pass and stripped bare—grain, pork, mail shirts, spears, spathas, the lot! And they brought underworld demons out of the woods with them!
 
 VETTULENUS
-(Sighing)
 I remember muttering to myself right then that the night was done for.
 
 BARGEE
@@ -85,7 +78,6 @@ RIVERMAN
 And Schirenhof! Sentry found dead behind a barred postern with his throat slit ear to ear—no boot-prints in the mud, no latch thrown! Just a Roman gladius floating through the dark on its own!
 
 TEAMSTER
-(Harsh, nervous laugh)
 Don't forget Buch! Sentries swore a tree-demon with a red face and blue hair—or wait, red hair and blue paint on her face—dropped straight out of the canopy with two pugios, screaming like a banshee, gutting two mounted troopers before their boots even hit the dirt!
 
 VETTULENUS
@@ -96,7 +88,6 @@ Look, I told you plain enough that night—you were in Pannonia Inferior, held b
 Men kill for coin, land, and wine. You never did show me a flying sword that carries a pay-book, and until you do, I'm not losing sleep over your Leemess-groopa.
 
 COURIER
-(Dry, rasping)
 Aye, well, you didn't have much time to sit arguing over ghosts after I came hammering down the limestone highway from the north.
 
 VETTULENUS
@@ -106,7 +97,6 @@ AULUS
 And you nearly pitched onto your face sliding off! Heavy wool cape, brass badge of the cursus velox, road dust caked solid across your split lips—if I hadn't caught your arm, you'd have cracked your skull on the stones.
 
 COURIER
-(Bitter)
 Thirty miles of river wind straight in the teeth, and all you lot did was stare while I gasped for water! I practically drowned myself in that wooden bucket your hostler brought out.
 
 VETTULENUS
@@ -169,11 +159,9 @@ Anyway, we might as well continue with the story.
 Truth be told, we'd had a wonderful rest that night, with the flooded Danube roaring a mile east of that ravine, singing us all to sleep. And the birch embers under our stone overhang kept the damp off while I pared cold smoked pork onto hard bread, and Tacita worked down the picket line picking wet clay from the horses' hooves. Everyone knew that half-dead courier would wake every post down to the Drava by sunrise and send patrols sniffing around every bend.
 
 TORIA
-(Grinning)
 And you lot would've stayed completely in the dark about where he was headed if I hadn't stopped laughing at the carters' ghost stories long enough to remember! Right before calling for a fresh mount, that smug old decurion had asked his next post. Vetus Salina, then Intercisa before dawn—because the legate at Aquincum wanted the fort under arms before word hit the vicus, and that decurion looked sour as vinegar because Intercisa was held by a thousand horse-archers from Emesa!
 
 THANA
-(Amused)
 Emesa! Half of Severus Alexander's own household had come out of that town—his mother's kin, his aunts, half the Syrian court from Antioch! And some officer thought he could keep an emperor's murder locked inside an auxiliary headquarters with a vicus full of Syrian merchants, carters, and cousins sitting right outside the ditch!
 
 THILDA
@@ -188,26 +176,21 @@ THANA
 Bad news.
 
 TORIA
-(Rubbing her hands together)
 Starting straight at Vetus Salina! Those bargees at Matrica were half-ready to jump in the river over the Leemess-groopa, and that arrogant decurion only shouted them down because he thought he could trust his auxiliary iron. Nothing sounded sweeter than stripping the mail shirts, helmets, and spathas off the next patrol on that highway, sinking the iron in the Danube, and leaving the bodies in the mud for his relief column to choke on!
 
 TARAN
-(Laughing)
 Oh, we were getting downright theatrical over breakfast! Since that carter at Matrica couldn't even get it straight whether my hair was blue or my face was, I was ready to drop straight out of the willow canopy screaming like a banshee just to clear up the confusion. Three cohorts thrashing the river reeds for fifty phantom deserters! And when I poked Tacita about giving them their floating sword—sliding through a barred shutter to open a sentry's neck and leaving the bolt shot tight from inside—she just rested her hands flat on her wool mantle and gave us, Maybe, if it serves. Toria even tried talking Tiata into stepping onto a high loess bank in the fog with her falx raised so terrified Romans would add two feet to her height!
 
 TIATA
-(Dryly)
 The pair of you had enough nonsense in you for all eight of us.
 
 TIGRATAVA
 Somebody had to talk sense into them, since eight horses weren't going to leave fifty tracks in wet clay—though Toria couldn't have cared less about hoofprints with dead Romans in the ditch. Besides, fog tricks would have been useless against Syrians anyway. Emesans are born with composite bows in their hands, they ride before they can walk, and know how wind carries over water and how an ambush sits in the scrub. They weren't going to stand gawping at shadows in the mist.
 
 THANA
-(Smirking)
 Good thing we didn't need mist tricks at Intercisa. An eastern market packed with Syrian merchants and soldiers' families speaking Greek from the river wharves to the wine-shops... Half an hour strolling through that vicus was plenty to make sure every archer on those bluffs knew who'd cut his emperor's throat before sundown.
 
 TOVE
-(Chuckle)
 Aye, and by the time I swung onto my bay that morning, everyone was itching to ride. Do those Emesans plenty of good to know who was coming for their wheat—and give those foolish carters at Matrica something real to lose sleep over.
 
 NARRATOR 
@@ -242,7 +225,6 @@ CRISPUS
 I have never heard your voice drop quite so quiet as when you sent me running for Valens, Tribune Lucianus, and Camp Prefect Petronius.
 
 VALENS
-(Wheezing, still indignant)
 And naturally I had to haul myself and two clerks lugging provincial grain tallies all the way up those palace steps in the late-August heat! My tunic was soaked through at the collar before I even set foot in the hall, only to have you drop a demand for six hundred thousand modii of wheat across the desk! 
 
 The entire harvest between the Drava and the Sava wasn't going to yield four hundred thousand after deducting tenant seed! Our depots at Aquincum were holding less than forty thousand because the river barges from the north stopped running after the spring floods!
@@ -251,7 +233,6 @@ LUCIANUS
 At least Sirmium had the storage for it. Marcus Aurelius built those stone horrea along the Sava to feed four legions during the northern wars—the roofs were sound, even if they were standing half-empty.
 
 PETRONIUS
-(Dryly, from the corner)
 Empty stone roofs weren't going to save anyone's neck when Maximinus marched in with the Rhine legions, the detachments from Britannia, the Moorish auxiliaries, and the imperial guard. 
 
 VALENS
@@ -261,7 +242,6 @@ MARCIANUS
 Tribune Lucianus had been up to his neck in Second Legion regimental business, so Valens had to lay out the whole miserable map for him—four months of Pannonia Inferior coming apart at the seams.
 
 VALENS
-(Bitter)
 It had started three days after the courier brought word of Severus Alexander's murder back in the spring. Two full cavalry patrols out of Vetus Salina had been ambushed in the willow bottoms—thirty men dead, every mail shirt, helmet, and spatha stripped clean off the corpses, while their purses and horses were left untouched. That cohort hadn't ridden past sight of its own ditch since!
 
 PETRONIUS
@@ -317,7 +297,6 @@ LUCIANUS
 Even Severinus—the urban decurion inspecting carts outside the Porta Occidentalis—hadn't spotted a hostile helmet in the valley. Just nervous council orders keeping unmanifested grain outside the walls because riverboat men down from Lugio had been peddling deserter stories in the taverns. So I had Gavius park the wagons in the horse market, sent Sertorius down with the third century to seal the riverfront horrea, and marched straight up to the basilica to settle accounts with the city magistrates.
 
 DUOVIR PRISCUS
-(Stiff, aggrieved)
 You marched in with mud on your spurs and your hand practically on your sword-hilt, Tribune, as though Sirmium were a conquered Dacian hill-fort! Six hundred heavy infantry billeted in our markets when any sensible legate would have sent galleys from the fleet to clear the river reaches!
 
 LUCIANUS
@@ -327,24 +306,20 @@ DUOVIR PRISCUS
 Someone had to uphold municipal law! You saw the burned mansio on the road yourself. When our harvest convoy was struck, the river pilots refused to work past Taurunum without naval escorts, and Aquincum provided none. The council suspended long-distance grain shipments strictly to keep Sirmium's winter supply out of bandits' hands—and if the province expected sixty thousand modii moved across unguarded roads, our landowners had every legal right to demand formal promissory warrants stamped by the procurator!
 
 LUCIANUS
-(Coldly)
 A very neat legal argument, wasn't it? While you had Aquincum scrambling its garrisons over a burned roof, your estate bailiffs quietly shifted thousands of bushels of summer wheat off the tax registers and buried them in stone-lined cellars five miles down the Sava!
 
 MACER
-(Flustered, defensive)
 Well, with the imperial succession unsettled since spring, those yields remained private property until the treasury reconciled the municipal tariff—
 
 DUOVIR PRISCUS
 Shut up, Macer! Why do you persist! 
 
-(To Lucianus, tight-lipped)
 All the same, Tribune—nobody on the council had been told the Rhine army was coming down the Danube.
 
 LUCIANUS
 Because you both sat in that cool portico assuming Maximinus was bogged down across the Alps in German swamps while you haggled over vouchers and watched grain prices climb. When I laid that imperial dispatch across the balustrade, you just went to water—Sirmium had been designated as the Emperor's winter headquarters, forty thousand veteran legionaries whose pay had just been doubled after two years on half-rations, and six hundred thousand modii of wheat, two hundred thousand of barley, and three thousand remounts were required in those stone horrea before the first winter snow!
 
 DUOVIR PRISCUS
-(Quietly, bitter)
 There wasn't much left to debate once you promised crucified bailiffs along the river road, forfeited estates, and forty thousand starving soldiers turned loose on our villas.
 So we delivered the estate registers before the fourth hour the next morning—every silo, granary, and threshing floor within twenty miles, plus the carters and oxen to haul it.
 
@@ -365,11 +340,9 @@ GAVIUS
 So quiet that when I suggested sending foot soldiers out with the morning grain wagons, you looked at me like I'd lost my wits.
 
 LUCIANUS
-(Dry, grimly)
 Based on what we'd seen, it was pointless to march heavy infantry in armor across estate lanes in August heat when the landowners had already seen our standards and knew what an empty bin would cost them! From what I could tell, thirty riders to a column was more than enough to keep the carters rolling. So we sent thirty legionary cavalrymen with Decurion Sabinus and fifteen wagons west to the Antonii and Cornelii holdings, and the second turma taking fifteen wagons east beneath Alma Mons. And with the masons already rasping that arch smooth for Maximinus's name, the only thing left that could break our necks was an empty granary before winter.
 
 GAVIUS
-(Flatly)
 Aye. That was our certainty at sunset. Lasted all of one night, too.
 
 NARRATOR 
@@ -384,7 +357,6 @@ It's just the chapter title, Taran. It would sound rather ridiculous if he liste
 Anyway, we'd left our pack-gear by the cold spring in a wooded ravine three miles back in the hills, and were just cutting south along the oak ridges above the Sava plain when dust and shouting drifted up from the valley floor. Directly below us sat a walled stone farmstead—two long granaries standing wide open beside a threshing floor, farmhands hauling burlap sacks out into the sun onto five four-wheeled freight wagons, and eight cavalrymen in iron scale barking at a bailiff while the carters harnessed the ox-teams.
 
 TARAN
-(amused)
 We could tell they weren't local cavalrymen—not with those painted oval shields strapped to their saddles! Legio II Adiutrix. 
 
 TIGRATAVA 
@@ -394,14 +366,12 @@ TOVE
 They were an awfully long way from home. Aquincum was two hundred miles upriver from where we were.
 
 THANA
-(Dryly)
 It didn't take much guessing to realise they were filling the winter pantry ahead of Maximinus's Rhine army—and doing a terribly sloppy job of it, too. Not a foot soldier in sight, just eight riders per estate stripping farms all along the valley at the same time. 
 
 TIGRATAVA
 When I looked along the road they were about to take, I could see a blind bend, only about two hundred paces out, with a four-foot drainage ditch on the outside, thick hazel scrub running right down to the inside shoulder. So Taran and I slipped down the slope on foot, and crept into that hazel scrub just as the wagons started rolling. 
 
 TARAN
-(Grinning)
 There were two cavalrymen riding twenty paces ahead of the lead oxen, two more beside the middle carts, and four dawdling along at the rear, and as that first wagon entered the curve, the weight of the sacks was already making it tilt. 
 
 TIGRATAVA 
@@ -417,15 +387,12 @@ TARAN
 It worked perfectly. The front wheel dug itself hub-deep in the ditch clay, and slewed the whole cart across the lane! Wagons three, four, and five just ground to a halt, locked nose-to-tail behind it.
 
 TORIA
-(Roaring with laughter)
 Oh, you should've seen the panic from up on the crest! Carters scrambling off their benches and bolting back inside the estate walls like scalded cats, troopers yelling, Ambush! and spurring straight up into the hazel scrub waving their spathas at empty air!
 
 TOVE
-(Chuckling)
 While these two were already strolling quietly back up through the dry oak leaves before the first horse even crashed through the stems! The eight of us just sat tucked inside the timberline for a quarter of an hour watching eight grown legionary cavalrymen beat empty hazel bushes on foot and horseback, shouting at shadows.
 
 THILDA
-(Dryly amused)
 The best part was watching two of them finally drift back to the track and dig out the arrows—one from the ditch bank, one wrenched out of that second ox's shoulder. Just stood there in the sun turning two completely different iron heads over in their fingers, glancing up at the oaks like the trees themselves had grown bows.
 
 TIATA
@@ -456,7 +423,6 @@ GAVIUS
 And instead of five grain carts, this mud-streaked lunatic comes hammering across the forum paving at a dead gallop on a lathered bay! Nearly rode the horse straight up the portico steps!
 
 TROOPER
-(Defensive, still winded)
 Well, I'd ridden flat-out for ten miles with yellow ditch clay flinging up to my waist and my dirty, great shield banging against my spine! Hardly had one boot on the stones before you were barking in my face about where Sabinus was—I couldn't even let the horse catch its wind first!
 
 LUCIANUS
@@ -466,7 +432,6 @@ TROOPER
 Not quite. Two arrows had come out of the hazel scrub on the ridge side. The first had sliced the near lead ox across the flank and rolled four tons of wagon straight into the outer ditch, while the second struck the next ox in the shoulder and wedged the second cart sideways across the lane. Not a single arrow was loosed at a rider, and when we spurred into the scrub, there wasn't so much as a footprint. Half a dozen sacks had burst in the mud, the carters had bolted back inside the yard, and the bailiff barred the oak gates until Sabinus drove the hands back out at lance-point to clear the road. He ended up pulling the three sound carts back inside the wall, called the Cornelii detachments in off the other farms to consolidate, and sent me galloping ahead before the city gates shut—because those carters had sworn they weren't sitting on a bench again without foot soldiers walking the ditches.
 
 GAVIUS
-(Flatly)
 Then you whipped out those two arrows and laid them on the table.
 There was the short one with a trilobate head, and the longer one with a broadhead.
 
@@ -474,11 +439,9 @@ LUCIANUS
 There'd obviously been two completely different bows loosed together out of the same brush. I must admit that the easy certainty of that morning went straight out the door, right then and there. I realised then that Marcianus hadn't invented his river dispatches. Those demons hadn't stopped at Sirmium in midsummer. They'd been sitting on the ridges above our heads waiting for the wagons to roll.
 
 DUOVIR PRISCUS
-(Smooth, unruffled)
 And naturally, Tribune, once a farmhand from my family's holding brought word to my villa half an hour later by the river path, I had every right to walk down to the basilica and inquire after your cavalry.
 
 GAVIUS
-(Disgusted)
 Look at him—still pleased with himself! Macer trailing two paces behind him like a puppy dog, and the pair of them knew our column was ditched before our own trooper's horse had even cooled in the forum! And you very neatly slid a sheet of parchment over those arrowheads so he wouldn't see them, didn't you Lucianus!
 
 LUCIANUS
@@ -500,7 +463,6 @@ GAVIUS
 So there went our market billets an hour before dawn—First Century sweeping the oak ridge above the Antonii farm from the west, Second Century marching the road beside Sabinus's carts till every sack sat inside the horrea. Leaving Sertorius locked down on the riverfront granaries with the Third, the fabri chipping stone in the square, and barely three centuries left in reserve for the walls and the eastern road.
 
 TROOPER
-(Grumbling)
 And my reward for riding flat-out through the dusk to bring the warning? Draw a fresh mount from the horse market, get six hours' sleep if I was lucky, and ride straight back out along the Alma Mons flats at first light to find that second turma. I was to tell their decurion to pull off the outlying barns, double his hill pickets, and sit tight on the main highway till foot soldiers could bring him home.
 
 LUCIANUS
@@ -529,7 +491,6 @@ TACITA
 He wasn't going to reach them.
 
 TOVE
-(Chuckle)
 Exactly. Tacita, here, pulls this nasty little Roman plumbata out of her saddle pouch—just for the horse, mind—no point killing the fellow when leaving him alive to limp home holding Roman iron would do twice the damage!
 Then she vanishes down into the willows by the ford, waits till the bay clears the water, and then buries that dart deep in its shoulder.
 
@@ -537,18 +498,15 @@ TIGRATAVA
 That poor beast just folded onto its nose mid-stride and flung the man clean over its ears!
 
 TORIA
-(Laughing)
 He went over on his shoulder, and his helmet went spinning down the stones! Then he gets up and yanks that barbed dart out of his limping horse's shoulder—which promptly bolted off on three legs—and just stands there in the middle of an empty highway in broad daylight, staring at a bloodied Roman dart in his hand!
 
 TARAN
-(Laughing)
 Before he reached the water, I spotted the dried yellow farm mud still caked on his shins! It was the exact same bastard who'd bolted out of yesterday's ambush! He didn't even wash his boots before they shoved him back out the gate!
 
 TORIA 
 And he certainly didn't wash them before he came stumbling back in again! 
 
 THANA
-(Amused)
 We circled back onto the ridge above Sirmium's eastern wall to watch the rest of the show. We could see straight down into the forum and right onto the riverfront, where three flat-bottomed grain barges sat moored under the granaries.
 
 THILDA
@@ -576,7 +534,6 @@ TACITA
 It was. Nobody in the barges either.
 
 TOVE
-(Grimacing)
 It stank of wet silt and pine pitch down there, with slivers of brazier light poking straight through the cracks in the planks over our heads! We could hear two sentries leaning on the middle arch, grumbling about half their camp marching east while they stood staring at empty river mud. The moment their boots scraped away in opposite directions, we slipped into pairs along the pilings—Tiata and me on the upstream boat, Thana and Toria in the middle, and Thilda and Taran downstream.
 
 THILDA
@@ -586,11 +543,9 @@ TARAN
 My stern line slid off smooth as oil, and Tiata cleared the upstream boat without a whisper—
 
 TORIA
-(Bursting out laughing)
 —and then miss cool-headed Archimedes here gets her stern rope jammed solid on a rusted iron ring!
 
 THANA
-(Defensive, dry)
 It was wet hemp under thirty tons of pull! What was I supposed to do, ask it politely?!
 
 TOVE
@@ -600,22 +555,18 @@ THILDA
 All eight of us froze dead still in the pitch dark while those boots stopped sharp right above us. A brass helmet leans out past the wall in the orange torchlight, staring down at black water for ten endless breaths.
 
 TARAN
-(Grinning)
 He couldn't see a thing from up there! The dark hulls were already twenty paces out in the shadow, sliding downstream. So the poor idiot clears his throat, spits straight into the river, and wanders back down his beat!
 
 TIGRATAVA
 Once he'd cleared off, we slipped back east along the mudflats and climbed halfway up the willows at the gravel bend to watch them arrive.
 
 TORIA
-(Gleeful)
 Out of the dark came three huge silent shapes gliding down the middle channel, with no lanterns and no sweeps—just water lapping against oak! The lead barge hit the gravel bar first, shuddered, and swung broadside straight onto the oak snags! Ten breaths later, the middle boat piled straight into its flank—CRACK! Wheat sacks went bursting right through the torn hide cover! Then the third barge slammed straight into the back of the pile and wedged all three into one groaning, leaking dam across the shoal!
 
 THANA
-(Smirking)
 Half a mile upriver, that echoing crack rolled straight back into Sirmium. Next thing we knew, alarm horns were blaring off the granary roof, iron signal plates were hammering, and torches came flooding out onto empty planks—
 
 TIATA
-(Dryly)
 —leaving them staring down at bare pilings and a black river while we walked back up to the horses.
 
 NARRATOR 
@@ -628,14 +579,12 @@ Well, what would you expect?
 The boatmen were screaming down by the wharves, Sertorius had lost his voice shouting since midnight, and half the garrison was scrambling around the quay with iron lanterns before sunrise.
 
 SERTORIUS
-(Hoarse, defensive)
 I had every reason to shout, Tribune! We climbed down under that spring-flood overhang into the pitch dark and mud—and not a single rope had been cut! The water-arches were intact, the gangplanks had never left the upper deck, and all three upstream bow hawsers were pulled clean through the iron rings and coiled up on the cross-beams out of the water! There was just one fresh pale gouge on the middle oak fender where a hull had scraped past.
 
 LUCIANUS
 Yes, and you had three sentries pacing twenty-five feet straight over their heads on the stone parapet.
 
 SENTRY
-(Defensive, still rattled)
 Look, I was walking the third watch just past midnight! All I heard under the planks was one sharp snap—like wet rope popping—and a dull thump against the fender! I leaned right out past the merlon for ten long breaths, and there was nothing down there! There were no torches, no sweeps moving, just flat black water under the shadow! Anyone would have thought a drift-log had bumped the pilings and drifted on!
 
 GAVIUS
@@ -651,18 +600,15 @@ GAVIUS
 And that wasn't even the worst of it. While Sertorius was wading in the mud, I climbed halfway up into the willows overlooking the bend—and ten paces back from the cut-bank, screened clean from our watchtowers, the grass was pressed flat in eight distinct hollows. They were booted and moving light, and their trail headed straight back up a dry gully toward the eastern road. They hadn't just cut those ropes and bolted—they'd walked ahead of the boats and sat right there in the brush to watch them smash.
 
 DUOVIR PRISCUS
-(Smooth, unruffled)
 It was a most regrettable night, Tribune. Though as you learned up on the horrea terrace while your fabri chiselled away in the forum behind us, those were the only three flat-bottomed grain boats we had. With the wrecks blocking half the fairway, not a barge master in the city was going to risk loading a boat or working a sweep down that reach when an unknown band could slip beneath a legionary wall and loose thirty-ton hulls right out from under your sentries' boots!
 
 LUCIANUS
-(Tight-jawed)
 The stone floors inside the horrea were waiting, and the city had plenty of local carters.
 
 DUOVIR PRISCUS
 Oh, our stone floors were wide open to your men! It was hardly my fault that every heavy freight wagon in your park was out on the estates with your cavalry—and four of your six centuries were already marching down those same roads! If you wanted to haul wet wheat half a mile off a gravel spit before it rotted, your own soldiers were going to have to carry it on their backs.
 
 GAVIUS
-(Bitter)
 The worst part was that he was right—and we both knew the Classis Pannonica wouldn't send river pilots up from Taurunum till that bend was cleared. That left us only one thing to do, even if it meant putting the sixth century—our very last formed combat unit inside the city—down into the river mud with axes and saws to drag those hulls out of the channel.
 
 LUCIANUS
@@ -684,7 +630,6 @@ GAVIUS
 Barely eleven thousand modii in total—less than a fiftieth of what the Rhine legions were demanding before winter—and nothing but dead silence out east, where our second turma and the Fourth and Fifth Centuries had marched into thin air. Worse still, eight horses at that spring and eight hollows above the gravel spit meant one tight cell, not fifty mutineers. And a plumbata rides tucked behind a legionary's scutum. Somebody had dropped our courier three miles from the gate using Roman iron straight out of our own racks.
 
 SERTORIUS
-(Stung, defensive)
 And somebody knew the exact dead-space beneath my river parapet too, Gavius! Not a single rope was cut, and not a guard was touched. Those thirty-ton hulls slid out on the exact breath the watch turned, with every bow hawser coiled neat out of the water—while Severinus's urban auxiliaries walked the flanking towers above the quay and fifty civilian pilots sat shut inside the yard!
 
 GAVIUS
@@ -694,28 +639,24 @@ LUCIANUS
 We couldn't wait till morning, and we weren't going to guess. I put all three men to work the very same night. Sabinus went straight to the armory to break open the ledger boxes and count every crate of plumbatae that came down from Aquincum. Sertorius took a squad of the Third Century to quietly rotate Severinus's auxiliaries off the river towers, bring the three third-watch sentries down to the basilica cellar for the vine-staff, and lock the civilian river pilots inside the lower horreum. And Gavius marched down to Duovir Priscus's villa to bring both magistrates and every private harvest ledger back to the basilica under "protective escort."
 
 GAVIUS
-(Dryly)
 I did try reminding you that Priscus had family sitting in the Senate at Rome.
 
 LUCIANUS
 And Maximinus was sitting on the Rhine treating missing grain vouchers as military treason.
 
 SABINUS
-(Groaning)
 Well, my trip to the armory turned into a circus inside the hour. We woke the armorer and pried the pine crates open—and his records were an absolute disaster! There were three crates of plumbatae from Aquincum logged with conflicting tallies—twelve bundles marked spoiled by bilge water, six shifted to Vetus Salina, and two blank lines with an illegible initial! By the time I dragged that weeping clerk into the council room by his collar, all he could swear by the Emperor's genius was that two bundles had gone to Severinus's urban cohort a week earlier to top up wall stores!
 
 SERTORIUS
 And down in that vaulted cellar, those three river sentries didn't have anything real to give—they'd stood twenty-five feet above dark water while ghosts slipped underneath. Still, by the third rotation of the vine-staff, the youngest lad broke, spitting blood and swearing he'd seen an auxiliary corporal talking to a municipal boatman near the eastern water-arch before dusk. So I raided the dockside taverns and dragged four pilots out of their straw pallets in their shirts—which promptly terrified every other riverman in Sirmium into bolting into the pottery cellars and abandoning fifty barges on the river!
 
 DUOVIR PRISCUS
-(Seething, patrician fury)
 And meanwhile, Tribune, your centurion marched twenty armed soldiers straight into the courtyard of an equestrian magistrate at the fourth watch! You terrorized my household slaves, hauled Macer and me through the dark like common provincials, and dumped four wicker hampers of private family registers onto your flagstones!
 
 LUCIANUS
 An imperial courier was lying in the valetudinarium who'd been thrown from his horse when it was crippled by Roman iron, Priscus, three grain barges sat split on a gravel shoal, and you were still hiding sixty thousand modii of wheat behind municipal excuses!
 
 DUOVIR PRISCUS
-(Coldly triumphant)
 And what did three hours of your clerks sweating over my private books under those oil lamps actually uncover, Tribune?! Two thousand bushels of barley tucked under tenant exemptions, a few crooked farm boundaries to trim road taxes, and the odd bribe paid to river inspectors at Mursa—ordinary provincial business! There wasn't a single copper paid to mutineers, there wasn't one link to Severinus's cohort, and there wasn't one scrap of treason!
 
 GAVIUS
@@ -734,21 +675,18 @@ GAVIUS
 That next morning, the town practically ground to a halt before noon. The fabri were back up on their scaffolding chipping Severus Alexander's name off the arch, and I'd barely crossed the square to the fountain before Severinus here was waiting to read me the riot act.
 
 SEVERINUS
-(Exasperated)
 Somebody had to! Your optio had locked the municipal reserve granary behind the curia and walked off with the keys—eight hundred modii of barley that the city needed for its daily bread distribution! The public bakeries stopped kneading an hour later! Four thousand townsmen in the lower quarter weren't going to have bread that night, the guild master marched up to the basilica with his charter in hand, and your guards turned him straight back at the door! And if starving townsfolk weren't trouble enough, the blacksmiths shut their shutters at the third hour!
 
 GAVIUS
 So I walked down the armorer's lane behind the basilica—every oak door was barred from inside, and Bito here was sitting out on his mounting block sharpening a hoof-knife beside four of our broken wagon axles.
 
 BITO
-(Grumpy)
 Well, what did you expect me to weld your thirty iron tires with, Centurion—dry straw?! Two cartloads of birch charcoal came down from the ridge kilns at dawn with proper woodcutter passes signed by the magistrate, and your auxiliary pickets stopped them at the western barrier demanding an imperial transit voucher stamped by the governor! Charcoal ruins in three days if it sits in the damp! The drivers waited two hours in the ditch, dumped thirty sacks into the roadside mud, and drove their oxen straight back up the mountain! Without charcoal vouchers for the hill roads, your supply wagons could stay on three wheels till spring for all I cared!
 
 LUCIANUS
 It wasn't any cooler in magistrates' council room behind the basilica, either. I had tax rolls, lease contracts, and temple endowments piled across that cedar table while Priscus and Macer sat under guard across from me—and item four on the imperial manifest was staring us in the face in minium. Two hundred pounds of refined silver plate and sixty pounds of gold coin toward the army's acclamation bonus. The town treasury held eighteen pounds of copper and forty silver denarii, and every last ounce of Sirmium's real wealth sat locked inside the Temple of Jupiter Capitolinus.
 
 DUOVIR PRISCUS
-(Indignant, legalistic)
 The temple treasury wasn't civic spare change, Tribune! It held private deposits—widows' portions, trust funds for municipal orphans, and endowments left by five generations of citizens to maintain the public sacrifices! Under the Flavian municipal statutes, those chests were protected from civil seizure. If you forced those doors without a senatorial decree, you committed sacrilege—turning an imperial legion into bandits plundering an allied Roman city!
 
 LUCIANUS
@@ -761,7 +699,6 @@ GAVIUS
 And right in the middle of that standoff, I walked through the curtain with the news that the municipal holding pens were completely empty.
 
 LUCIANUS
-(Groaning)
 The Antonii and Cornelii registers listed four hundred breeding mares and two hundred two-year-old colts!
 
 GAVIUS
@@ -777,7 +714,6 @@ LUCIANUS
 Severinus answered under military discipline if the streets broke! All I could yield was letting you take twenty men to release three hundred modii of barley straight to the bakers against the council's personal accounts, and letting fuel wagons past the barrier under armed escort if the drivers surrendered their teams at sunset. Meanwhile, Priscus and Macer stayed in that room until they drafted sealed letters by the sixth hour ordering their bailiffs to return those herds from the marshes—or I was going to declare the Antonii estates in default and send infantry out to slaughter the cattle.
 
 DUOVIR PRISCUS
-(Cold, bitter)
 A pointless piece of theatre, Tribune. No bailiff on the Sava was ever going to obey a letter carried by an armed legionary! They would have known perfectly well it was written with a sword at my throat—which it was!
 
 NARRATOR 
@@ -808,15 +744,12 @@ MARCIANUS
 And naturally, the very moment I started breathing easily again, twenty mounted Rhine troopers came clattering straight into the courtyard—and Crispus ushered Tribune Marcus Aemilius Celsus and Praepositus Numerius Gallus straight past the draft-curtain.
 
 CELSUS
-(Cold, clipped)
 We had outrun your provincial relays from Carnuntum, Legatus. Somebody had to inspect the Danube depots ahead of forty thousand boots—because the Emperor was breaking camp on the Rhine right on the equinox, bringing four legions, the Moorish horse, and the Germanic auxiliaries straight east.
 
 GALLUS
-(Blunt)
 And frankly, what we saw before we even stepped off our horses didn't look very reassuring. Your northern horrea outside that palace held barely thirty-eight thousand modii of wheat. Your river booms below Solva were half-empty, a thousand Emesan horse-archers forty miles south at Intercisa had their gates barred against imperial tax collectors—and half of Legio II Adiutrix wasn't even sitting in its fortress!
 
 MARCIANUS
-(Smooth, defensive)
 Aquincum wasn't the Emperor's winter depot—Sirmium was! I hadn't wasted my legionaries sitting behind northern stone waiting for river pilots to find their nerve. Over three weeks earlier I'd sent Senior Tribune Lucianus south along the interior highway with six centuries of heavy infantry, two turmae of cavalry, thirty freight wagons, and stonemasons! I handed Celsus Lucianus's own fresh diptych proving the road through Gorsium, Sopianae, and Mursa was clear, Sirmium's horrea were sealed under legionary guard, the estates had yielded their rolls, and thirty heavy wagons were already hauling the harvest into the bins!
 
 CELSUS
@@ -829,11 +762,9 @@ MARCIANUS
 Look, at dawn when your twenty troopers clattered out the southern gate with my warrant tucked neatly inside Gallus's leather case, I genuinely believed it! For three days after they left, Aquincum felt peaceful for the first time since spring—even when that cold north wind finally broke the heat and had us lighting braziers again. Valens was drafting northern tax orders with fresh energy, Petronius was drilling our remaining four centuries, and I thought the summer's nightmare was finally off my neck.
 
 PETRONIUS
-(Grimly)
 That lasted right up until the fourth afternoon, when shouting broke out at the gate and this half-drowned wretch came skidding across the wet cobblestones off a steaming cursus mare—and nearly collapsed straight through the doorway clutching a bronze dispatch cylinder from Sirmium.
 
 COURIER
-(Hoarse, still exhausted)
 Well, I'd ridden four days flat-out through freezing autumn rain, Prefect! Lucianus didn't have a single cavalry mount left inside Sirmium—he had to start me out before dawn on a fabri pack-horse just to reach the relay stables at Cibalae! Once I hit the cursus horses, I rode straight through without stopping for breath!
 
 VALENS
@@ -855,11 +786,9 @@ PETRONIUS
 I was all for throwing our fastest rider onto fresh relays straight after them—changing mounts at every post to warn Celsus the situation had turned after he left!
 
 VALENS
-(Bitter laugh)
 Turned?! Look at the blasted dates! Lucianus's first optimistic letter—the very tablet Marcianus handed Celsus—had been sent the morning of the first attack! By the time Celsus ever set foot inside Aquincum, the barges were already wrecked on the shoal, two centuries were missing, and Sirmium was already paralyzed! Even if Petronius's fastest rider broke three horses chasing them south, Celsus was going to ride straight through Sirmium's western gate before our courier ever cleared Mursa!
 
 MARCIANUS
-(Quiet, hollow)
 Forty-eight hours away, Maximinus's own billeting officers were about to ride into a paralyzed, starving city where half of Legio II Adiutrix was lost in the east, the horrea stood nearly bare, and the local council sat locked in a cellar—while forty thousand Rhine veterans were already turning down the Amber Road behind them. And sitting inside Gallus's leather case was a travel warrant signed by Flavius Marcianus four days earlier, swearing Pannonia Inferior stood well in hand. They weren't going to believe it was a mistake. They were going to tell the Emperor I lied to his staff to cover treason.
 
 NARRATOR 
@@ -874,7 +803,6 @@ THILDA
 We didn't touch a road or loose an arrow for a whole week. Tigratavā and I took turns watching Sirmium through the mist instead—and a miserable sight it was down there. We watched their Sixth Century wading chest-deep in the freezing river sawing the jammed oak hulls off the gravel spit, and a few days later we watched their whole eastern column finally trudge back through the east gate looking like drowned rats, dragging half-empty carts behind them.
 
 TARAN
-(Amused)
 All those men marched through cold mud just to bring back wet canvas! And whatever wheat they dragged off that gravel spit was going to sour faster than they could spread it in that damp air.
 
 TIATA
@@ -904,15 +832,12 @@ TACITA
 The main army was breaking camp at the equinox. They had forty thousand boots marching straight down through Mursa to hit the Sava inside six weeks.
 
 TARAN
-(Laughing)
 I still loved how calmly the pair of you dropped that over our hot broth when you strolled back into camp before dusk! They had forty thousand veterans six weeks away, the smithies were shut, the river was dead, and the Romans were ready to tear each other's throats out after one week in the rain!
 
 THANA
-(Smirking)
 I would have paid good silver to see the Thracian's face when he marched forty thousand men up to empty troughs.
 
 TOVE
-(Chuckle)
 And since there wasn't a chance in hell they'd fill them in time, there was no reason for us to go riding out in that weather either. We just stayed dry in our cave and watched the show.
 
 NARRATOR 
@@ -960,7 +885,6 @@ GALLUS
 And in all those twelve days, barely anything had actually happened. Two arrows had ditched a pair of ox-wagons and spilled six sacks of wheat in the mud without touching a single trooper. One dispatch rider had his horse dropped by a dart three miles east, and walked home without a scratch. And three grain barges drifted off a guarded wharf at midnight without a sentry touched or a rope cut! There wasn't one dead Roman soldier, there wasn't one wounded auxiliary, and there wasn't one wagon burned on the road.
 
 LUCIANUS
-(Stiff, furious)
 They were three coordinated strikes across twelve miles of valley! They used steppe iron, northern broadheads, and a Roman plumbata pulled straight out of our own crates!
 
 CELSUS
@@ -979,7 +903,6 @@ CELSUS
 I didn't care whether it was cowardice, incompetence, or collusion with the local landlords. He had crippled an imperial depot without losing a single man to the enemy—and where I came from, we called that treasonous dereliction. So I stripped him of his seal, his sword-belt, and his signet ring right there in front of his own clerks, put Centurion Gavius and Sertorius under my command, and sent Lucianus marching north to Aquincum at dawn under six armed troopers with my sealed accounting straight to Marcianus. Let his governor explain to Rhine headquarters why his senior tribune had turned an imperial granary into a locked cage over three arrows and a broken rope.
 
 GAVIUS
-(Quiet, bitter)
 It wasn't easy watching a good officer stripped in front of his clerks—though none of us had time to dwell on it once the oak doors clicked shut behind him.
 
 GALLUS
@@ -992,11 +915,9 @@ GAVIUS
 We had imperial metatores arriving down the Mursa highway to stake out half a mile of stubble meadows outside the west gate for forty thousand winter tents, and two advance turmae of Germanic auxiliaries standing picket along the approaches—and when Tribune Cassius rode in from Brigetio with an imperial treasury exactor ahead of the vanguard, our grand three-week tally was still miserable.
 
 GALLUS
-(Hoarse, exhausted)
 We only had forty-two thousand modii of wheat, eighteen thousand of barley, and eleven hundred cured hams—and we'd barely dragged ninety horses out of the Drina scrub!
 
 LUCIUS CASSIUS
-(Cold, flat)
 You owed six hundred thousand modii, Praepositus. You hadn't filled a tenth of the horrea, and the vanguard cohorts had already crossed the Drava at Poetovio six days earlier.
 
 GAVIUS
@@ -1051,14 +972,12 @@ TIATA
 And once the deep freeze locked the lower Danube in six weeks or two months, the ice would carry our horses cleanly across to the northern bank—straight back into Dacia. Rome had stripped half its garrisons down there upriver for their new Thracian emperor anyway, and I'd much rather spend winter on ground I knew.
 
 TOVE
-(Chuckle)
 Hills full of deer and dry firewood beat starving in a wet cave waiting for forty thousand Romans any day! So we scattered the cold charcoal, led the horses down off the ridge, and slipped into a belt of bare riverside willows out across the pasture from their west gate to reach the shallows.
 
 TORIA
 Oh, it was a gorgeous little circus outside that gate! Ox-carts were backed up in the muck, sentries were pacing the parapet, and one stupid officer in shiny silvered scale was standing ankle-deep in yellow mud waving both arms and roaring at a carter whose wagon had bogged at the barrier! That was when our wild Caledonian here got itchy fingers.
 
 TARAN
-(Grinning)
 Well, my own yew bow was wrapped up against the damp, and sitting right there on Tigratavā's hip were those curved horn ears sticking out of her bow-case! I'd watched her loose with that thing for months—I had to know what it actually pulled like!
 
 TIGRATAVA
@@ -1068,18 +987,15 @@ TARAN
 I felt like I was wrestling an angry mule! I nocked one of her heavy three-bladed iron arrows, squared my left shoulder in the saddle toward Sirmium, and hauled back till the string grazed my cheek—then lifted high into the overcast sky over the ditch and the wall and opened my thumb. The bow cracked like breaking ash and slapped my leather cuff hard enough to sting!
 
 THANA
-(Laughing)
 All eight of us stood watching that dark speck climb high above the stone gatehouse, tip nose-down, and vanish straight inside the city! Two breaths later, we heard a crisp clack as a roof tile shattered somewhere near the forum!
 
 TORIA
-(Crowing)
 You should have seen them on the wall! Two sentries spun round staring up at empty clouds before ducking behind the stone like hail was falling, and that silver-scaled officer in the mud whipped his head back toward the roofs, then out toward our empty meadow, screaming his lungs out while the gatehouse horn started blaring and guards ran to slam those big oak portals shut!
 
 TARAN
 It kicked like a mule! I handed it straight back—I saw right then why she didn't carry a six-foot stick!
 
 TIGRATAVA
-(Dryly)
 A six-foot stave doesn't fit on a horse, Taran. And it doesn't punch mail at two hundred paces.
 
 TOVE
@@ -1102,7 +1018,6 @@ What a load of swine-slops. Anybody with half a brain knew it didn't come from t
 For twenty-one straight days, not a single arrow had crossed the Sava valley. While Gallus bullied bailiffs and Cassius kept staring at the barred doors of the Temple of Jupiter, I walked the ramparts and stood in the gatehouse mud myself, driving ox-carts through the west gate by sheer force of temper. Granted, forty-two thousand modii was still a thin tally beside six hundred thousand, but the roads were dead quiet, the metatores were staking meadows for forty thousand veterans, and I had every reason to think whatever plagued Lucianus had bolted when real soldiers took over.
 
 GAVIUS
-(Dry, biting)
 Right up until the sixth hour, when you were standing ankle-deep in yellow mire yelling at a bogged ox-wagon outside the barrier—and something hissed straight over the gatehouse roof and shattered a ridge-tile near the forum.
 
 CELSUS
@@ -1115,22 +1030,18 @@ GAVIUS
 I didn't need to touch it twice to know what it was. I traced the downward angle from the cracked eaves straight back over the roofs toward the west gate—it had been loosed from roughly two hundred and fifty paces out, flying high into the overcast straight over Celsus's own Rhine sentries and Germanic pickets! And when I lifted that forged three-bladed trilobate point toward the light, Cassius here sent a clerk running for Lucianus's locked cedar strongbox.
 
 LUCIUS CASSIUS
-(Cold, flat)
 I wanted every man standing by that fountain to see it with his own eyes. Nobody spoke a word while we laid the old iron out on the stone coping—the broadhead from the Antonii ox, the bloodied plumbata from the eastern courier's bay, and the trilobate point pulled from Sabinus's ditch bank on Lucianus's very first day. Then Gavius set the forum arrow right beside it.
 
 GALLUS
-(Quietly)
 They were twins. They had the exact same forged ridge along the blade, the exact same low grey goose fletching, and the exact same dark sinew wrap. It was Sabinus's ambush—iron for iron.
 
 LUCIUS CASSIUS
 For three solid weeks, Celsus, you had told the treasury auditor, the metatores, and half the staff from Carnuntum that there was no Leemess-groopa in that valley! You had called it three stray incidents, and sworn to me that Lucianus lost his nerve over farm-lane bandits and let the duoviri play him for a fool!
 
 CELSUS
-(Tight-jawed)
 The road had been dead silent for twenty days!
 
 GAVIUS
-(Unleashing three weeks of fury)
 Because they were sitting right up on the ridge watching us break our backs! Tribune Lucianus wasn't lying to cover a shortfall—he was reading the exact evidence sitting in front of his face, and you stripped him in front of his own clerks! You took his belt, slapped his name on a treason dispatch, and marched him north to Aquincum under six armed guards like a common deserter! If you had listened to him instead of locking those arrowheads in a cedar box to flatter your own dispatch, we could have put four hundred legionaries onto Alma Mons before the autumn rains washed the ridge clean and rooted those riders out while the tracks were still warm! Instead, you spent three weeks calling the Second Legion cowards while leaving the enemy untouched on our doorstep—and they waited till the whole province was watching, dropped an arrow into your forum at midday, and blew every ember in Sirmium straight back into flame!
 
 GALLUS
@@ -1140,11 +1051,9 @@ GAVIUS
 Under Lucianus, at least the fear lived outside the walls—in a willow creek or out on a dark quay. Now an iron arrow had dropped straight out of the midday sky into the heart of a garrisoned Roman colonia while the Emperor's own staff stood on the flagstones.
 
 GERMANIC DECURION
-(Blunt, unapologetic)
 And if you're wondering why my turmae came riding back through the western wicket half an hour later covered in mud with zero prisoners, you can thank your own shouted orders, Tribune! We found the exact spot two hundred and fifty paces out behind the bare willows—the grass was pressed flat, the droppings were scarcely cold, and roughly eight mounts had sat right there watching your gate. Except when your horn blew and you roared at us to sweep that thicket immediately, sixty heavy hooves hit the wet meadow at a full gallop from both flanks! Between the queued ox-carts, the metatores' horse-lines, and thirty cavalry churning wet turf into black soup, we trampled out every inch of their exit trail before a single trooper ever swung down to read the mud!
 
 CELSUS
-(Stiff, defensive)
 I still sent both Germanic turmae and half of Gavius's infantry north onto Alma Mons in a sweeping arc to comb every creek bed and gully before dark. Somebody had to do something while there was still daylight.
 
 
@@ -1158,11 +1067,9 @@ GALLUS
 They'd packed at dawn, dropped an arrow into the forum at midday, and vanished straight back into our own hills while we tore up the pasture looking for them! And with the treasury exactor riding in from Savaria within four days and the Praetorian quartermasters not far behind him, opening our ledgers to forty-two thousand modii and a forum arrow was going to finish all of us!
 
 CELSUS
-(Tight, unapologetic)
 That was exactly why that arrow wasn't going on the manifest! We could log the broken roof tile as a careless auxiliary bolt or a stray poaching shaft outside the ditch, lock the old evidence away, double the night watches, put the cavalry back up Alma Mons at dawn, and drive the carters through the gate till the bins held enough wheat to keep the Praetorians quiet!
 
 GAVIUS
-(Bitter, furious)
 And leave Aquincum completely in the dark! You stood behind that cedar table locking the key into the strongbox while Senior Tribune Lucianus was sitting in a cell two hundred and thirty miles north under your treason indictment! You had the twin to Sabinus's arrow right in your fist, and you had grey ash from eight horses sitting two miles over our heads—Lucianus was innocent, and every man in that room knew it! Yet you flatly refused to send a rider north to clear his name before Marcianus hanged him to save his own neck!
 
 CELSUS
@@ -1172,7 +1079,6 @@ GAVIUS
 So you were perfectly happy to let Lucianus take the rope instead, and blame Legio II Adiutrix for every empty bin when Maximinus rode through that gate in three weeks! When I pushed back, you didn't even let me finish—you ordered me out of your command room immediately unless I wanted to be stripped of my rank and marched north in irons behind him!
 
 LUCIUS CASSIUS
-(Dryly)
 Neither Gallus nor I said a word beside the shutters, and Celsus's two Rhine guards already had their hands sliding toward their spathas. You walked straight out into the cold rain without saluting—and Celsus's sentries stepped onto the colonnade to watch your red cloak cross the wet square toward the market billets, quite satisfied you'd gone off to sulk in bed.
 
 GAVIUS
@@ -1181,14 +1087,12 @@ That was exactly what I wanted them to think. The moment I got inside my cramped
 I kept well clear of the forum and slipped behind the shuttered smithies straight to the imperial horse park—where Celsus's Rhine troopers and Cassius's escorts stabled the only fast saddle horses left inside Sirmium's walls.
 
 CELSUS 
-(Bitterly angry)
 You thieving swine! You took my best mount and killed it!
 
 LUCIUS CASSIUS 
 Oh, shut up, Celsus. Nothing was going to save your hide either way. Let the groom have his say.
 
 GROOM
-(Nervous, defensive)
 Thank you, sir. Look, I was half-asleep under a greasy horse-blanket beside the oat bins when this dripping wet shadow walked straight out of the rain! I had barely scrambled upright before he was snapping at me to keep my horn lantern shaded and my mouth shut—carrying a boiled-leather dispatch tube and using that clipped staff-officer voice that makes a groom's knees lock!
 
 GAVIUS
@@ -1202,7 +1106,6 @@ You did good, young man.
 I led that big bay quietly down the back lanes in the black shadow under the horrea eaves while the city slept, steering completely clear of the main gates. Instead, I headed straight for the narrow stone postern tucked beside the eastern angle tower—the little water-detail wicket watched by two half-frozen urban auxiliaries huddled under a timber roof.
 
 POSTERN CORPORAL
-(Grumbling, unapologetic)
 We were freezing half to death in that drizzle at midnight, and you stayed ten paces back in the shadow of the granary buttress so we couldn't even see your face under that wet hood! You gave us the exact same smooth story—an urgent secret dispatch straight from Tribune Celsus, riding out before the morning watch, with no names entered on the main gate slate. Half-numbed by the rain and not eager to send someone waking up the basilica at midnight, I slipped the iron bar back and eased the oak wicket open just wide enough for one horse to squeeze through.
 
 GAVIUS
@@ -1212,7 +1115,6 @@ GAVIUS
 The moment I cleared Sirmium's fields and hit the limestone paving northwest toward the Drava, freezing rain drove straight into my eyes. I didn't nurse that Carnuntum bay mare for a single stride. If Celsus's stables missed her at sunrise, Rhine riders were going to be out the west gate before the first hour was done, and I had six hours of darkness to turn into miles no pursuer could ever close. She was good stock, deep-chested and long in the bone, and for fifteen miles she ate the wet stone cleanly—though by twenty, her breathing had turned wet and ragged, and foam was blowing warm across my knuckles. By the time Mansio Ulmo rose out of the mist halfway through the third watch, she was staggering under me and blowing bloody froth beside the water trough.
 
 MANCIPES
-(Indignant)
 You skidded straight onto my gravel apron in the middle of the night looking like a drowned brigand, Centurion! Naturally I came out in my night-shirt demanding a wax evectio for my day-book! You just leaned into my lantern light with that scarred jaw and pointed at Celsus's prized mare sinking onto her knees!
 
 GAVIUS
@@ -1221,14 +1123,12 @@ She had come twenty-eight miles in three hours on Maximinus's business, and I wa
 I drove that chestnut just as hard through sleet-edged mist past Spaneta until it stumbled twice in the ruts outside Cibalae at first grey light, swapped straight onto a raw-boned grey before the watch even unbarred the stalls, and crossed the swollen Drava at Mursa by sunrise. Now that I was inside Legio II Adiutrix's own highway corridor, I dropped the courier disguise completely—flashed my centurion's signet to the duty optio on the northern bank, claimed urgent legation orders for Aquincum, and vaulted onto a fresh cavalry bay without swallowing a mouthful of bread.
 
 EXACTOR
-(Furious, pompous)
 And three miles north of Mursa, that maniac nearly drove my mule straight into a flooded ditch! I was riding south with twenty Praetorian troopers and heavy pack-mules to audit Sirmium, minding the crown of the highway—and out of the rain-mist comes one hooded lunatic at a flat gallop, kicking his bay straight onto the flooded grass shoulder, flinging yellow mud waist-high over my fur-trimmed cloak and roaring, Imperial post! Clear the road! He didn't even slow down while my escort cursed him into the fog!
 
 GAVIUS
 I didn't have time to swap courtesies with a treasury auditor heading down to walk straight into Celsus's empty horrea! Though by late afternoon, every ounce of strength had burned down to raw bone and cold grit. My thighs were cramped tight enough to lock, wet wool had chafed me raw under the belt, and my eyes watered so badly in the freezing wind that the milestones blurred together. At Antiana, my fifth horse threw a shoe on a frost-heaved flagstone and pulled up dead lame. I rode it limping for three miles anyway till its shoulder seized, then vaulted down and jogged half a mile beside a hay-cart until I could commandeer a plough-nag's harness horse at the next mutatio.
 
 STATIONMASTER
-(Still ruffled)
 And when you reached Sopianae at dusk—after a hundred and twenty-five miles and twenty hours without closing your eyes—you couldn't understand why I barred the postern gate! My cursus stables were closed to unmanifested riders after dark!
 
 GAVIUS
@@ -1248,7 +1148,6 @@ CELSUS
 You stinking traitor. It didn't take me long to figure out you'd deserted—barely an hour after sunrise, I had the billet corporal carrying your armor off an empty cot, a terrified groom babbling about secret midnight orders, and the postern guard admitting he'd let a hooded rider slip out before dawn.
 
 LUCIUS CASSIUS
-(Dryly)
 Notice how you still didn't mention the forum arrow to anyone, Celsus. Just called Gavius a horse-thief, quietly pulled Sertorius's men off the city gates, and sent Duplicarius Varro pounding down the highway with five Rhine troopers to run him down before the Drava.
 
 GALLUS
@@ -1258,11 +1157,9 @@ CELSUS
 And instead, halfway through the afternoon, Varro here limps back through the wicket looking like a drowned rat.
 
 VARRO
-(Dead beat, blunt)
 Thirty hours in the saddle on ruined horses, Tribune—of course I looked rough. Didn't bother sugar-coating it when I walked in, either. Dropped my gloves on the floor and told you straight. He's gone. Past Mursa. Halfway to Aquincum by now.
 
 CELSUS
-(Snapping)
 You had five of my fastest troopers! You lost him before he even crossed the Drava!
 
 VARRO
@@ -1275,11 +1172,9 @@ VARRO
 Furious enough to chew iron! Gavius had nearly driven the man's mule straight into a ditch north of Mursa that morning yelling Imperial post!—riding a fresh cavalry bay straight out of his own legion's stables at Mursa! When we turned round, Gavius was already six hours ahead across the Drava, pulling fresh mounts out of Second Legion stations. Chasing him to Gorsium would only have killed six Rhine horses staring at cold hoofprints.
 
 LUCIUS CASSIUS
-(Flatly)
 He was running straight to Marcianus. Every man in that room knew what Gavius was carrying in his head—the twin arrowheads, the ash on Alma Mons, the empty horrea, and your flat refusal to warn Aquincum.
 
 GALLUS
-(Grimly)
 Which would have been bad enough on its own—except the exactor wasn't stopping at Cibalae.
 
 VARRO
@@ -1317,7 +1212,6 @@ CRISPUS
 Thank you, Camp Prefect. Because before Gavius was dragged in, looking like a drowned stoat, I'd been spreading the morning's northern grain tallies across the cedar table.
 
 MARCIANUS
-(Defensive, stiff)
 Two weeks we'd been waiting on a word out of Sirmium—fourteen days of dead silence, with a thousand Emesan archers still barred up on their bluffs at Intercisa! Look, I won't pretend I hadn't felt a brief, ugly flicker of relief when Celsus's Rhine troopers marched Lucianus back through our gate stripped of his belt. At least Celsus's sealed indictment laid the whole Sirmium mess squarely on Lucianus's nerve instead of my province. Locking him behind the principia until Maximinus arrived seemed the cleanest way to hold things together.
 
 VALENS
@@ -1330,14 +1224,12 @@ MARCIANUS
 By military law, he was standing in my office out of uniform without a travel warrant—pure desertion in the face of an imperial advance! Naturally I reminded him Lucianus was confined under Celsus's imperial indictment for dereliction and false reporting.
 
 GAVIUS
-(Hoarse, bitter)
 I didn't care what you called it once I'd caught my breath. I'd ridden two hundred and thirty miles in forty hours without closing an eye—and killed seven mounts between the Sava and your gate—because Celsus was burying the truth in Sirmium. Leaving Lucianus in chains until Maximinus crossed the border was going to cost every head in that room!
 
 PETRONIUS
 Yes, once you told us the truth of what was happening down there, I immediately sent my optio down to fetch Lucianus.
 
 LUCIANUS
-(Dry, coldly bitter)
 Two weeks locked behind the principia in a plain white tunic without my belt or ring—nobody bothering to ask my side of it until Gavius nearly died on your flagstones. Seeing my senior centurion leaning on that table in courier's rags, smeared with dry blood, wasn't exactly a pleasant surprise.
 
 GAVIUS
@@ -1350,11 +1242,9 @@ GAVIUS
 And Celsus threw both Germanic cavalry turmae straight into the willow belt and trampled the mud to soup before anyone could read a track—only for his own scouts to come down off Alma Mons at dusk with grey ash from eight horses that had packed up that very morning! They'd sat over our heads the whole time, dropped an arrow into the square to watch Sirmium crack, and melted back into our hills.
 
 VALENS
-(Wheezing, still appalled)
 And instead of sending word straight north like a sane officer, Celsus locked the second arrow in a box, logged the broken tile as an auxiliary's accident, and threatened to march Gavius north in irons too!
 
 MARCIANUS
-(Stung, hollow)
 All because of my signed travel warrant. The one swearing Sirmium was quiet and thirty wagons were filling the bins.
 
 GAVIUS
@@ -1364,7 +1254,6 @@ PETRONIUS
 Which was bad enough—until Gavius gripped the table edge and dropped the last hammer. Three miles north of Mursa, he'd nearly run an imperial treasury exactor and twenty Praetorians off the road heading south!
 
 VALENS
-(Groaning)
 The Savaria auditor! Walking straight through Sirmium's western gate that very afternoon into a locked-down city with forty-two thousand modii of sour wheat, shuttered smithies, no horses, and Celsus sweating over a suppressed arrow!
 
 LUCIANUS
@@ -1392,7 +1281,6 @@ LUCIANUS
 It felt good buckling that leather back round my waist.
 
 GAVIUS
-(Dryly)
 Well, you were right about the valley, Tribune. Besides—if Celsus was going to let you hang, I knew damn well Sertorius and I were next.
 
 MARCIANUS
@@ -1420,18 +1308,15 @@ TOVE
 Silly idiot probably thought that scrap of wood would keep his roof over his head. By midwinter his kids were going to be chewing elm bark while he still hugged his receipt.
 
 TARAN
-(Snorting)
 They're all the same, Toria. If you'd crept down there after dark and offered that old man a knife to cut the centurion's throat, he would've screamed for the patrol to save him. He didn't want to be free—he just wanted a gentler boot on his neck.
 
 TIATA
-(Cold, flat)
 Bending out of fear is still bending. That old man paid their tax, fed their mules, and taught his sons which way to kneel, and that's what keeps Rome standing. He wasn't a victim—he was part of their mortar.
 
 THILDA
 Never mind the villagers—what caught my eye was which way that barge pulled out. Those rowers were fighting the current to drag it back west toward Sirmium instead of downstream, and they'd barely left four watchmen at a post built for twenty. Rome was draining the entire lower Danube dry just to plug the holes for Maximinus.
 
 THANA
-(Amused)
 Which was only going to buy them five weeks at best—right up until their Thracian emperor opened Sirmium's bins, saw bare stone, and marched forty thousand starving veterans east to take the rest.
 
 TOVE
@@ -1444,21 +1329,18 @@ TARAN
 Most folk aren't fighters, Toria. But I admit I didn't understand the depth of human nature. I was under the impression that when Rome drew a line in the dirt, most people step behind it just to stay alive. I was wrong about that, wasn't I, Tiata. 
 
 TIATA
-(Quietly)
 That's right, Taran. It isn't just about staying alive. It's about what you let them turn you into before you die.
 
 I realised then, that you girls needed to know a bit more about my history.
 So I told you how my father had held ground two days north of the Mureș. Ancestral land. He never paid a copper of tribute, and he never gave his name to a provincial census. When the legions pushed past the river, the prefects sent riders demanding he take the oath, surrender his arms, and accept provincial boundaries. He chased their messengers off the ridge with spears. So Rome didn't bother sending an army to break him. They sent a survey party. One surveyor. A grey-haired man with measuring chains, an iron sighting cross, and an escort of eight auxiliary swords. They came up our valley like they were walking through an empty market. They set their rods in our hay-meadow, laid out their lines, and drove their first wooden boundary stake into the dirt right in front of our timber gate. My father didn't drop to his knees. He walked out of that gate alone with this blade in his hands. He stood over that wooden stake and told them no stone of Rome would ever sit on his father's land as long as he had breath in his body and blood in his veins. The surveyor didn't argue. He didn't read a proclamation. He just looked at his escort and nodded. It was eight against one. They told him he could still take the knee, yield the boundary, and live as a tenant on imperial land. He spat at the surveyor's feet and stood his ground. <pause> I watched it from the brush line behind the barn. I was small enough that they never looked for me. They cut him down where he stood and dragged his body away. The surveyor took his mallet and drove the iron-shod stake right through my father's blood, deep into the ground. Then he packed his chains and walked up the ridge to measure the next parcel. <pause>
 
 THANA
-(Softly)
 A surveyor.
 
 TIATA
 They aren't clerks. They are the ones who make the theft lawful. The soldier only kills; the surveyor takes the land, drives the stakes, and writes down in a book that you never existed. When they drove that stake, they didn't just kill my father—they excised him from existence. <pause> I pulled that stake out of the blood-soaked ground that night. I took his falx, the handle stained with his own blood, off the grass, and I left that valley. When I see a man drop to his knees in the mud because a Roman tapped him with a vine-staff, I don't see a victim. I see a coward who would have stepped aside and let them drive the stake.
 
 TARAN
-(Quietly)
 And every surveyor you dropped in the snow back in Dacia was paying off that debt.
 
 TIATA
@@ -1505,17 +1387,14 @@ MARCIANUS
 I swung down into ankle-deep slush immediately, as protocol demanded before an Augustus—threw my cloak back, saluted cleanly, and started laying out the truth while holding up Gavius's sealed diptychs. I barely got past explaining how Celsus had wrongfully stripped Lucianus, suppressed a Sarmatian arrow in Sirmium's forum, and left me blind at Aquincum—
 
 MAXIMINUS
-(Low, grinding like millstones)
 You were droning on like a snoring Laestrygonian, so I reached down, ripped that useless pine out of your hand, and hurled it straight into the mud under my stallion's hooves.
 
 You could keep your wax. I had spent six months wading neck-deep in Germanic swamps burning huts and killing mutineers who cried about pay. I hadn't ridden four hundred miles through freezing rain to judge which tribune bruised another tribune's pride. When I dropped down into that mire beside you, towering over your pitiful little frame, I didn't care about your clean gilded armor. I cared about one number in that packet your courier dragged up the road, and I wanted it straight from the centurion. Not the governor.
 
 GAVIUS
-(Steady, blunt)
 Forty-two thousand modii of wheat in the Sirmium horrea is what I told you, Augustus. Nearly a quarter of it soured river grain dragged off wrecked barges. Eighteen thousand of barley, and barely ninety horses in the pens.
 
 MAXIMINUS
-(raging)
 Six hundred thousand modii of wheat. Two hundred thousand of barley. Three thousand remounts. That was the order out of Moguntiacum before the equinox. Behind me on that Savaria road—two days back in your mud—forty thousand armed men were coming. Rhine veterans, Britons, Germans, and Moors. They had cut Severus Alexander's throat in his tent because he left them on half-rations of rotting barley while trying to buy off Germanic tribes with silver. I had doubled their pay, and I had promised them full bellies, dry roofs, and sixty days of wheat waiting on the Sava before frost locked the roads. So I grabbed a fistful of your disgustingly clean, gilded scale and wool cloak, and hauled you straight up onto your toes until your boots slid in the slush.
 
 You didn't seem to comprehend that forty-two thousand modii wouldn't feed that army for four days. And when forty thousand hungry soldiers marched into Sirmium and found bare stone floors, they were not going to stop to read whose seal sat on which travel warrant. They were going to tear the city down brick by brick—and then they would come looking for my throat.
@@ -1574,14 +1453,12 @@ And making a disgusting show of it! Some trooper swung his lance butt across an 
 I already had my hand on my falcata! We could've dropped straight down that gully, cut their horse-lines, and left half of them bleeding in their own mud before those carts even cleared the lane!
 
 THANA
-(Mildly, dryly)
 And save the villagers' barley so they could kneel to the next tax collector in the spring? You would have wasted your energy, Toria. Sirmium was starving, so Maximinus had to send his own veterans across a provincial border to rob Rome's farmers down to their seed-corn. Stepping in would only have interrupted their work.
 
 THILDA
 It looked completely absurd. Every Roman fort along that bank had bolted its timber and pulled its patrols off the trails, yet their own legions were marching through like enemy raiders.
 
 TOVE
-(Disgusted)
 It was a miserable end for soldiers who used to boast they owned the earth—reduced to hanging turnip farmers over a sack of oats.
 
 TIGRATAVA
@@ -1591,7 +1468,6 @@ TARAN
 Right in broad daylight, too! Lederata's stone fort sat barely three hundred paces upriver—oak gates barred tight, peat smoke leaking out the chimney, and three sentries in sheepskin cloaks leaning straight over the wall staring at us.
 
 TORIA
-(Grinning)
 All the better! It saved them the trouble of guessing where we'd gone! All eight of us walked our horses calmly out onto the snow-crusted ice in single file—and right on cue, shouting broke out along their parapet and more helmets popped up waving spears!
 
 THILDA
@@ -1612,43 +1488,35 @@ Right. Book Four. Historical Note. No interruptions this time—just let me read
 South of Aquincum, the river highway of Pannonia Inferior was anchored by a chain of auxiliary forts and mansiones, including Matrica—modern Száz... Száz-ha-lom... Százhalombatta—
 
 TORIA
-(Snickering)
 Bless you! Did a goose just fly down your throat?
 
 NARRATOR
-(Glaring, sweating slightly)
 —where inscriptions across this sector of the frontier attest both Cohors I Alpinorum equitata and later Moorish garrisons—and Vetus Salina (modern Adony). Further downriver at Intercisa—modern Duna... Duna-új... Dunaújváros—
 
 TOVE
-(Sweetly)
 Take your time. Nobody's chasing you.
 
 THANA
 Yet.
 
 NARRATOR
-(Rushing frantically)
 —Rome stationed Cohors I milliaria Hemesenorum sagittariorum equitata—oh, good grief!
 
 TORIA
 Give it here before you swallow your own tongue!
 
 NARRATOR
-(sobbing, utterly defeated)
 You girls have ruined me.
 
 THANA
-(Picking up the top sheet, utterly unbothered)
 Silly fool! Let's see what he tripped over.
 
 Cohors I milliaria Hemesenorum sagittariorum equitata, a thousand-strong part-mounted regiment of Syrian archers recruited from Emesa (modern Homs), the native city of the Severan empresses Julia Domna, Julia Maesa, and Julia Mamaea. While the open defiance of Intercisa depicted here is fictional, the...
 
 TORIA
-(Indignant, snatching the page halfway out of Thana's hand)
 Fictional?! Excuse me?! Who wrote this garbage?!
 
 THANA
-(Amused, dryly)
 I didn't spend half an hour strolling through a Syrian market speaking Greek and starting a riot just to be written off as fictional! Those Emesans slammed their gates tight enough to stop an imperial governor!
 
 TIGRATAVA
@@ -1661,13 +1529,11 @@ TOVE
 Wait till we read the rest of it. Ten coppers says they pretend Sirmium ran out of wheat all by itself too!
 
 TARAN
-(Snatching the next page, grinning)
 My turn—let's see if I can pronounce Serbia better than stupid old grumble-bum.
 
 After campaigning deep into Germanic territory across the Rhine in two thirty-five AD—an offensive attested both in ancient histories and archaeologically at the Harzhorn—Emperor Gaius Julius Verus Maximinus (Maximinus Thrax) established his operational headquarters at Colonia Flavia Sirmium (modern Sremska Mitrovica) on the Sava river. Previously a key command base for Marcus Aurelius during the Marcomannic Wars, Sirmium possessed large public granaries (horrea) near its riverfront and southern ramparts and stood upstream from the Danube fleet (Classis Pannonica) based at Taurunum (modern Zemun). From Sirmium, Maximinus waged campaigns against the Sarmatian Iazyges and free Dacians during two thirty-six to two thirty-seven AD, while across the provinces Severus Alexander's name and portraits were widely erased from public monuments under damnatio memoriae.
 
 TARAN
-(Tapping the page, affronted)
 Not a word! Not one tiny mention of my arrow dropping straight into their forum!
 
 THANA
@@ -1679,20 +1545,17 @@ Give me the next sheet. Let's see what else they left us out of.
 Sustaining an enlarged field army after doubling military pay strained imperial finances to the breaking point. As recorded by the contemporary historian Herodian (Book VII), Maximinus's agents swept aside local civic exemptions—confiscating municipal grain and civic revenues, seizing private family fortunes, and stripping temples of gold and silver offerings and public statues to melt down into coin. Those exactions provoked violent resistance across the cities of the Empire and directly fueled the North African rebellion of early two thirty-eight AD, culminating in the Year of the Six Emperors and Maximinus's assassination by his own mutinous troops outside Aquileia.
 
 TORIA
-(Howling with laughter)
 Six emperors in one year?! Six?!
 
 THANA
 And Herodian writes it like Maximinus starved Sirmium and melted down the gods out of pure enthusiasm! Not a whisper about who emptied his barns first—though I do love him getting butchered by his own mutinous troops outside Aquileia! Exact same way he killed Alexander!
 
 TIATA
-(Quietly, taking the next sheet)
 Erysichthon finished his meal. Give me the last road east.
 
 Downriver from Sirmium, the frontier passed into Moesia Superior, guarded by Legio IV Flavia Felix at Singidunum (modern Belgrade) and Legio VII Claudia at Viminacium (modern Kostolac). Opposite Viminacium lay the Danube crossing at Lederata (modern Ram, Serbia), where Emperor Trajan had bridged the river in one hundred and one AD to drive the imperial military road north through Tibiscum (modern Jupa) toward Ulpia Traiana Sarmizegetusa and the Mureș (Marisus) valley—the Dacian heartland to which the narrative now turns.
 
 THILDA
-(Dryly)
 Notice it also leaves out eight riders strolling across the frozen river right under Lederata's nose while their whole garrison hid behind barred doors. Probably thinks that's "fictional" too.
 
 TIGRATAVA
@@ -1708,50 +1571,39 @@ TARAN
 The title and closing line draw on Ovid's Metamorphoses (Book VIII), which tells of the Thessalian king Erysichthon—cursed with insatiable hunger after violating a sacred grove—who exhausted all his wealth and finally devoured his own limbs to sustain himself.
 
 OVID
-(weary and sour)
 Honestly. Not content with chopping up Book Eight for your little prologue, now you're summarizing the entire myth in two dry sentences like a provincial schoolmaster's crib-sheet!
 
 TORIA
-(Hands on hips, grinning)
 Oh, look who wandered back in! The grumpy dead poet who scared our Narrator half to death! Get out of here! This isn't the dead poet's society!
 
 THANA
-(Sweetly deadpan)
 Don't whinge at us, Publius Ovidius Naso. At least we gave you a proper ending—unlike Tomis, where you sat crying into the Black Sea mud writing dreary little letters about how cold your toes were.
 
 OVID
-(Spluttering)
 I—how dare you! I am a master of the Latin hexameter—
 
 TARAN
-(Leaning forward, grinning like a wolf)
 Keep whining about your hexameters, old man, and we'll send you back to Hades with a strix on your tail.
 
 OVID
 A strix?! Don't threaten me with my own Fasti, you barbarian—
 
 TARAN
-(A sharp, blood-curdling screech)
-Aaaaaaaaaaaaaaaaaaaaargh!
+Aaaaaaaaaaaaaaaaaaaaarrgh!
 
 OVID
-(Shrieking, ducking wildly)
 By Jupiter—keep that feathered horror away from my liver!!
 
 TORIA
-(Roaring with laughter)
 Taran, you are a Cupid from the underworld!!
 
 TARAN
-(laughing uncontrollably)
 That worked even better than I was expecting!
 
 TOVE
-(Dusting her hands, chuckling)
 Well, it cleared the room nicely! Good job, girls—Book Four is done.
 
 THILDA
-(Gathering the sheets off the desk, squinting)
 Hold on. There's another page tucked under the Historical Note.
 
 TIGRATAVA
@@ -1764,125 +1616,115 @@ THANA
 He's long gone. Coat's off the hook, and he's probably halfway down a flagon of sour wine by now.
 
 TOVE
-(Shrugging, sitting back down)
 Can't say I blame him—between us and a dead Roman poet, he earned it. Come on, sit back down. If he isn't coming back, we'll just tell the last bit ourselves.
 
 TOVE
 Right then. Spring, two seventy-one AD. Thirty-eight years after Byzantium.
 
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 and wouldn't you know it, we're right back under an overhang above Lederata with me kneeling over a dented bronze kettle of salt pork and dried peas.
 
 THANA
-(Smirking, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 And your left knee popping loud enough to startle the horses! You sounded like an ox-cart breaking an axle.
 
 TOVE
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Keep talking, Greek. Wait till the river damp gets into your knuckles—you won't be doing arithmetica on your fingers so fast then!
 
 TIGRATAVA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Thilda and I weren't paying much attention to your knees anyway. We were flat on our bellies behind the hazel stems watching the road dropping down from Tibiscum—choked from ditch to ditch.
 
 THILDA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Not an army marching out to fight, either. No outriders on the ridges, no cavalry screens—just miles of heavy freight wagons piled with archive chests, temple silver, and bronze statues lashed under canvas, crawling south behind weary cohorts with their standards cased.
 
 TIGRATAVA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 And trailing right behind the main column was one flat-bed cart carrying the provincial land office's iron tools—bundles of oak boundary stakes, coiled bronze measuring chains, and a wooden groma sighting cross bound tight beneath grey canvas, hauled off like unwanted rubbish.
 
 THILDA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Down on the flats, half a dozen wide barges and a swaying pontoon bridge were groaning under the baggage train of Legio Thirteen Gemina out of Apulum—men, mules, and carts crowding steadily across onto the Moesian bank. They'd stripped every stone fort from the Mureș down to the gorge.
 
 TORIA
-(Grinning widely, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 What a sight! Shouting centurions shoving a stalled scribe's cart down onto the pontoon ramp! No burning roofs, no arrows in the ditches, no horse-lines cut—Rome was just packing up its inkpots and walking out the door!
 
 TARAN
-(Sighing fondly, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Two hundred and forty paces from that brush line to the stern of the last barge, with a steady wind out of the north. I still reckon I could've dropped a broadhead straight into that iron brazier by the steering sweep—spilled hot coals right down the tribune's neck, just for old times' sake.
 
 TORIA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 You should have done it. You hadn't hit a brazier since Dalkingen!
 
 TOVE
-(Laughing, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 They were already sweating hard enough hauling thirty years of tax rolls across wet planks. Besides, the last time you two went looking for trouble on a road, I had to spend six weeks sewing Toria's arm back together!
 
 TORIA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Hey, I healed clean, didn't I? Anyway, I wasn't missing the first bowl of peas over an argument.
 
 THANA
-(Quietly amazed, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Thirty-eight years. From the day we scaled the wall at Byzantium to the last legionary boot leaving Dacia. Not bad at all for eight women with no supply train and nobody to write our dispatches.
 
 TOVE
-(Roaring with laughter, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Thirty-eight years! Nearly knocked Taran straight into the coals clapping her on the back—and all of Rome still thought fifty renegade horsemen and a seven-foot reaper giantess chased them off the Rhine!
 
 TARAN
-(Grinning, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Don't forget the blue banshee! Though the woad looks a bit different over wrinkles!
 
 THILDA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Down below, the last baggage wagon rolled clear of the northern gravel. A bugle sounded three thin little notes from the Moesian shore, and the rear-guard began unshackling the pontoons to swing them adrift—leaving the whole road north to Tibiscum, Sarmizegetusa, and the Mureș empty and unbroken.
 
 TORIA
-(Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 And sitting on that last ferry pushing out into the brown current were Rome's groma and boundary chains, leaving the northern bank for good. I walked up behind Tiata and reminded her softly what she told us back in that first snow—that we'd make sure those boundary stones stayed right where they were.
 
 TIATA
-(Softly, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 And that's just what we did.
 
 TACITA
-(Soft, dry chuckle, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Took them long enough.
 
 TOVE
-(Warmly, Mimicking a very old lady voice)
+(Mimicking a shaky old lady voice)
 Sitting around those low coals, we were eight grey-haired ghosts clinking wooden bowls together—and laughing straight into the open Dacian wind.
 
 <pause>
 
 TORIA
-(bursting into delighted laughter)
 Oh, bravo! Did you hear Tove?! That creaky little croak on river damp in your knuckles—you sounded just like a cosy northern Mormor scolding her grandkids!
 
 TOVE
-(Beaming)
 Why, thank you! I thought my Mormor voice had real warmth to it! Though Taran's rusty old crow wasn't bad either—now that was a proper Scottish Granny!
 
 TARAN
-(Grinning)
 Aye, plain Granny! Always plain with me, no fancy title tacked onto the front of it! Still, did you catch my wobble on two hundred and forty paces? Pure theatrical craft! And Thilda's weathered rumble on Apulum—a true Germanic Oma!
 
 THILDA
-(Chuckling warmly)
 I just lowered my shoulders and let the frost do the work. Tigratavā was the convincing one, though. Smooth as river ice, like a proper steppe Bibi with forty extra years behind her.
 
 TIGRATAVA
-(Dryly amused)
 Not hard to sound like an old Bibi after four books riding behind Abuela Toria's complaints. Ages a woman naturally.
 
 TORIA
-(Mock outraged, then grinning)
 Hey! At least my Abuela has fire in her! Look at Thana—she barely even had to change hers, she already sounded like a sour old Greek Yahyah back in Byzantium!
 
 THANA
-(Dryly)
 So very charming, Abuela. Though I will admit, our Bunica Tiata sounded genuinely majestic there at the end—properly venerable.
 
 TIATA
-(Smiling warmly)
 Careful calling a Dacian majestic, Yahyah. Still, I think our Roman Nonna over there wins the prize. That little weathered rasp on took them long enough might be the finest granny voice in the room.
 
 TACITA
-(Completely deadpan)
 Wait thirty-eight years. You'll see what Nonna can still do.
