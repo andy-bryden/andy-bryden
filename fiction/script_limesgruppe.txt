@@ -7,7 +7,6 @@ The Ghosts of the Empire
 After a year harassing the Upper Germanic limes, the women turned back toward the east. Deep snow had settled once more over the Swabian ridges before the year died, burying the tracks in knee-deep drifts and weighting the spruce boughs until they brushed the horses’ withers. Moving eight mounts through the timber meant keeping below the crests where the wind stripped the stone bare, picking a slow line through frozen birch and hazel scrub.
 
 TORIA
-(looking back over her shoulder)
 We're barely making ten miles a day. A crippled ox moves faster than this.
 
 TOVE
@@ -17,7 +16,7 @@ THANA
 No Roman is out on these roads in this weather. Be glad of the snow. It saves having to look over our shoulders.
 
 TORIA
-(muttering)
+(grumpy)
 It's too quiet.
 
 NARRATOR
@@ -32,11 +31,11 @@ On the catwalk above the wall, two auxiliaries huddled under a wicker windbreak,
 Taran leaned forwards over her pommel, watching them through the bare birch twigs. Her eyes narrowed, and a slow, wicked twitch touched the corner of her mouth.
 
 TARAN
-(softly)
+(amused)
 They look cold.
 
 TORIA
-(grinning)
+(amused)
 You're like a Cupid from the underworld.
 
 NARRATOR
@@ -77,7 +76,6 @@ THILDA
 The river takes over here. Rome doesn't build a wall when water can do the work.
 
 TORIA
-(looking down at the vast, white plain of ice)
 It's not doing much work today. They forgot about winter.
 
 TIATA
@@ -166,7 +164,6 @@ THILDA
 Fifty auxiliaries on foot. You can see their sentries on the river wall, but they stay behind their own ditch. The customs post handles the road. Unless a courier sounds a horn, the bridge gate stays shut.
 
 TIATA
-(looking at Taran)
 What about the stone house?
 
 TARAN
@@ -265,29 +262,26 @@ A heavy oak turnpike barrier, banded in iron, barred the approach to the bridge.
 A toll-guard stepped out of the sentry box, his wool cloak pulled high around his neck, raising a spear across the road.
 
 GUARD
-(barely glancing at the column)
 Halt the file. State your business.
 
 VINDEX
-(snapping)
+(impatient)
 I am Strator Consularis Vindex, seconding remounts for the Rhine legions under direct mandate of the Governor of Noricum. Raise the beam.
 
 GUARD
 The beam stays down until the papers clear the desk. Thirty horses can't sit on the road. Take them down to the lower pen.
 
 VINDEX
-(snarling)
+(furious)
 These are imperial mounts, fool. They don't sit in the mud while civilian clerks scrape wax.
 
 GUARD
-(pointing with his spear butt toward the timber slipway)
 They sit where the regulations say they sit. Or they don't cross the bridge. Take it up with the vilicus.
 
 NARRATOR
 Vindex held the man’s gaze, his jaw tightening until the leather straps of his helmet bit into his cheeks. Behind him, the lead stallions shifted, their hooves clattering on the cobbles.
 
 VINDEX
-(barking over his shoulder)
 Sextus. Take the strings down to the water. Get them tied and watered.
 
 NARRATOR
@@ -305,7 +299,7 @@ MARCUS
 You two stay with the lines. Watch the troughs. If a stallion tangles his lead or starts biting, sort it out.
 
 VIBIUS
-(wiping slush from his cheek)
+(grumpy)
 It's freezing down there, Marcus. Can't we rotate?
 
 MARCUS
@@ -330,15 +324,14 @@ VINDEX
 I have thirty cavalry stallions bound for the Rhine front. I want the clearance stamped and the turnpike raised. Now.
 
 FAUSTINIANUS
-(slowly)
 Thirty head. Entering the jurisdiction of Raetia from the province of Noricum. That is subject to the portorium Illyrici.
 
 VINDEX
-(snapping)
+(angry)
 These are military remounts. Immune from tax under imperial decree.
 
 FAUSTINIANUS
-(smoothly)
+(smug)
 Nothing is immune until the records prove otherwise, officer. The Emperor himself doesn't cross this river without an entry in my day-book. Show the diploma.
 
 NARRATOR
@@ -347,7 +340,6 @@ Vindex gestured impatiently, and Hilarus scrambled forwards, fumbling with the b
 Florianus picked up the first papyrus. He held it close to the oil lamp, examining the red wax seal at the bottom.
 
 FLORIANUS
-(murmuring, voice dry as parchment)
 Seal of the Legatus Augusti pro praetore of Noricum. Intact. Travel warrant for thirty remounts, four drovers, two outriders, one clerk, one officer. Destination: Moguntiacum.
 
 VINDEX
@@ -369,11 +361,11 @@ VINDEX
 Inspect them? Are you mad? That's thirty horses! It will take an hour!
 
 FAUSTINIANUS
-(flat and unyielding)
+(smug)
 It will take as long as it takes to ensure no unmanifested stock is crossing this border. You seem very keen to move them through unchecked. Your hostile manner is enough to raise suspicion. You can be thankful I'm not one to be suspicious, only meticulous, because if one horse has a blaze instead of a star, or if a local trader slipped a civilian mount into your string to dodge the toll, the penalty falls on my ledger. Florianus will examine the teeth, the markings, and the brands.
 
 VINDEX
-(shouting)
+(furious)
 The herd is certified by the legionary medicus at Lauriacum!
 
 FLORIANUS
@@ -383,7 +375,7 @@ NARRATOR
 Vindex glared at the two bureaucrats, his hand resting on the pommel of his spatha, his chest heaving with silent fury. He knew the law. He could cut both men down where they sat, and by nightfall a cohort from the fort would have him in chains for treason against the imperial treasury.
 
 VINDEX
-(hissing)
+(angry)
 Do it quickly.
 
 FLORIANUS
@@ -406,7 +398,6 @@ Down in the mud of the pen, Vibius leaned his shovel against the outer fence and
 His boots were soaked through with freezing slush. Ten paces away, thirty Norican stallions stood at the troughs, their heads down, their tails twitching against the wind. Up on the road, the customs house stood shut, its windows dark behind the oiled parchment panes.
 
 SEXTUS
-(shivering)
 How long will they take in there?
 
 VIBIUS
@@ -416,7 +407,7 @@ NARRATOR
 He turned his back on the horses, resting his arms on the top rail of the road fence, staring into the mist hanging over the track. It was thick enough to obscure the timber bridge thirty paces out, deadening the sound of the Inn to a low rumble.
 
 SEXTUS
-(nudging him)
+(excited)
 Look at that. On the road.
 
 NARRATOR
@@ -431,14 +422,12 @@ On the left walked an Iberian girl, the tallest of the three, sun-bronzed, lean,
 Sextus threw his shoulders back. Vibius scraped the mud from his boots against the lower rail, hooked his thumbs into his sword-belt, and stood his ground.
 
 SEXTUS
-(resting a boot on the bottom rail)
 Well now. What brings three women down to the river in this cold?
 
 NARRATOR
 The Greek girl stopped at the fence, tilting her head. She looked Sextus up and down, taking in his red nose and the mud on his tunic.
 
 THANA
-(in clean, smooth Latin)
 We heard thirty soldiers had arrived from the east. We found two boys with a shovel instead.
 
 NARRATOR
@@ -448,7 +437,6 @@ SEXTUS
 We rode forty miles through the snow from Lauriacum. We're the cavalry escort. Direct orders from the Governor.
 
 TORIA
-(voice low, dry and unhurried)
 A cavalry escort. You have no mounts. You are minding horses for men who went inside.
 
 VIBIUS
@@ -476,7 +464,6 @@ VIBIUS
 My shift ends when the clerks finish their books. I'm Vibius. Tenth Cohort, auxiliary cavalry. My family has land near Aquileia. If you need a place out of the wind, there is a tavern across the bridge—
 
 TORIA
-(cutting him off, without inflection)
 Are those horses supposed to be down there?
 
 VIBIUS
@@ -492,7 +479,7 @@ The center span of the oak river rail was gone, drifting out into the grey curre
 Below the gap, three stallions from the middle string stood knee-deep in the water, their hooves slipping on the stones. Behind them, the second string pushed forwards, sliding in the clay. A black stallion fell down the bank, hit the water on its side, and scrambled to its feet against the current. Two more lunged after it, their lead lines catching the remaining post until the wood snapped.
 
 SEXTUS
-(yelling)
+(panicked)
 The horses! Vibius! The horses are in the river!
 
 NARRATOR
@@ -507,7 +494,7 @@ The road was empty.
 There was only the yellow mud, the grey grass in the ditch, and the mist. No sound of boots, and no movement.
 
 SEXTUS
-(shouting)
+(panicked)
 Vibius! Catch the leads!
 
 NARRATOR
@@ -516,7 +503,7 @@ Behind them, the leather curtain of the sentry hut opened.
 Marcus, the senior drover, came out with bread in his hand. The other two drovers and the turnpike sentry followed, their swords knocking against the door frame.
 
 MARCUS
-(yelling)
+(alarmed)
 What is that shouting?
 
 NARRATOR
@@ -527,7 +514,7 @@ Ten horses were in the water, fighting the current, while ten more crowded the g
 Marcus dropped his bread into the dirt. His face went dark red.
 
 MARCUS
-(roaring)
+(furious)
 You fools! The herd is out!
 
 NARRATOR
@@ -540,7 +527,7 @@ Vindex came through the doorway, his scale armour clattering, his sword half-dra
 All four men ran to the edge of the terrace to see the damage.
 
 VINDEX
-(shouting)
+(panicked)
 My horses! Get into the river! Cut them off from the current!
 
 NARRATOR
@@ -587,7 +574,7 @@ The two papyrus scrolls bearing the red wax seal of the Governor of Noricum sat 
 Taran stepped to the counter. For three years at Lorch, she had watched the Praefectus curse these very tablets—the duplicate rolls, the fear of missing entries, the panic whenever an auditor rode in from the south.
 
 TARAN
-(quietly)
+(satisfied)
 This is what holds them together. Wax and ink.
 
 NARRATOR
@@ -628,7 +615,7 @@ Marcus hauled the big bay onto the gravel bar, cold water pouring from the horse
 The stallion lunged, iron shoes slipping on the wet river stones, before Marcus got two turns of the lead rope around his forearm and threw his weight against the bit. Beside him, Sextus threw himself into the shallows, grabbing the trailing halter of a second mount and dragging its head toward the spit.
 
 MARCUS
-(roaring)
+(furious)
 Get the lines! Vibius, you fool, get behind the black!
 
 NARRATOR
@@ -637,7 +624,7 @@ Vibius was waist-deep in the grey current of the Inn. The snowmelt was numbing h
 Up on the gravel terrace, Faustinianus stood clutching the skirts of his sheepskin robe above the mud, his plump face pale.
 
 FAUSTINIANUS
-(shouting down from the bank)
+(indignant)
 The leat! They will trample the stone leat! Those beasts are imperial property under customs jurisdiction!
 
 NARRATOR
@@ -654,7 +641,7 @@ His mouth opened, but no sound came out. He raised one arm and pointed.
 Hilarus, standing five paces below him in the mud with the leather document tubes, followed the gesture.
 
 HILARUS
-(croaking)
+(terrified)
 Sir.
 
 VINDEX
@@ -671,7 +658,7 @@ Above them, thick black smoke was pouring from the stone eaves of the tabularium
 Faustinianus let out a shriek that cracked on the wind.
 
 FAUSTINIANUS
-(screaming)
+(panicked)
 The books! The rolls! The registers!
 
 NARRATOR
@@ -686,7 +673,7 @@ Five stallions, tied head-to-tail on a single braided hemp line, took fright at 
 The heavy beast went over on its side with a massive plunge, dragging the second horse off the ledge by the coupling rope.
 
 MARCUS
-(bellowing)
+(horrified)
 The line! Catch the third string!
 
 NARRATOR
@@ -699,7 +686,7 @@ The five linked stallions swept past the timber bridge pilings in a wash of grey
 Marcus stood frozen in the shallows, the empty lead rope slipping from his numb fingers.
 
 VINDEX
-(roaring)
+(furious)
 Leave them! Get to the post! Get to the post!
 
 NARRATOR
@@ -714,26 +701,26 @@ Inside, the room was a furnace. The archive shelves were a solid sheet of orange
 Faustinianus reached the threshold on his knees, gasping in the thick soot.
 
 FAUSTINIANUS
-(wheezing)
+(panicked)
 The day-book, the cross-tallies... twenty years of the portorium...
 
 NARRATOR
 He lunged forwards, reaching both hands toward the flaming counter, but Vindex caught him by the collar of his sheepskin and hauled him backwards onto the gravel.
 
 VINDEX
-(snarling)
+(furious)
 You'll burn, you idiot!
 
 FAUSTINIANUS
-(wailing)
+(hysterical)
 My ledgers! The receipts! The treasury audits! I am answerable to the governor for every copper!
 
 VINDEX
-(roaring)
+(furious)
 The travel warrant! The duplicate warrant! Where did you put it?
 
 FAUSTINIANUS
-(crying)
+(desperate)
 On the counter! You saw me! Florianus laid it beside the diptych!
 
 NARRATOR
@@ -746,7 +733,7 @@ Vibius and Sextus followed, soaked to the throat, shivering so violently their s
 Vindex turned on them, his face black with soot, his right hand gripping the pommel of his spatha.
 
 VINDEX
-(voice dropping into a dangerous rasp)
+(angry)
 Who was in that room? Who touched the brazier?
 
 MARCUS
@@ -762,7 +749,7 @@ NARRATOR
 Vibius swallowed hard. His face was bloodless, his lower lip split from a horse's knee, his eyes wide with terror.
 
 VIBIUS
-(stammering)
+(frightened)
 There were... there were women, sir.
 
 NARRATOR
@@ -774,7 +761,7 @@ VINDEX
 Women.
 
 SEXTUS
-(voice rising in panic)
+(panicked)
 Three of them, sir. Mediterranean women. Greek and Roman. They came down from the bluff, walking along the ruts. They stopped at the fence to speak to us, and then—
 
 NARRATOR
@@ -783,12 +770,12 @@ Marcus stepped forwards and struck Vibius across the face with his open palm.
 The blow knocked the recruit sideways into the ditch mud.
 
 MARCUS
-(bellowing)
+(furious)
 Incompetent cur! You let five imperial stallions drown in the river because you were asleep on your feet, and now you invent three Roman women out of the snow!
 
 VIBIUS
-(sobbing)
-They were there! I swear it by Mars! They were standing at the rail! The dark one pointed at the water—she asked if the horses were supposed to be down there!
+(desperate)
+<sob> They were there! I swear it by Mars! They were standing at the rail! The dark one pointed at the water—she asked if the horses were supposed to be down there!
 
 NARRATOR
 Vindex drew his spatha six inches from the scabbard, the iron clicking against the bronze throat. He held the blade flat against the cold air, looking down at the shivering boy.
@@ -800,15 +787,15 @@ NARRATOR
 He slammed the blade back into the sheath with a hard thud.
 
 VINDEX
-(quietly)
+(cold)
 If you speak that lie again, I will hang you from the bridge timbers myself.
 
 FAUSTINIANUS
 The auditors will be here when the snow clears. There are no duplicates. The Noricum registers are ash. The customs receipts for three districts... gone.
 
 VINDEX
-(with a short, bitter laugh)
-You think you are ruined?
+(bitter)
+<laugh> You think you are ruined?
 
 NARRATOR
 He walked to the edge of the terrace and pointed down at the riverbank below.
@@ -816,7 +803,7 @@ He walked to the edge of the terrace and pointed down at the riverbank below.
 On the gravel bar, twenty-five shivering stallions stood in the mud, their coats crusted with ice, uncounted, unexamined, and unrecorded.
 
 VINDEX
-(voice flat with cold fury)
+(cold)
 Look down there, clerk. Twenty-five horses out of thirty. Five drowned in the gorge. No travel warrant. No imperial seal. No descriptive manifest. No customs clearance. To every auxiliary commander between this river and the Rhine, I am an officer driving stolen stock.
 
 
@@ -840,7 +827,7 @@ He had held command of the Norican border post for six years. He was fifty years
 Faustinianus shoved past the gate guards, clawing at Trebonius’s forearm with soot-blackened hands.
 
 FAUSTINIANUS
-(shrieking)
+(hysterical)
 Arrest him! Treason against the treasury! He burned the station! Twenty years of imperial registers! The day-books, the tallies, the provincial seals—all of it ash on the hearth!
 
 NARRATOR
@@ -850,7 +837,7 @@ TREBONIUS
 Faustinianus. You are dripping river mud onto my boots.
 
 FAUSTINIANUS
-(wailing, pointing a shaking finger back toward the river)
+(panicked)
 The portorium is destroyed! He refused the inspection! He threatened my scribe! He overturned the charcoal brazier to destroy his own fraud!
 
 VINDEX
@@ -860,7 +847,6 @@ NARRATOR
 Trebonius looked past Vindex’s shoulder at the horses standing in the ditch. He counted the files with an experienced eye.
 
 TREBONIUS
-(voice flat)
 Twenty-five.
 
 VINDEX
@@ -876,7 +862,7 @@ TREBONIUS
 Five imperial mounts drowned under a bridge, thirty paces from a customs station that burned to the foundation while you stood in the road.
 
 VINDEX
-(snapping)
+(impatient)
 It was an accident. The timber was rotten. I need stabling while my clerk draws up duplicate warrants.
 
 TREBONIUS
@@ -889,26 +875,25 @@ TREBONIUS
 With what authority, officer? Show the customs clearance.
 
 VINDEX
-(hissing)
+(angry)
 The clearance was on the counter when the room caught fire. You can smell the burning parchment from here!
 
 TREBONIUS
-Then you have no clearance. The law along this river is very simple. Noricum ends at the water. Raetia begins across the timber. Nothing crosses that bridge without the stamp of the portorium Illyrici. No soldier enters my gates with uncertified stock.
+Then you have no clearance. The law along this river is very simple. Noricum ends at the water. Raetia begins across that timber. Nothing crosses that bridge without the stamp of the portorium Illyrici. No soldier enters my gates with uncertified stock.
 
 VINDEX
-(roaring)
+(furious)
 These are not civilian pack-mules! These are remounts for the Limes Germanicus! The legions are massing on the Rhine, and the Emperor is already at Moguntiacum waiting for stock! If I am delayed on this river by a stubborn garrison commander, your name goes to the governor before sunset!
 
 NARRATOR
 Trebonius did not move. He looked down at Vindex’s hand resting on the hilt of his sword, then lifted his gaze to Vindex’s eyes.
 
 TREBONIUS
-(quietly)
 The Emperor is at Moguntiacum because the frontier is unravelling. The Danube couriers talk. The riverboat men from Castra Regina talk louder. Fort Lorch burned to the ground and its garrison fled to the Rhine. Fort Dalkingen collapsed into rubble. The heavy horse at Aalen spent the winter behind their stone walls because someone was houghing cavalry mounts in the defiles. <pause> And right across the road from my ditch, an imperial customs house goes up in flame, five war-stallions drown in the current, and you arrive at my ditch demanding stabling without a scrap of wax to your name.
 
 VINDEX
-(with a short, bitter laugh)
-You think the Alemanni did this? Here? In Noricum?
+(bitter)
+<chuckle> You think the Alemanni did this? Here? In Noricum?
 
 TREBONIUS
 The river merchants don't call them Alemanni. They call them the Limesgruppe. Fifty renegades. Deserters from the auxiliary wings who know our patrol schedules, who shoot heavy composite bows and dismantle outposts without leaving a footprint.
@@ -923,21 +908,21 @@ NARRATOR
 Marcus swallowed, glancing back at the two recruits standing in the slush. He reached out, caught Vibius by the scruff of his soaked tunic, and dragged him forwards into the dirt before the prefect.
 
 MARCUS
-(snarling)
+(disgusted)
 Tell him. Tell him the fairy tale you told the Strator.
 
 NARRATOR
 Vibius fell to his knees in the mud. His teeth were chattering so hard he could barely shape his words.
 
 VIBIUS
-(stammering)
+(frightened)
 There were... there were women, sir.
 
 TREBONIUS
 Women.
 
 VIBIUS
-(shivering violently)
+(terrified)
 Three of them, sir. They came along the road from the bluff. They stood at the fence. They were Mediterranean—proper women, not locals. A dark Iberian, a Greek with an aquiline nose, and a Roman girl in a wool mantle.
 
 NARRATOR
@@ -954,7 +939,7 @@ The Iberian pointed at the water! She asked if the horses were supposed to be in
 
 TREBONIUS
 Silence. <pause> The river taverns are full of this garbage. Down at the wharves, the bargees drink cheap wine and swear a giantess with a scythe cut down four auxiliaries at Aalen. They swear a banshee with blue war-paint drops out of the trees outside Buch to rip men’s throats open. Now your drovers stand before my gate and tell me three Roman girls walked through knee-deep drifts on the Norican frontier to sabotage an oak fence. <pause>
-(with pure contempt)
+(disgusted)
 If the Limesgruppe even exists, it is at least fifty hardened horsemen cutting our cavalry to pieces in the west. If there's any truth in the fable, they are Roman deserters who know our doctrine. And you bring me two cowardly recruits who invent women out of the fog to hide their own incompetence.
 
 VINDEX
@@ -1004,11 +989,10 @@ Below, at Kastell Boiodurum, the courtyard was a hive of movement.
 Through the bare branches of a stunted pine, Tigratavā watched the north gate through narrowed eyes.
 
 TIGRATAVA
-(low voice)
 They are taking them into the secondary lines. Behind the granaries.
 
 TORIA
-(with a broad grin)
+(amused)
 Look at the fat clerk. He's still waving his arms in the mud.
 
 NARRATOR
@@ -1019,7 +1003,6 @@ Vindex stood alone on the ditch apron for a moment before turning on his heel an
 The heavy timbers closed behind them, and the iron drop-bar thudded home into its brackets.
 
 TORIA
-(looking over her shoulder)
 The gate is shut. The horses are in the stalls, and the drovers are under guard.
 
 TARAN
@@ -1066,7 +1049,7 @@ A leather curtain parted, and the camp cornicularius entered, followed by a cour
 The courier unbuckled his bronze cylinder and laid it on the cedar boards.
 
 COURIER
-(voice hoarse)
+(exhausted)
 From Kastell Boiodurum. Prefect Trebonius dispatched me at dawn.
 
 NARRATOR
@@ -1078,7 +1061,7 @@ HERMIAS
 Has Vindex cleared the crossing?
 
 LICINIUS
-(dangerously level)
+(cold)
 He has not cleared the crossing.
 
 NARRATOR
@@ -1097,7 +1080,6 @@ HERMIAS
 The portorium registers? Twenty years of provincial tolls?
 
 LICINIUS
-(looking up)
 Ash. Faustinianus has accused Vindex of setting the brazier to his desk to cover fraudulent stock. Vindex claims the station master was asleep when the chimney caught.
 
 HERMIAS
@@ -1113,7 +1095,6 @@ HERMIAS
 And the other five?
 
 LICINIUS
-(flatly)
 Drowned. In the Inn. Under the bridge. The river fence collapsed while the beasts were at the trough.
 
 HERMIAS
@@ -1129,7 +1110,7 @@ NARRATOR
 The room went completely silent. Even the cornicularius by the door stopped turning his roster.
 
 HERMIAS
-(softly)
+(stunned)
 Women.
 
 NARRATOR
@@ -1139,8 +1120,7 @@ LICINIUS
 Women. Three civilised women walking through winter mud forty miles from the nearest town. One engaged them in conversation, pointed at the water, and asked if the stallions were supposed to be in the river. When the recruits looked back, the fence was broken and the women were gone.
 
 HERMIAS
-(with a dry, rasping laugh)
-A fairy tale. The drovers fell asleep over their shovels, the stallions broke the timber, and the boys invented three phantoms to save their skin from the vine-staff.
+<chuckle> A fairy tale. The drovers fell asleep over their shovels, the stallions broke the timber, and the boys invented three phantoms to save their skin from the vine-staff.
 
 LICINIUS
 And Vindex lost his head. The Emperor is sitting at Moguntiacum with the Rhine army, waiting for remounts to break the Alemanni. The entire northern command is crying out for heavy horse, and twenty-five prime Norican stallions are locked in an auxiliary ditch because a civilian clerk and a staff officer cannot settle an argument over a burned table.
@@ -1160,18 +1140,16 @@ LICINIUS
 The horses will not stay in that ditch. Domitius will take twenty veteran troopers from the legionary cavalry. They will ride light, take custody of the twenty-five stallions directly from Trebonius, and cross the Inn. I will draft a provisional military transit warrant under the governor's direct seal. The horses will be driven across Raetia without setting foot in another customs house.
 
 HERMIAS
-(voice sharp)
 And the destroyed station? Who answers to the procurator for twenty years of lost revenue?
 
 LICINIUS
-(turning from the map)
 You will ride with Domitius. You will take four legionaries to secure the prisoners. Vindex is relieved of duty and placed under formal military arrest. His drovers will be put in irons and marched back to Lauriacum to face tribunal for dereliction and gross negligence. Faustinianus and his scribe will be delivered in a cart to the procurator’s court at Ovilava. If Faustinianus burned his own ledgers to hide a shortfall, the inquisitors will have the truth out of him before the week ends.
 
 HERMIAS
 And Trebonius? He barred the crossing.
 
 LICINIUS
-(coldly)
+(cold)
 Trebonius acted within the letter of the law. Which is the only reason he is not being marched back in irons beside them. But he will receive an official reprimand for allowing an imperial customs station to burn under the eyes of his garrison without raising a bucket.
 
 NARRATOR
@@ -1302,11 +1280,11 @@ The hollow beneath the granite shelf sat two hundred feet above the gorge, tucke
 Tove had a kettle of salt pork and dried peas bubbling over the coals. She stirred the pot with a flat piece of pine, laughing so hard her shoulders shook, while Toria stood by the rock face reenacting the carter at the turnpike.
 
 TORIA
-(gasping, clutching her ribs)
+(amused)
 He had both hands in the air. Screaming at the oxen, screaming at the guards! The barrier arm was wedged right through his front wheel, dragging along the gravel, and two casks were rolling down the ditch spitting red wine over everything!
 
 TARAN
-(grinning from ear to ear)
+(gleeful)
 I put that broadhead right in the meat of the rump. The beast didn't even drop his head—he just took the turnpike with him.
 
 NARRATOR
@@ -1319,38 +1297,36 @@ NARRATOR
 Tacita looked up, her dark eyes catching the firelight, her mouth twitching into a small, dry smile.
 
 TACITA
-(mouth twitching into a small, dry smile)
+(amused)
 No. It was greased.
 
 THANA
-(purring, stretching her long legs toward the embers)
+(amused)
 Imperial maintenance. Everything done by regulation. They oil the iron so we don't strain our wrists.
 
 NARRATOR
 Even Tigratavā let out an appreciative chuckle from where she sat checking the fletching on her arrows, shaking her head at the fire.
 
 TORIA
-(turning around, face flushed with delight)
+(delighted)
 And Boiodurum. Don't forget the drover boy! Vibius! He stood at that fence puffing his chest out, telling me about his family farm near Aquileia! Offering to buy me wine across the bridge!
 
 TARAN
-(laughing)
-While Tove and Tigratavā were dismantling the river fence behind his back.
+<laugh> While Tove and Tigratavā were dismantling the river fence behind his back.
 
 THANA
-(voice dripping with amusement)
+(amused)
 He was so busy trying to impress her he didn't hear thirty horses sliding into the water. And then the sergeant knocked him flat into the mud for daring to say three women had been standing in the road.
 
 TARAN
-(wiping a tear of laughter from her eye)
+(amused)
 The poor lad told the absolute truth. Word for word, exactly what happened. And they hit him in the mouth for it.
 
 THILDA
-(dry, steady cadence)
 A Roman officer cannot allow women to steal thirty horses. If fifty barbarian deserters cross the river, he keeps his dignity. If three girls talk to his sentries, he loses his mind.
 
 TORIA
-(gloating)
+(gleeful)
 And the fat clerk. 'My ledgers! Twenty years of the portorium! The receipts!' Dropped his robes right in the mud and crawled after his inkpots while the roof fell on his head!
 
 NARRATOR
@@ -1361,7 +1337,7 @@ Tiata sat on a flat stone with her knees pulled up, resting her chin on her fore
 She waited until the laughter began to taper off, until Tove was dishing out the hot peas into wooden bowls and the breathing around the hearth slowed.
 
 TIATA
-(warm, carrying lingering humor)
+(amused)
 They'll be raking ash out of those two stations until midsummer.
 
 NARRATOR
@@ -1386,11 +1362,9 @@ TORIA
 You're from Dacia. Do you know this road?
 
 TIATA
-(quietly)
 Dacia is another world downriver. Between here and my mountains sits Pannonia. I know it belongs to Rome, and I know the Danube cuts right through the middle of it. Beyond that, we are riding into ground none of us have ever walked.
 
 THANA
-(leaning back against her cedar root)
 They seem to be using the water as their border all through here. If there are big legions out there, their stone fortresses will probably sit on the riverbank to guard the shipping.
 
 TIGRATAVA
@@ -1419,11 +1393,10 @@ By dawn, grey light had filtered through the bare canopy of the Dunkelsteinerwal
 Tove was the first on her feet, blowing life into the buried embers and heating water in the bronze kettle. The others stirred, shaking the night’s frost from their cloaks, checking tack and feeding dry birch bark to the fire.
 
 THILDA
-(tightening the straps on her greaves)
 Tigratavā will have reached the river flats by now.
 
 TORIA
-(tossing a dry leather nosebag aside)
+(grumpy)
 And we have empty grain bags. The horses need oats, not scrub.
 
 NARRATOR
@@ -1452,14 +1425,12 @@ On the steep slope, the wagons kept fifteen paces between them. Brake blocks shr
 An auxiliary optio rode his mule twenty paces ahead of the lead wagon. Two foot soldiers walked beside the second team, while three auxiliary infantrymen trailed fifty paces behind the last wagon, their shields slung across their shoulders, their heads down against the wet wind.
 
 TOVE
-(murmuring)
 Army freight. That's grain from the interior depots.
 
 NARRATOR
 A hundred paces down the slope, the track cut hard around a granite shoulder, forming a blind hairpin bend. The cliff wall on the right blocked the view ahead, while the roar of the mountain creek below drowned any noise from the rear.
 
 TARAN
-(looking at the ancient oak leaning out over the road)
 That rock shoulder shuts out everything behind it. And there's a good sturdy bough hanging right over the track.
 
 NARRATOR
@@ -1595,7 +1566,7 @@ DECURION
 The guards who were knocked into the mud by the ox swear the front rider had a bronze cuirass and bare arms. They said the waist was narrow.
 
 APER
-(with cold contempt)
+(disgusted)
 You were overrun by eight mounted shock riders who coordinated an arson strike, breached an unpinned barrier with a stampeded ox, and cleared a defile in twenty heartbeats. Do not repeat tavern gossip on this road, Decurion. If an auxiliary mentions women again, dock his pay for a month and put him on ditch duty.
 
 NARRATOR
@@ -1641,7 +1612,7 @@ Twenty minutes passed before the drumming of hooves sounded from the upper slope
 The two outriders burst out of the gully at a hard canter, their horses blowing hard as they hauled their reins.
 
 TROOPER
-(breath coming in ragged bursts)
+(alarmed)
 At the hairpin bend, a mile up. The wagon is wedged hard against the crag. Both oxen are dead, the carter has had his throat cut, and the three rear guards are dead in the ditch.
 
 NARRATOR
@@ -1684,7 +1655,6 @@ If he reported the truth—that four soldiers were dead and an imperial wagon st
 Aper turned to the decurion, his voice steady and flat.
 
 APER
-(voice steady and flat)
 Get to work and clear this track.
 
 NARRATOR
@@ -1721,9 +1691,6 @@ Certain auxiliary personnel, seeking to excuse their failure at the barrier, rep
 Station Namare is secured. The pass is cleared, and the surviving three freight wagons have reached the river wharves. The district customs archives are a total loss.
 
 The hostile detachment is operating eastward along the Danube corridor, fully provisioned and armed, moving toward the Pannonian frontier.
-
-
-
 
 NARRATOR
 14 — Into Pannonia
@@ -1821,7 +1788,6 @@ While Domitius was riding toward the setting sun to arrest a horse-drover, an or
 Both river-gates of Noricum were in ruins. Twenty years of customs ledgers at each post, the financial spine of the portorium Illyrici, had been reduced to floating soot. An imperial freight wagon had been slaughtered in a mountain pass, its mail shirts and spathas stripped to arm a growing band of mutinous deserters who were now riding east with fresh oats, cured meat, and Roman iron.
 
 CORNICULARIUS
-(quietly)
 Tribune?
 
 NARRATOR
@@ -1834,13 +1800,13 @@ CORNICULARIUS
 Are we pursuing the deserters, sir?
 
 LICINIUS
-(snapping)
+(angry)
 The deserters are twenty leagues ahead of us. Aper dispatched this letter eighteen hours ago. By now that host has cleared Favianis and is pushing toward the Pannonian ridges.
 
 NARRATOR
 He returned to his table, swept his forage ledgers aside, and pulled two fresh sheets of Egyptian papyrus before him.
 
-He could not bury this inside the walls of Lauriacum. The burning of two imperial customs registries was a direct assault on the treasury. The killing of Roman soldiers by armed deserters demanded the attention of the supreme command.
+He could not bury this inside the walls of Lauriacum. The burning of two imperial customs registries was a direct assault on the treasury. The killing of Roman soldiers demanded the attention of the supreme command.
 
 He dipped his reed pen into the black ink and addressed the first dispatch to the capital of the Empire:
 
@@ -1909,7 +1875,6 @@ OPTIO CALPURNIUS
 Three miles to the mansio at Ad Mures. A dry yard, a roof, and hot wine before sundown.
 
 HELIUS
-(adjusting his mantle)
 And a magistrate who understands the law. Superior has held back their audit receipts for two months. Once I present these warrants to their station clerk, the liability shifts to Carnuntum.
 
 NARRATOR
@@ -1926,7 +1891,7 @@ The wagon lurched violently to the left, throwing Helius sideways against the hi
 The draught mules lunged against their collars, squealing in terror as the wagon tongue drove into the mud.
 
 OPTIO CALPURNIUS
-(bellowing)
+(panicked)
 Hold them! Get to their heads! Cut the traces if they thrash!
 
 NARRATOR
@@ -1935,11 +1900,10 @@ The infantrymen threw their spears into the bank and waded into the muck, grabbi
 He thrust his arm into the yellow water, feeling the shattered spindle, and looked up at Calpurnius.
 
 BLESCIUS
-(voice flat)
 Sheared through at the shoulder, Optio. The spindle is broken inside the hub. We need a forge, a fresh timber, and four draught oxen to lift the bed.
 
 HELIUS
-(clutching the leather lacing of the roof, face grey with terror)
+(panicked)
 The hampers! The grain tallies! We are stranded in the road!
 
 NARRATOR
@@ -1949,11 +1913,11 @@ OPTIO CALPURNIUS
 Uncouple the mules. Unship the spare baulks from the undercarriage. We wedge the axle on timber and bivouac on the verge.
 
 HELIUS
-(shrieking)
+(panicked)
 Here? In the ditch? We are in Pannonia Superior! The jurisdiction is unconfirmed!
 
 OPTIO CALPURNIUS
-(coldly)
+(cold)
 The axle is broken, clerk. Unless your parchment can grow four legs and haul this timber out of the mud, we stay right here until daylight.
 
 NARRATOR
@@ -2000,7 +1964,7 @@ The prop slipped, he thought, cold sweat prickling beneath his wool arming cap. 
 If a tie-down had parted and the cattle hide flapped open, the river mist would soak the forward hampers before dawn. Helius would inspect the seals at first light, find the damp papyrus, and Calpurnius would lay the vine-staff across Rufus’s back until the skin broke.
 
 RUFUS
-(whispering into the fog, voice cracking)
+(frightened)
 Who's there?
 
 NARRATOR
@@ -2059,6 +2023,7 @@ NARRATOR
 Rufus scrambled backward on his hands and knees through the mud, his voice tearing from his throat.
 
 RUFUS
+(panicked)
 Fire! Up! Get up!
 
 NARRATOR
@@ -2067,7 +2032,7 @@ The camp erupted.
 Calpurnius sprang from the tub, his spatha raised. Across the road verge, four infantrymen scrambled out of their cloaks, slipping in the clay, clutching shields and spears against an unseen enemy. Down by the ditch, the four draught mules went wild, braying in terror, throwing their heavy chests against the picket ropes until the hemp groaned.
 
 OPTIO CALPURNIUS
-(roaring)
+(urgent)
 Form line! Shields up! Where are they?
 
 NARRATOR
@@ -2076,22 +2041,22 @@ From beneath the tilted front axle of the wagon came a high, animal shriek.
 Helius crawled out of the mud on his hands and knees, his sheepskin mantle smoking. He took one look at the roaring cargo bed, threw his arms into the air, and lunged straight for the flaming tailgate.
 
 HELIUS
-(wailing, eyes wide and bloodshot)
+(panicked)
 The hampers! The Aquincum rolls! The receipts!
 
 NARRATOR
 He reached for the burning wood with his bare hands, but Calpurnius caught him by the collar of his tunic, hauling him backward into the slush with enough force to knock the breath from his ribs.
 
 OPTIO CALPURNIUS
-(barking)
+(furious)
 Hold fast, fool! The hoops are coming down!
 
 HELIUS
-(shrieking, thrashing in the mud)
+(hysterical)
 The grain! The procurator's vouchers! The duplicate manifests! Pull them out!
 
 OPTIO CALPURNIUS
-(yelling back)
+(exasperated)
 With what?
 
 NARRATOR
@@ -2118,7 +2083,7 @@ The recruit was sitting on an upturned baulk of birch, shivering violently, his 
 Calpurnius walked over, his iron-studded boots crunching on the frozen crust, stopping a pace away.
 
 OPTIO CALPURNIUS
-(voice quiet, flat, and hard)
+(cold)
 You had the watch.
 
 RUFUS
@@ -2128,21 +2093,21 @@ OPTIO CALPURNIUS
 A torch. Inside an enclosed cattle-hide tilt. Two hours past midnight.
 
 RUFUS
-(stammering)
+(frightened)
 It was an arrow, sir. I swear it by the standards of the legion. An arrow struck the leather.
 
 OPTIO CALPURNIUS
 An arrow.
 
 RUFUS
-(breath hitching)
+(nervous)
 It punched through the hide. I heard the tear. I thought the lashings had given way under the tilt. I brought the torch from the hearth to inspect the timber. I peeled the flap back, and I saw it, sir—an ash shaft standing right in the lid of the forward chest.
 
 OPTIO CALPURNIUS
 And then you threw your brand into the papyrus.
 
 RUFUS
-(crying out, voice cracking)
+(desperate)
 The second shot struck the wood! The arrow came out of the willow scrub, fifty paces out in the pitch dark. It hit the pine right below the pitch wrap. The blow tore the handle from my grip, sir! Look at my palm! It stripped the skin clean to the meat! The torch tumbled into the hampers!
 
 NARRATOR
@@ -2169,28 +2134,22 @@ Calpurnius walked back to the road, his stomach turning cold.
 Near the ditch, Helius sat in the yellow slush, his knees pulled up to his chin, his hands buried in his soot-stained hair. The brass seal-box hung empty against his chest.
 
 HELIUS
-(muttering, rocking back and forth)
-Forty thousand bushels. The receipts for the Fourth Cohort. The barge manifests from Aquincum. The winter requisitions for the Emperor’s army. <pause>
-(whispering, voice rising into a sharp, thin rasp)
-We are two miles inside Pannonia Superior. The stone pillar is behind us. Do you know what the Governor at Carnuntum will say when we march into his headquarters with four empty mules and an iron tire?
-
-HELIUS
-He will say Pannonia Inferior never shipped the grain. He will say our procurator embezzled the wheat, sold it to the river merchants, and sent an escort across the provincial border to burn an empty wagon. He will call it fraud! Treason against the imperial treasury!
+(terrified)
+Forty thousand bushels. The receipts for the Fourth Cohort. The barge manifests from Aquincum. The winter requisitions for the Emperor’s army. <pause> We are two miles inside Pannonia Superior. The stone pillar is behind us. Do you know what the Governor at Carnuntum will say when we march into his headquarters with four empty mules and an iron tire? He will say Pannonia Inferior never shipped the grain. He will say our procurator embezzled the wheat, sold it to the river merchants, and sent an escort across the provincial border to burn an empty wagon. He will call it fraud! Treason against the imperial treasury!
 
 OPTIO CALPURNIUS
-(opening his fist to show the warped broadhead)
 There was an arrow.
 
 HELIUS
-(short, hysterical laugh)
-An arrow? You think the legatus will accept an arrow? You tell him an invisible archer loosed a shaft through the mist to burn tax rolls, and he will have you flayed alive in the principia yard! Men kill for gold! They kill for horses! They do not shoot arrows into papyrus!
+(hysterical)
+<chuckle> An arrow? You think the legatus will accept an arrow? You tell him an invisible archer loosed a shaft through the mist to burn tax rolls, and he will have you flayed alive in the principia yard! Men kill for gold! They kill for horses! They do not shoot arrows into papyrus!
 
 NARRATOR
 The clerk clawed at the mud, dragging himself upright against the wheel of a horse-cart.
 
 HELIUS
-(weeping)
-The border will close. Carnuntum will refuse every barge from Aquincum. Superior will demand an audit of every granary on the lower river. And the Emperor is waiting at Moguntiacum with twenty thousand Rhine legionaries crying out for bread.
+(despairing)
+<sob> The border will close. Carnuntum will refuse every barge from Aquincum. Superior will demand an audit of every granary on the lower river. And the Emperor is waiting at Moguntiacum with twenty thousand Rhine legionaries crying out for bread.
 
 NARRATOR
 Calpurnius looked east toward the distant boundary pillar, then down at the warped iron broadhead in his hand.
@@ -2202,7 +2161,7 @@ The Limesgruppe.
 Calpurnius looked at the weeping clerk, then at Rufus clutching his raw palm in the freezing dawn.
 
 OPTIO CALPURNIUS
-(voice steadying through the dread)
+(grim)
 Get the mules in hand. Cut the harness from the wreck. We march for the station at Ad Mures.
 
 NARRATOR
@@ -2249,7 +2208,7 @@ OPTIO CALPURNIUS
 The wagon broke an axle half a mile past the boundary stone yesterday afternoon. We wedged the bed on timber and bivouacked on the verge. Two hours past midnight, an arrow struck the cattle-hide tilt. A second arrow struck the sentry’s torch, knocking the burning head into the forward hamper. The papyrus caught. The vehicle burned to the iron tires before the guard could draw water from the ditch.
 
 CENSORINUS
-(voice hard)
+(angry)
 Pannonia Inferior has been three months late with those vouchers. The procurator at Carnuntum has sent three couriers demanding the delivery tallies. The Emperor sits at Moguntiacum with twenty thousand legionaries demanding bread, and your governor owes forty thousand bushels to the Rhine depots.
 
 NARRATOR
@@ -2283,7 +2242,6 @@ VARIANUS
 A blacksmith in Brigetio makes ten of those a day. You bring an iron point and a sentry with a blistered thumb, and expect a clearance receipt for forty thousand bushels of wheat.
 
 OPTIO CALPURNIUS
-(keeping voice level)
 I command a detachment of the Second Legion under the mandate of the Governor of Pannonia Inferior. You have no authority to detain Roman soldiers on an imperial road.
 
 VARIANUS
@@ -2339,25 +2297,24 @@ Legatus Augusti pro praetore Flavius Marcianus, imperial governor of Pannonia In
 Beside his table stood Procurator Valens, the chief financial administrator of the province, his face red with outrage.
 
 VALENS
-(voice shaking)
+(furious)
 They dropped the river chains at Solva. They seized twelve barges of prime grain. They disarmed an entire century detachment, threw Optio Calpurnius into a cellar, and put my senior clerk in irons.
 
 NARRATOR
 Marcianus laid the letter flat on the cedar table.
 
 MARCIANUS
-(tone dry)
 They accuse you of burning your own wagon, Valens. They say you sold forty thousand bushels to the river merchants and sent Calpurnius over the border to stage an arson so Carnuntum would carry the loss.
 
 VALENS
-(shouting)
+(outraged)
 It is extortion! Superior has been short on its Rhine quotas since the autumn freeze! Their own procurator owes thirty thousand bushels to Moguntiacum! They saw our wagon break down in the mud, seized the opportunity to manufacture an administrative crisis, and impounded our river fleet to feed their own depots!
 
 MARCIANUS
 And Calpurnius's report? The arrow through the tilt?
 
 VALENS
-(snapping)
+(angry)
 A local bandit. Or an off-duty Thracian cavalryman from Varianus’s own garrison! Superior has failed to patrol their stretch of the Danube highway. The axle broke on their road, the escort was attacked on their soil, and now they claim our records were a fraud to cover their own negligence!
 
 NARRATOR
@@ -2419,8 +2376,7 @@ TORIA
 That young recruit was a fool. I wonder what he expected to find in the wagon.
 
 TARAN
-(laughing)
-He was so frightened of his officer he didn't know which way to jump. The wind made the cattle hide creak, and he thought half the forest was falling on him. When the brand dropped, he looked ready to lie down in the ditch and let the mud take him.
+<laugh> He was so frightened of his officer he didn't know which way to jump. The wind made the cattle hide creak, and he thought half the forest was falling on him. When the brand dropped, he looked ready to lie down in the ditch and let the mud take him.
 
 THANA
 He couldn't have helped us more if we'd paid him. He put the flame right into the wagon. All you needed to do was make him drop it, and now two governors will spend the next three months blindly accusing each other of fraud and treason.
@@ -2429,14 +2385,12 @@ TIGRATAVA
 They won't stay blind forever. Once the dispatch riders start moving between the river and the road, every post on this side of the boundary will have double watches on their horse lines.
 
 TOVE
-(chuckling)
-Let them double the watch. I can just see the legate at Carnuntum trying to explain it to Rome: The wheat was there, Caesar, but then the night ate the paper, so we must execute the wagons.
+<chuckle> Let them double the watch. I can just see the legate at Carnuntum trying to explain it to Rome: The wheat was there, Caesar, but then the night ate the paper, so we must execute the wagons.
 
 NARRATOR
 A wave of laughter ran through the group.
 
 TIATA
-(dryly)
 Rome has survived three civil wars, but it has never learned how to fight its own parchment.
 
 NARRATOR
@@ -2455,7 +2409,7 @@ TIGRATAVA
 The steppe. The Iazyges plain. Open grass, no Roman stone, and nothing to break the skyline. They are cousins to my father's people. Pannonia Inferior continues down this side. The military road runs along the western bank all the way down to the Drava and the Sava. Beyond the river junctions sits Moesia, where the Danube turns east again toward the limestone gorges.
 
 TORIA
-(eyes narrowing, grinning)
+(amused)
 Why cross into the grass to hide from herdsmen when the Roman road is right on this bank? If both legates are glaring north at their boundary stone, the whole western side of the river will be wide open behind them.
 
 THANA
@@ -2513,12 +2467,11 @@ AFER
 Forty thousand bushels? The harvest reconciliation for the Rhine?
 
 TITIANUS
-(voice dropping into dangerous, icy calm)
+(cold)
 Burned in a ditch. Two miles inside our boundary line. The escort commander claims an arrow out of the scrub struck his sentry's torch and knocked the brand into the hampers.
 
 AFER
-(with a dry, harsh bark of laughter)
-On a wet night in the middle of a muddy road? What kind of fable is that?
+<laugh> On a wet night in the middle of a muddy road? What kind of fable is that?
 
 TITIANUS
 The kind an officer invents when his wagon is empty.
@@ -2527,7 +2480,6 @@ NARRATOR
 Titianus rose and walked to the wall map of the Danube provinces. The sheepskin was stretched tight between cedar battens, marked in black and red ink showing every fort, road station, and river post from Raetia to the Black Sea.
 
 TITIANUS
-(tapping the ink line at the Concubia stream)
 Look at the board, Afer. Pannonia Inferior is three months behind on its grain. The Emperor is at Moguntiacum with twenty thousand Rhine legionaries demanding bread. If those harvest tallies reach Rome, the procurator at Aquincum is exposed for a shortfall of forty thousand bushels. So what does he do?
 
 AFER
@@ -2560,14 +2512,13 @@ The room fell into heavy, dead silence. For ten heartbeats, the correlation hung
 Then Titianus shook his head, his mouth setting like iron.
 
 TITIANUS
-(dismissing with a sharp wave)
 No. Do not fall into that trap, Afer.
 
 AFER
 It matches the method. Archery in the dark. Targeting combustible stores. Hitting transport along the river road.
 
 TITIANUS
-(coldly)
+(cold)
 It matches because every campfire along the Danube has been trading rumours of the Limesgruppe since midwinter. The boatmen talk. The couriers talk. Calpurnius sat in a ditch with a broken axle and a burned wagon, and he reached for the first ghost that would frighten an inquiry. He stole the story from the river taverns to save his neck.
 
 NARRATOR
@@ -2624,7 +2575,7 @@ In the Tabularium, the intake desk was cold. Vettius worked by the light of a sm
 The courier from Noricum arrived an hour before noon, his wool trousers stiff with dried salt and sweat. He laid a bronze cylinder on the table, bearing the capricorn seal of Legio II Italica.
 
 COURIER
-(voice cracked from twelve days in the saddle)
+(exhausted)
 From Lauriacum. Direct from Tribune Licinius.
 
 NARRATOR
@@ -2660,7 +2611,7 @@ VETTIUS
 They are at war.
 
 CAECILIUS
-(breath shallow)
+(dread)
 They have entrenched against each other. Two armies, Legio XIV Gemina in the west and Legio II Adiutrix in the east, divided by a four-pace boundary stone, pointing spears across an earthen rampart.
 
 NARRATOR
@@ -2669,14 +2620,14 @@ He seized both documents and hurried through the corridors of the Tabularium, do
 He went directly to the office of the Praefectus Annonae beside the Porticus Minucia. The grain prefect was an equestrian officer named Pomponius, sitting with two magistrates over bread accounts. Caecilius laid the diptych and the papyrus side by side across his ledgers.
 
 CAECILIUS
-(out of breath)
+(urgent)
 Read them, Prefect. Read them both.
 
 NARRATOR
 Pomponius read the diptych from Carnuntum, then the papyrus from Aquincum. As he took in the details, his fingers tightened on the edge of the table until the wood groaned.
 
 POMPONIUS
-(voice rising)
+(alarmed)
 Solva is barred? Twelve barges? Twenty-four thousand bushels of bread wheat held under armed duress?
 
 CAECILIUS
@@ -2686,7 +2637,7 @@ NARRATOR
 Pomponius stood so violently his stool overturned.
 
 POMPONIUS
-(shouting, face mottled red)
+(panicked)
 The Emperor's army sits at Moguntiacum. They have had half-rations of barley since the winter freeze. The Rhine legions are mutinous. If the Pannonian wheat does not reach the Rhine depots before the spring campaign opens, Alexander will have twenty thousand armed legionaries rioting in his camp.
 
 NARRATOR
@@ -2696,7 +2647,6 @@ POMPONIUS
 We must go to the Curia. The Urban Prefect must convene the Senate. We must order both governors to stand down, lift the boom at Solva, and release the barges.
 
 CAECILIUS
-(quietly)
 The Senate cannot order consular governors to stand down. Both hold direct imperial mandates. They answer only to the Emperor. Titianus will claim he is preserving provincial security, and Marcianus will claim he is resisting an armed invasion.
 
 NARRATOR
@@ -2790,49 +2740,47 @@ Tigratavā came through the scrub first. Toria and Taran were not far behind and
 Toria was doubled over, laughing so hard her face was crimson, while Taran came strutting into the firelight with a wild, infectious grin plastered across her face.
 
 TOVE
-(tossing a chunk of bread across)
 Sit down before you fall down. What's got into the two of you?
 
 NARRATOR
 Toria dropped onto a pack-frame by the hearth, threw her head back, and let out a great, ringing shout of laughter.
 
 TORIA
-(chortling)
-Alexander is dead!
+(excited)
+<chuckle> Alexander is dead!
 
 TIATA
 The Emperor? Truly?
 
 TIGRATAVA
-(dropping her cloak by the fire with a broad grin)
+(delighted)
 Dead as mutton. Slaughtered in his tent on the Rhine. His mother with him. We had it straight from the imperial courier at the road post.
 
 TORIA
-(wiping tears from her cheeks)
+(gleeful)
 His own men did it! The Rhine legions mutinied! They'd been sitting in the mud on half-rations all winter, waiting for the Danube grain that never showed up. Alexander tried to pay off the barbarians instead of fighting, so the soldiers dragged him out and put an end to him.
 
 THILDA
-(with a slow smile)
+(satisfied)
 And who's the purple princeps now?
 
 TORIA
-(slapping her thigh, roaring)
+(excited)
 A Thracian giant! Maximinus! A common soldier who came up from the ranks! The courier said he doesn't know Greek, drinks wine by the bucket, and he’s already planning to march forty thousand starving legionaries east to rip the grain out of every granary in the province by the roots!
 
 THANA
-(bursting into fits of laughter)
-We broke a couple of wagons and the empire cuts its own head off!
+<laugh> We broke a couple of wagons and the empire cuts its own head off!
 
 TARAN
-(shouting, waving both arms)
+(excited)
 Wait, wait. That's not even the best of it! Tell them what they call us!
 
 TORIA
-(bellowing)
+(triumphant)
 The Limesgruppe!
 
 TOVE
-(frowning, looking around the fire)
+(confused)
 The what?
 
 TORIA
@@ -2842,12 +2790,10 @@ NARRATOR
 Thana guffawed so hard she fell off her saddle-pack, rolling on the turf.
 
 THANA
-(rolling on the turf, guffawing)
-Fifty men! Oh, that's rich! Those pomatum-scented legates would rather invent fifty traitorous Romans out of thin air than admit eight women stripped their border bare!
+<laugh> Fifty men! Oh, that's rich! Those pomatum-scented legates would rather invent fifty traitorous Romans out of thin air than admit eight women stripped their border bare!
 
 TIGRATAVA
-(deep, open laugh)
-It gets better. The tavern gossip down on the river has completely lost its mind. They swear the deserters have summoned demons out of the northern woods to fight for them.
+<laugh> It gets better. The tavern gossip down on the river has completely lost its mind. They swear the deserters have summoned demons out of the northern woods to fight for them.
 
 NARRATOR
 She turned her grin straight on Tiata.
@@ -2861,18 +2807,18 @@ Tove let out an enormous, booming roar of laughter that set the horses whinnying
 Tiata looked down at the massive, curved blade resting across her knees, her shoulders shaking, and let out a rich, booming laugh that carried straight into the night.
 
 TIATA
-(chuckling, thoroughly delighted)
-A seven-foot giantess. I'll have to stretch my legs to keep up with myself.
+(delighted)
+<chuckle> A seven-foot giantess. I'll have to stretch my legs to keep up with myself.
 
 TIGRATAVA
-(grin turning toward the shadows)
+(amused)
 And she’s not the only spirit they’ve got us conjuring. The river posts swear another demon has possessed a Roman gladius. They say the blade moves through locked gates on its own—floats in the dark without a footstep, opens a sentry's throat from ear to ear, and vanishes back into the walls.
 
 NARRATOR
 Tacita glanced down at her sword and smiled, letting out a quiet chuckle.
 
 TORIA
-(shouting over the din, pointing at Taran)
+(excited)
 And what about Buch? Tell them what the patrol said about the culvert!
 
 NARRATOR
@@ -2881,8 +2827,8 @@ Every eye turned to the Caledonian woman.
 Taran planted her boots wide by the fire, tossing her red hair back with pure, swaggering defiance, and grinned ear-to-ear at the lot of them.
 
 TARAN
-(laughing, voice ringing loud and clear)
-A blue-painted, screaming banshee! I like their imagination! It was just a girl in a tree with a little self-applied lapis lazuli—and a tuagh.
+(proud)
+<laugh> A blue-painted, screaming banshee! I like their imagination! It was just a girl in a tree with a little self-applied lapis lazuli—and a tuagh.
 
 
 

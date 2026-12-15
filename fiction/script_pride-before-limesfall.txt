@@ -76,7 +76,6 @@ The smoke stayed ahead of them the whole way and never seemed to come any nearer
 Böbingen looked ordinary. The officer of the day came out to meet them and said all was well.
 
 SENECIO
-(pointing west)
 You can see that from here.
 
 OFFICER
@@ -161,7 +160,6 @@ NARRATOR
 Senecio stood and returned to his mount.
 
 SENECIO
-(gripping the pommel to swing himself into the saddle)
 Let's head back.
 
 NARRATOR
@@ -174,7 +172,6 @@ SENECIO
 I'm fine. Did any of you see where that shaft came from?
 
 BASSUS
-(pointing to Senecio's left)
 I'd say from the south, sir, judging by where it lodged itself.
 
 NARRATOR
@@ -187,7 +184,7 @@ NARRATOR
 A second arrow struck the cheek strap of Bassus's bridle at the bit ring, cutting it clean through, and the left side of the headstall dropped. The rein went slack in his hand. The horse tossed its head, free of the bit, and Bassus threw both arms around its neck to keep his seat.
 
 URSIO
-(shouting)
+(alarmed)
 That was from the south, too! Both of them from the south, out of those trees! I saw the second one go past me, someone is in those trees!
 
 NARRATOR
@@ -244,7 +241,6 @@ SENECIO
 That's enough, both of you.
 
 BASSUS
-(from the back of his unruly horse)
 Sarmatians. Who else shoots like that? Who else would waste an arrow on a buckle just to make a point?
 
 URSIO
@@ -294,7 +290,6 @@ NARRATOR
 He looked at the lamp for a while.
 
 RAETICUS
-(at last)
 I have seen this done before. On the lower Danube, when I was a young officer. Two Sarmatian horse-archers took a patrol apart over the course of a day, and they didn't kill a single man. They wanted the officer to understand that he was vulnerable, and that they were choosing not to kill. Two men, mind you, on their own ground, on horses bred for exactly that work.
 
 BASSUS
@@ -333,11 +328,9 @@ NARRATOR
 It was well past dark when Tigratavā, Taran, and Thilda rode in.
 
 THANA
-(from beside the fire)
 Well? We've had all night to invent our own version. In mine you took the garrison single-handed.
 
 TIGRATAVA
-(taking the food Tove passed her)
 Nothing so dramatic. <pause> Eight riders came out of Aalen. I picked them up on the road well before they came in sight of the fort. They held at three hundred paces, circled it once, dismounted to look at the tracks and the arrows in the turf, called out at the gate — and rode off without setting foot past the tree line.
 
 TIATA
@@ -359,7 +352,7 @@ THILDA
 I had the north, with Taran.
 
 TARAN
-(with satisfaction)
+(satisfied)
 One shot. I put a broadhead into his saddle horn close enough that he'd have felt it pass his leg. What he said afterwards carried further than the arrow did.
 
 THILDA
@@ -372,7 +365,6 @@ THILDA
 There's a cut east of here that saves what the road loses going round the ridge. It's rough going if you don't know it.
 
 TIATA
-(to Tigratavā)
 You stayed with the column the whole way.
 
 TIGRATAVA
@@ -385,8 +377,7 @@ THILDA
 That last shot was great. You took the crest clean off the decurion's helmet.
 
 TARAN
-(laughing)
-Right outside his own gate, in front of however many men watching from the wall.
+<laugh> Right outside his own gate, in front of however many men watching from the wall.
 
 TOVE
 The rooster lost his tail. He didn't have much left to crow about, then.
@@ -395,7 +386,7 @@ TORIA
 You had all the excitement today. I want to be closer to the action. Even if I can't fight till my arm heals, I can at least watch the fun.
 
 TOVE
-(pressing a hand to her chest)
+(teasing)
 I found you a nice little hollow with good water and thick cover, and this is the thanks I get?
 
 TORIA
@@ -410,7 +401,6 @@ NARRATOR
 They left at daybreak and made good time on the road, and by midday the land ahead had opened out enough that Aalen showed as a smudge of roofs on the horizon.
 
 TIATA
-(reining in)
 This'll do for a rendezvous. We split from here.
 
 TARAN
@@ -420,7 +410,6 @@ THANA
 Tigratavā and I'll go southeast.
 
 TIATA
-(nodding at Tove and Toria)
 Tacita and I take southwest. That leaves north for you two. Back here before sundown, whether you've found anything or not. That way we've still got light to make camp, wherever we end up.
 
 NARRATOR
@@ -455,7 +444,6 @@ TORIA
 That sounds perfect. And the view from here couldn't be much better either.
 
 TOVE
-(pointing through another gap in the trees)
 That looks like another fort to the right.
 
 TORIA
@@ -474,7 +462,7 @@ TORIA
 We've got something. Northeast. Good water, good cover, a clear line onto the road.
 
 TOVE
-(with a wink)
+(teasing)
 It looks like it's my spot again.
 
 TORIA
@@ -497,7 +485,6 @@ RAETICUS
 Well?
 
 SENECIO
-(holding something out on his open palm)
 Nothing came at us, sir. Not an arrow, not a man, the whole day. We found this, though. In the road, at the stream crossing. This is the arrow I told you about yesterday, that almost tripped my horse.
 
 NARRATOR
@@ -516,7 +503,6 @@ RAETICUS
 So a day's ride, sixty men, and the ground gave you back an arrow you already knew was there.
 
 SENECIO
-(pausing, choosing it carefully)
 That's the whole of it on the road, sir. There was one thing more, south of Lorch. A camp. Used, not long abandoned — the fire pit still had warmth low down when we dug into it.
 
 RAETICUS
@@ -580,7 +566,6 @@ Tacita brought water up from the stream in two skins, and they ate what was left
 Tove stood by the gap in the trees, a piece of dry bread in one hand, looking east towards the open ground.
 
 TOVE
-(nodding towards the low stone square out on the flat)
 That second fort is still there. The one we saw yesterday.
 
 THANA
@@ -607,8 +592,7 @@ THILDA
 This one's not just a gate. It's a monument. Fine stone, arched, built like an imperial palace right in the middle of the woods. Rome built it to show the tribes to the north what an emperor looks like.
 
 TORIA
-(short laugh)
-The bronze man.
+<chuckle> The bronze man.
 
 THANA
 Caracalla. With his hand stuck out waving to the trees.
@@ -662,7 +646,6 @@ TIATA
 I'll come with you, if you don't mind.
 
 TARAN
-(raising an eyebrow)
 You think I need minding?
 
 TIATA
@@ -719,19 +702,16 @@ One of them scooped up the ration sack and carried it inside. Another, tunic rum
 The mounted soldier looked up from his saddle at the three over the dice, then tipped his chin towards the towering bronze above them.
 
 LUCIUS
-(with a grin, calling down)
+(amused)
 Look at the pair of you. What are you looking so pleased about, sitting under the Praefectus Alae of Aalen?
 
 SECUNDUS
-(not looking up)
 He's better company than your decurion, Lucius. Doesn't shout as loud, and he keeps the rain off my head.
 
 RIDER
-(snorting)
-Where's your loyalty to Buch? You're drawing our cohort's grain, but you spend all day lounging under Aalen's princeps.
+<snort> Where's your loyalty to Buch? You're drawing our cohort's grain, but you spend all day lounging under Aalen's princeps.
 
 SECUNDUS
-(tossing the dice with a sharp rattle against the sandstone)
 Tell that to Praefectus Raeticus next time he rides up from Aalen with his nose in the air. He's the one who thinks the bronze belongs to him. Thinks he's Caracalla's long-lost nephew just because his old man burdened him with three names of imperial virtue. Marcus Aurelius Antoninus Raeticus! If he loves the scowling bastard so much, he can send his own cavalry out to scrape the bird lime off his ears.
 
 NARRATOR
@@ -741,7 +721,7 @@ LUCIUS
 You let him hear you say that, Secundus, and you'll be digging ditches at Aalen till the snow flies.
 
 SECUNDUS
-(scooping up his copper pieces, muttering)
+(grumpy)
 He won't hear it. He's too busy admiring his own reflection.
 
 
@@ -755,14 +735,12 @@ Dusk was settling over the ridge by the time Tigratavā returned to the hollow.
 The others were already gathered in the brush, resting in the cool shadows where the foliage hid the glint of their weapons from the valley below. No fire had been lit. Cold dried venison and water from the stream were passed between them without words, everyone waiting for the report.
 
 TIATA
-(looking up)
 Well?
 
 NARRATOR
 Tigratavā dropped to one knee and took the waterskin Tacita offered her. She drank deeply, wiped her mouth on the back of her forearm, and laid it out.
 
 TIGRATAVA
-(low voice)
 Sandstone arch. Set right where the white limestone wall meets the road. Dressed blocks, grand pillars, and a bronze Caracalla big as a bull standing over the portal, looking south into the valley.
 
 THANA
@@ -778,37 +756,31 @@ TIGRATAVA
 A mile and a half. Flat, cleared valley floor. A horse ridden hard could cover it five minutes.
 
 TIATA
-(murmuring)
 A five-minute ride. That's close.
 
 TIGRATAVA
-(turning to Taran and Tiata)
 What did you find at Buch?
 
 TARAN
-(leaning back against the trunk of an oak)
 Part-mounted cohort. Supposed to be five hundred strong, but I'd say there's only about two hundred men, perhaps two-fifty at full muster. Their century billets look half-empty. They're sluggish. They change the watch like old cows shifting pasture. They're not braced for trouble. They think Aalen sits behind them to take the weight of anything serious.
 
 TIGRATAVA
-(a small, knowing curve touching the edge of her mouth)
+(amused)
 Aalen. That reminds me. The guards at the arch had plenty to say about Aalen. Specifically about the man who commands it.
 
 TARAN
-(eyes narrowing slightly)
 What did they say?
 
 TIGRATAVA
 One of the riders teased the sentries for sitting under 'Aalen's princeps.' The guard fired back that Praefectus Raeticus could send his own cavalry if he wanted the statue kept clean. Said the man thinks he's Caracalla reborn because his father gave him the emperor's names. Marcus Aurelius Antoninus Raeticus.
 
 TARAN
-(laughing)
-Raeticus.
+<laugh> Raeticus.
 
 NARRATOR
 Every eye around the circle shifted to her.
 
 TORIA
-(sitting up)
 You know him?
 
 TARAN
@@ -818,11 +790,10 @@ NARRATOR
 She looked towards the gap in the trees where the distant roofs of Aalen lay invisible in the gathering dark.
 
 TARAN
-(sharp and bitter)
+(bitter)
 His father was a provincial magistrate who thought naming his brat after Marcus Aurelius Antoninus would buy imperial favour. Raeticus grew up believing it made him special. When he was given the cavalry at Aalen, he took it as a personal sign from the gods that he was meant to guard the monument at Dalkingen. He treats the bronze emperor like family.
 
 THILDA
-(shaking her head)
 A holy relic. Romans and their statues.
 
 TARAN
@@ -832,7 +803,7 @@ NARRATOR
 Thana's smirk began to broaden.
 
 THANA
-(leaning forwards with her elbows on her knees, purring)
+(amused)
 Well now. Lorch was ruined by a cousin. Now we have an emperor's nephew by usurpation.
 
 TIATA
@@ -842,11 +813,11 @@ NARRATOR
 Tove grinned, her broad face catching what little starlight filtered through the canopy. She patted the heavy iron head of her axe where it lay against her thigh.
 
 TOVE
-(murmuring happily)
+(happy)
 I said it back on the Danube. That's a lot of good bronze to leave standing in the woods.
 
 TORIA
-(dark eyes flashing)
+(fierce)
 We don't need to melt it. We just need to make sure Raeticus finds him eating dirt.
 
 THILDA
@@ -876,7 +847,6 @@ Through the trees, the sandstone arch sat fifty paces below them. It showed pale
 Toria gathered the lead reins, and the rise gave her an unobstructed line down through the branches to the gate, the timber shack, and the empty road running south to Buch.
 
 TORIA
-(whispering)
 Don't take all morning about it.
 
 NARRATOR
@@ -937,7 +907,7 @@ The two heavy draught horses had backed into the far corner of the lean-to, head
 Tove walked straight up to the nearest draught horse, speaking to it in a low, even murmur. She laid a broad hand on its shoulder, running it down the neck until the horse blew hard through its nose and let its head drop.
 
 TOVE
-(quietly)
+(gentle)
 Good lads. Nothing for you to fret about.
 
 NARRATOR
@@ -1002,7 +972,7 @@ At first it was only a faint, pulsing smear of yellow against the low clouds. Te
 Then the smear sharpened into a hard, orange spike, and a thick plume of black smoke rolled up through the trees, blotting out the stars.
 
 TERENTIUS
-(softly)
+(tense)
 Flavus.
 
 NARRATOR
@@ -1012,14 +982,13 @@ FLAVUS
 What's caught your eye?
 
 TERENTIUS
-(pointing with a stiff finger)
 Look at the gap in the trees. Past the second bend.
 
 NARRATOR
 Flavus squinted into the dark. The light was growing fast, casting a pale, unnatural sheen across the clearing before the fort's ditch.
 
 FLAVUS
-(voice dropping)
+(alarmed)
 That's high. Too high for a brazier.
 
 TERENTIUS
@@ -1045,7 +1014,7 @@ NARRATOR
 Below them, the north gate stood half-barred, the wicket door open where two guards were sharing a brazier under the arch. Terentius leaned out over the rail and shouted down into the yard.
 
 TERENTIUS
-(shouting down)
+(alarmed)
 Ho! At the gate! Look to the road! Something's running blind out of the woods!
 
 NARRATOR
@@ -1069,7 +1038,7 @@ NARRATOR
 Two auxiliaries ran out through the wicket onto the road, shields raised, instinctively trying to form a line.
 
 OPTIO VETTIUS
-(bellowing)
+(panicked)
 Get back, you fools! Get off the road!
 
 NARRATOR
@@ -1084,18 +1053,18 @@ In that brief moment, as they crossed the torchlight, Terentius saw trailing fro
 The heavy drumming of hooves receded rapidly down the road to the south, until there was only the distant clink of iron trace chains fading into the mist.
 
 OPTIO VETTIUS
-(spinning round in the dust, arm thrust out, bellowing)
+(furious)
 Hey! What's that on the horizon? That's fire! Terentius! Flavus! Do you two think you're at the circus? That must have been burning for several minutes now!
 
 NARRATOR
 Terentius gripped the railing, glancing from the burning horizon down to the optio.
 
 TERENTIUS
-(defensively, calling down)
+(defensive)
 Sir, we saw it. We were just about to—
 
 OPTIO VETTIUS
-(shouting back)
+(angry)
 You were watching a pair of runaway nags like boys at the games! That's not brushwood and it's not a camp brazier. That's right up at the bend.
 
 NARRATOR
@@ -1104,14 +1073,14 @@ He stopped. His hand stayed in the air, pointing at the red glow rising over the
 Then he looked down at the ruts gouged into the road at his feet, and back up the valley towards the smoke.
 
 OPTIO VETTIUS
-(quietly)
+(stunned)
 The draught team. The big coldbloods from the wall pen.
 
 FLAVUS
 Sir?
 
 OPTIO VETTIUS
-(turning pale)
+(frightened)
 Dalkingen. Those horses came from Dalkingen. The gate is on fire.
 
 
@@ -1144,7 +1113,6 @@ NARRATOR
 It wasn't long before Praefectus Raeticus was on the wall. He had not slept well; two days of smoke in the west from Lorch had left the whole garrison on edge. He walked to the corner tower and stared north without speaking.
 
 RAETICUS
-(voice flat)
 Lorch in the west, and now this. Is there any word from Buch?
 
 MARCIUS
@@ -1167,7 +1135,6 @@ Raeticus walked down from the rampart to see them off. He was standing near the 
 It was faint at first, coming down the valley on the cold wind—a heavy, irregular clatter.
 
 RAETICUS
-(raising a hand)
 Hold the gate. What is that?
 
 NARRATOR
@@ -1177,7 +1144,6 @@ OFFICER
 Riders?
 
 MARCIUS
-(listening intently)
 No. Too heavy. And there's no rhythm to it.
 
 NARRATOR
@@ -1186,7 +1152,7 @@ Around the bend in the road, half a mile out, two massive shapes burst through t
 They were heavy frontier draught horses, running abreast in a blind, shambling panic. Clouds of steam rolled off their backs in the freezing air, and their chests and withers were plastered in grey, foamy lather. Between them dragged loose trace chains, and bouncing at their heels was a heavy oak swingle-tree, its iron-shod underside throwing sparks as it gouged the gravel at every stride.
 
 MARCIUS
-(shouting)
+(urgent)
 They're bolted. Troopers, dismount! Spread across the road! Don't let them hit the gate!
 
 NARRATOR
@@ -1207,7 +1173,6 @@ NARRATOR
 A trooper drew his dagger and slashed the leather tugs. The chains dropped, and with the iron noise gone, the surviving beast lowered its nose to the dirt, shivering in the cold.
 
 TROOPER
-(crouching by the dead animal's shoulder)
 Heart burst. Ran itself to death.
 
 NARRATOR
@@ -1221,21 +1186,18 @@ TROOPER
 Cohors Tertia. The Thracians. Buch.
 
 MARCIUS
-(turning to look north)
 Buch doesn't use heavy coldbloods. These are the timber horses from the wall pen at Dalkingen.
 
 TROOPER
 That's twelve miles down the road.
 
 MARCIUS
-(shaking his head)
 Twelve miles. Dragging an iron swingle-tree.
 
 NARRATOR
 Raeticus walked through the gate and out onto the road, stopping just short of the dead beast. He looked at the carcass, then at the shivering survivor, and finally down at the oak swingle-tree in Marcius's hands.
 
 MARCIUS
-(quietly, holding out the frayed, blackened rope)
 They ran twelve miles from Dalkingen. Dragging this.
 
 NARRATOR
@@ -1244,7 +1206,7 @@ Raeticus stared at the charred hemp, his eyes tracing the thick, soot-crusted st
 All colour drained from his face.
 
 RAETICUS
-(whispering)
+(horrified)
 Dalkingen.
 
 
@@ -1260,7 +1222,6 @@ The heavy oak gates were barred shut, trapping the blaze inside the stone passag
 Above the arch, the pedestal stood empty. Down in the passage, Caracalla lay face down in the coals against the barred gates, pinned beneath fallen catwalk beams.
 
 TERENTIUS
-(squinting against the smoke)
 Can we reach them, sir?
 
 OPTIO VETTIUS
@@ -1276,7 +1237,6 @@ NARRATOR
 Two men moved along the road verge, shields up. One of them stopped and pointed down at the churned clay.
 
 SOLDIER
-(calling back)
 The draught team. Ruts run straight south towards the fort. Swingle-tree gouged a trench right between them.
 
 NARRATOR
@@ -1413,11 +1373,9 @@ Behind him, twenty-four turmae checked their mounts in a long, rolling rattle of
 A centurion pushed through the infantry line and came towards Raeticus, his helmet under his arm.
 
 SEVERUS
-(wiping ash from his eyes)
 Praefectus Raeticus.
 
 RAETICUS
-(looking over the centurion's head at the woods)
 Severus. Where is the enemy?
 
 SEVERUS
@@ -1433,7 +1391,6 @@ NARRATOR
 Raeticus dismounted. Marcius swung down beside him, leaving the horses with the vanguard grooms.
 
 RAETICUS
-(walking towards the archway)
 Your post at the gate. Where are they?
 
 NARRATOR
@@ -1456,15 +1413,13 @@ The bronze emperor lay face down across the threshold. The fall from the cornice
 Raeticus stared at it. His hand rested on the pommel of his spatha, his knuckles white.
 
 RAETICUS
-(his voice barely carrying above the hiss of the embers)
+(horrified)
 The swingle-tree. The draught horses.
 
 SEVERUS
-(quietly)
 They didn't break out, sir. Whoever did this hitched them to the logging tree, dropped a line from the platform around the neck, and fired the timber in the gate. The team bolted south, and the rope snapped the dowels.
 
 MARCIUS
-(stepping up beside Severus)
 Tracks?
 
 SEVERUS
@@ -1515,15 +1470,14 @@ NARRATOR
 Thana took a bite of beef and smirked.
 
 THANA
-(smirking)
+(smug)
 A thousand cavalry for eight dead auxiliaries and a lump of melted bronze.
 
 TIGRATAVA
 He didn't even check his pace at Buch. Rode straight past their gate.
 
 TARAN
-(with a short, sharp bark of laughter)
-I told you. Raeticus thinks Caracalla is his own flesh and blood. Tell him the tribes are across the wall and he'll send a patrol to verify. Tell him someone tipped his emperor into the dirt and he empties the fort.
+<laugh> I told you. Raeticus thinks Caracalla is his own flesh and blood. Tell him the tribes are across the wall and he'll send a patrol to verify. Tell him someone tipped his emperor into the dirt and he empties the fort.
 
 NARRATOR
 Tiata came up through the brush from the hollow, Tove and Tacita behind her. Toria followed, her bad arm bound tight against her ribs, ducking under the hazel branches.
@@ -1544,7 +1498,7 @@ TOVE
 Good grief. Look at them all.
 
 TORIA
-(grinning)
+(amused)
 They're going to look like complete fools when they get there. A thousand heavy horse lined up with nothing to fight.
 
 NARRATOR
@@ -1560,7 +1514,7 @@ THILDA
 Buch won't move either. Not after seeing that lot ride past. They'll keep their gates barred and their heads down.
 
 TORIA
-(dark eyes flashing)
+(excited)
 So twelve miles of frontier is sitting open. While their entire cavalry wing is crammed nose-to-tail behind a burnt arch.
 
 THANA
@@ -1595,7 +1549,6 @@ Outside the north gate, the dead draught horse lay swollen in the outer ditch. T
 On the north gate walkway, three men were on watch. One sat on a tub with a splinted leg. The other two were older auxiliaries in tunics without armour, leaning on spears. Across the central yard, two boys were shovelling manure from the principia courtyard into a handcart. Around the rest of the half-mile perimeter, only three other sentries were visible on the catwalks, and the south gate towers were completely unmanned.
 
 THILDA
-(looking over the roofs)
 Forty men left behind at most. Clerks, sick list, and grooms. Not enough to man four gates, let alone patrol the apron.
 
 TIATA
@@ -1627,8 +1580,7 @@ The heavy broadhead came down in the gravel twenty paces from the two stable-boy
 The boys dropped their shovels and bolted for the principia, skidding in the dirt. Above the gate, one of the auxiliaries, still flat on his belly, reached an arm up blind and began frantically hammering the bronze alarm plate with the butt of his spear.
 
 THANA
-(with a sudden snort of laughter)
-Look at him banging that gong! Who does he think will come running? The dead draught horse?
+<snort> Look at him banging that gong! Who does he think will come running? The dead draught horse?
 
 
 
@@ -1639,7 +1591,6 @@ NARRATOR
 Severus detailed twelve men from the Buch cohort with iron pry-bars, spades, and a coil of heavy hemp hauling rope from the supply cart.
 
 SEVERUS
-(standing ten paces back from the threshold)
 Work the fallen timber first. Get the hot beams off the shoulders, pass the line under the chest, and we'll haul him out onto the road with the mules.
 
 NARRATOR
@@ -1650,7 +1601,6 @@ Raeticus stood on the road with Marcius, watching in silence. Behind them, the r
 An auxiliary dropped to his knees in the ash, working the thick rope beneath the bronze torso.
 
 AUXILIARY
-(coughing against the smoke, calling back)
 He's wedged hard against the gate sill, sir. The right arm's bent under the frame.
 
 SEVERUS
@@ -1672,7 +1622,7 @@ NARRATOR
 A jagged, hairline fracture raced across the underside of the central arch stones, widening as they watched. Dust poured from the seam in a steady, hissing stream.
 
 SEVERUS
-(lunging forwards, waving both arms, roaring)
+(panicked)
 Out! Drop the gear! Get out of the passage!
 
 NARRATOR
@@ -1703,7 +1653,6 @@ Dusk had settled over the hollow by the time the five from Aalen climbed through
 Toria stood up the moment she heard boots on the gravel, her good arm waving them in.
 
 TORIA
-(waving them in)
 You took your sweet time. We've been back here for ages.
 
 NARRATOR
@@ -1713,8 +1662,7 @@ THANA
 We had twelve miles of ridge to ride double-mounted. Besides, where did you go? You were going to stay in the hollow minding that arm.
 
 TORIA
-(scoffing)
-Stay in the hollow? And miss a thousand cavalrymen looking like idiots? Not a chance. Tove and I went straight back up to the ditch.
+<scoff> Stay in the hollow? And miss a thousand cavalrymen looking like idiots? Not a chance. Tove and I went straight back up to the ditch.
 
 NARRATOR
 Tiata sat on a flat rock and set her falx beside her.
@@ -1723,34 +1671,30 @@ TIATA
 You went back to Dalkingen?
 
 TOVE
-(a wide grin spreading across her broad face)
+(excited)
 Crept right through the scrub west of the wall. Sat sixty paces out in the brush with the wind in our faces. We saw the whole fiasco.
 
 TARAN
-(leaning against a pine)
 Go on, then. Tell it.
 
 TORIA
-(dark eyes alight)
+(amused)
 Raeticus rode up like he was marching on Rome itself. Lances in the air, silver armour polished bright enough to blind you, a thousand horsemen four abreast filling the road. He looked ready to break an entire war-band.
 
 THILDA
 And?
 
 TORIA
-(laughing)
-And there was nothing there. Just eighty miserable foot soldiers from Buch leaning on shovels, two carts, and eight dead men under wagon-cloths. The wall was untouched.
+<laugh> And there was nothing there. Just eighty miserable foot soldiers from Buch leaning on shovels, two carts, and eight dead men under wagon-cloths. The wall was untouched.
 
 TOVE
-(chuckling, shaking her head)
-His face. He dismounted to look at the bronze in the passage. Caracalla was face down in the ash, bent double and melted like an old candle. Severus sent twelve men in with pry-bars and ropes to drag him out.
+<chuckle> His face. He dismounted to look at the bronze in the passage. Caracalla was face down in the ash, bent double and melted like an old candle. Severus sent twelve men in with pry-bars and ropes to drag him out.
 
 THANA
 Did they move him?
 
 TOVE
-(barking a laugh)
-Move him? They wedged an iron lever under his ribs, and the whole roof came down on their heads!
+<laugh> Move him? They wedged an iron lever under his ribs, and the whole roof came down on their heads!
 
 NARRATOR
 The group went completely still.
@@ -1759,15 +1703,14 @@ TIATA
 The arch collapsed?
 
 TOVE
-(slapping her knee)
+(excited)
 Blew right out. Sounded like a thunderclap. The pillars buckled, the platform dropped, and the entire vault fell straight into the passage. Tons of yellow stone. The dust cloud blew thirty paces down the road and choked the front three ranks of cavalry.
 
 TARAN
-(leaning forwards)
 Where's the statue?
 
 TORIA
-(gloating)
+(gleeful)
 Under six feet of solid rock. Buried right to the threshold. Raeticus stood there covered in stone dust from helmet to spurs, staring at a pile of rocks with a thousand horsemen sitting behind him in dead silence.
 
 THILDA
@@ -1777,11 +1720,11 @@ TORIA
 Told them to leave thirty men to watch the rubble, turned his horse around, and marched the whole lot back south. Didn't even stay to dig out a finger.
 
 THANA
-(letting out a dry, appreciative whistle)
+(impressed)
 An imperial monument turned into a pile of gravel. Not bad for two draught horses and a swingle-tree.
 
 TARAN
-(a grin breaking across her face)
+(amused)
 That's only half of it. You should hear what Raeticus is riding home to.
 
 NARRATOR
@@ -1803,29 +1746,26 @@ TARAN
 Two old auxiliaries and a fellow sitting on an upturned tub with his leg in splints. The arrow split the wood right beside his ear. The two guards dropped flat on their faces, and the invalid threw himself backwards off the tub and scrambled across the yard like a frightened toad.
 
 THILDA
-(deadpan)
 Cured his leg in a second flat.
 
 NARRATOR
 Toria burst into laughter, clutching her ribs with her good hand.
 
 TOVE
-(grinning)
 And the second?
 
 THANA
 Dropped right into the yard. Two stable-boys were shovelling horse manure by the principia. Shaft stuck in the door frame twenty paces away, and they dropped their shovels in the dung and ran screaming for their lives.
 
 TARAN
-(laughing)
-The best part was the gate. One of the guards was too terrified to look over the stone. He lay flat on his belly on the catwalk, reached an arm up blind, and started frantically hammering a bronze alarm gong with the butt of his spear.
+<laugh> The best part was the gate. One of the guards was too terrified to look over the stone. He lay flat on his belly on the catwalk, reached an arm up blind, and started frantically hammering a bronze alarm gong with the butt of his spear.
 
 TORIA
-(gasping, wiping tears from her eyes)
+(amused)
 Banging it for who? The horse-lines were empty!
 
 THANA
-(smirking)
+(smug)
 Clanging loud enough to wake the dead. While the boys hid in the cellar. When Raeticus finally brings that thousand tired horses back to his gate, he's going to find a broken monument behind him and a garrison convinced three hundred Alemanni are hiding in the latrines.
 
 NARRATOR
@@ -1852,7 +1792,6 @@ NARRATOR
 He turned to face Marcius.
 
 RAETICUS
-(tersely)
 It's a lot smaller than an Alamanni war-band, but not so small that we won't find them.
 
 NARRATOR
@@ -1867,7 +1806,7 @@ NARRATOR
 Raeticus paused on the threshold, and wheeled around to face Marcius, his face pale with zealous indignation.
 
 RAETICUS
-(low and thin)
+(furious)
 Stand the men down? We haven't even begun.
 
 MARCIUS
@@ -1906,11 +1845,9 @@ TOVE
 Sit still. The edge of the scab is full of leaf mould. If you want this cut to heal clean, the dirt has to come out.
 
 TORIA
-(looking away towards the horses)
 You have been scrubbing the same spot for half an hour. You are peeling the skin off.
 
 TOVE
-(even tone)
 Then stop rolling your arm in the brush every time you turn over. You treat your limbs as though you have spares in your saddle-roll.
 
 NARRATOR
@@ -1923,7 +1860,6 @@ TORIA
 At least some of us wanted to fight today. You five spent the whole afternoon throwing two arrows at an empty gate and laughing about it.
 
 THANA
-(turning the stick in her fingers)
 The arrows did their work. The entire fort jumped into the ditch.
 
 NARRATOR
@@ -1936,22 +1872,18 @@ TIGRATAVA
 Raeticus is moving. Every squadron in the compound is out on the gravel apron. Twenty-four turmae, saddled and mounted by torchlight.
 
 TOVE
-(looking up from Toria's arm)
 Twenty-four? He's turning out the whole Ala for the second time in one day.
 
 THILDA
-(leaning her framea against the rock)
 Every rider. The lead column is already pushing into the woods above the road, eight abreast until the track forces them into single files. A second division is swinging east towards the Jagst crossings. Raeticus is sweeping the entire ridge between the river and the frontier wall.
 
 THANA
-(with a short laugh)
-Through hazel thickets in the dark? The horses will break their legs in the rabbit burrows, and the troopers will spend the night cursing their decurions.
+<chuckle> Through hazel thickets in the dark? The horses will break their legs in the rabbit burrows, and the troopers will spend the night cursing their decurions.
 
 TIGRATAVA
 He has fifty paces between riders. You can hear them half a mile off. Iron shoes ringing on the rocks, branches cracking, and officers shouting to keep their lines straight.
 
 TIATA
-(looking up through the timber)
 If he has a thousand horsemen on this ridge, they will cross this hollow before the third watch.
 
 TOVE
@@ -1994,7 +1926,7 @@ TIGRATAVA
 We are short on iron broadheads as well. I have six left in my gorytos.
 
 TORIA
-(dark eyes wide)
+(excited)
 Then why are we just talking about it? Raeticus rode into the hills to hunt us. His back is bare. We can walk into his storehouse, take the linen and the iron, and fire the rest. Let him come home to find his winter supplies in ashes.
 
 NARRATOR
@@ -2083,7 +2015,7 @@ The flames spread with a violent, hollow roar. A sheet of orange light burst acr
 Taran swung back through the window sill and dropped to the turf beside Thana.
 
 TIATA
-(hissing from the postern frame)
+(urgent)
 Out! Move!
 
 NARRATOR
@@ -2094,7 +2026,7 @@ From the shadow of the adjacent stable block, three auxiliaries burst into the l
 The lead man opened his lungs in a roar that echoed off the stone granary.
 
 SOLDIER
-(roaring)
+(panicked)
 Fire! At the postern! Arms! To the south wall!
 
 NARRATOR
@@ -2117,16 +2049,13 @@ She broke into a sprint behind Taran.
 Above them on the south rampart, a sentry shouted into the darkness. From across the central yard came the urgent, rapid hammering of a spear butt against the bronze alarm plate, its frantic, clanging rhythm shattering the night.
 
 THILDA
-(rising from the willow screen below)
+(urgent)
 Down! Slide!
 
 NARRATOR
 They threw themselves down the steep clay terrace. Stones and dislodged gravel rained into the riverbed as they hit the shallows with a heavy splash.
 
 Tiata paused momentarily, glancing back as the sound of raised voices rounded the corner of the fort. Torchlight spilled across the ditch, catching the blade of her falx, before she turned and followed the others down the bank.
-
-
-
 
 NARRATOR
 20 — Nefas
@@ -2176,7 +2105,6 @@ NARRATOR
 Raeticus turned to look Marcius in the eye.
 
 RAETICUS
-(looking Marcius in the eye)
 And the men who answered the shout? The detail that ran from the stables with torches?
 
 NARRATOR
@@ -2186,7 +2114,7 @@ RAETICUS
 Marcius?
 
 MARCIUS
-(hesitating, swallowing hard)
+(nervous)
 Yes sir, they brought six torches around the corner of the wall, sir. The fire was roaring behind the postern, and they found these three lying in the dirt. They swear there was no band of raiders.
 
 RAETICUS
@@ -2202,7 +2130,7 @@ MARCIUS
 That's what they said, sir, only one. Across the ditch, standing on the crest of the river terrace in the torchlight. They swear it was a woman. An enormous woman, holding a great, curved scythe.
 
 RAETICUS
-(scathingly)
+(scornful)
 A woman with a scythe. So one woman with a scythe did all this. And where is she now?
 
 MARCIUS
@@ -2234,7 +2162,7 @@ He held up his left hand and tore away the linen wrap he had bound over the cut.
 Footsteps sounded on the flagstones outside the shrine and Decurion Marcius entered.
 
 MARCIUS
-(voice hushed)
+(uneasy)
 Praefectus. The morning watch is mounted on the north apron. The horses have water. Which sector do we sweep?
 
 NARRATOR
@@ -2258,14 +2186,12 @@ Legatus Quintus Caecilius Flaccus was in the record room behind the basilica wit
 Tribune Valerius brought the dispatch in himself.
 
 VALERIUS
-(laying the sheet on the table)
 From Aalen. Dispatched at dawn yesterday.
 
 NARRATOR
 Flaccus picked it up and read it through without speaking.
 
 FLACCUS
-(setting the papyrus down)
 Raeticus has turned out the Ala.
 
 NARRATOR
@@ -2314,14 +2240,12 @@ NARRATOR
 Calpurnius looked at him.
 
 FLACCUS
-(voice flat)
 Consider the ground. If Raeticus broke an ordinary raid yesterday, a courier arrives tomorrow morning with the tally, and all is well. But what if the valley road was cut behind him? What if he was drawn into the timber north of the wall and ambushed? If we sit here until tomorrow morning waiting for a courier who is lying in a ditch, we have lost another full day while Aalen sits empty.
 
 NARRATOR
 He looked at the wall map. It was sheepskin, stretched on pine stretchers, showing the frontier from the Danube north to the Main. The border line was marked in red ink, with the fort sites indicated by square black blocks. At the western edge, where the Raetian stone wall met the Upper Germanic palisade at a sharp angle, the ink was slightly smudged.
 
 FLACCUS
-(finger resting on the smudged angle)
 There was a report two days ago from the merchants' post at Günzburg. A trader coming through from Moguntiacum said the watch-station at Fort Lorch had burnt. We had nothing from the Germanic command, so I put it down to rumour.
 
 CALPURNIUS
@@ -2361,7 +2285,6 @@ VALERIUS
 And if Aalen is empty?
 
 FLACCUS
-(without raising his voice)
 Then the province is in trouble. And you will bar the gates and wait for me.
 
 NARRATOR
@@ -2413,7 +2336,6 @@ NARRATOR
 Raeticus got to his feet, using the timber edge to steady himself. He pulled his cloak around his left side to conceal the bandaged hand.
 
 RAETICUS
-(voice hoarse)
 Tribune Valerius. You've ridden from Castra Regina.
 
 VALERIUS
@@ -2423,9 +2345,7 @@ NARRATOR
 Valerius looked past him, through the window, towards the blackened wreckage of the south horreum.
 
 VALERIUS
-The Legatus sent me to find the Ala. If you were engaged and needed infantry support, I was ordered to send a rider back to him at once. He has eight hundred men of the First and Second Cohorts ready to move the moment I send word. <pause>
-(keeping his voice level)
-What is the situation here, Praefectus?
+The Legatus sent me to find the Ala. If you were engaged and needed infantry support, I was ordered to send a rider back to him at once. He has eight hundred men of the First and Second Cohorts ready to move the moment I send word. <pause> What is the situation here, Praefectus?
 
 NARRATOR
 Raeticus swallowed, his throat dry.
@@ -2473,7 +2393,7 @@ NARRATOR
 Raeticus stood stiffly in the lamplight, the fever throbbing through his arm, the memory of the empty platter in the shrine still hanging over him.
 
 RAETICUS
-(quietly)
+(defeated)
 There is no enemy in sight, Tribune. The frontier stone stands. The road is open. Tell the Legatus there is nothing here for his cohorts to fight.
 
 
@@ -2587,7 +2507,6 @@ The sentry on the south gate tower of Moguntiacum leaned over the stone parapet,
 The sentry called down to Tribune Cassius on the walkway below.
 
 SENTRY
-(calling down)
 Sir! Movement on the south road. A crowd on foot with horses and carts.
 
 NARRATOR
@@ -2606,7 +2525,6 @@ NARRATOR
 Cassius leaned over the timber rail, calling down to the guard detail in the passage.
 
 CASSIUS
-(calling down)
 Clear the barrier. Open the main portal.
 
 NARRATOR
@@ -2666,14 +2584,12 @@ The Praefectus sank onto an oak stool, his hands trembling against his thighs.
 Cassius tapped the upper documents with his finger.
 
 CASSIUS
-(looking at Ligarius)
 Your first dispatch arrived twelve days ago. It reported your investigation well in hand. A contained situation. Then, two days later, a second courier arrives announcing the fort is burning and the garrison is in full retreat. Explain this disparity.
 
 NARRATOR
 Ligarius stood straight, clay flaking from his boots onto the flagstones.
 
 LIGARIUS
-(voice hard)
 The assault fell after the first courier departed. The enemy held their main strength in reserve until our patrol was committed to the trees. The Alemanni crossed the limes in massive numbers. Thousands of warriors broke through the forest at dusk, surrounded the stone ramparts, and discharged volleys of fire arrows into the interior buildings.
 
 CASSIUS
@@ -2698,7 +2614,6 @@ CASSIUS
 Enter the testimony into the provincial record. Classify Lorch as destroyed by an overwhelming Alemannic force. Draft a dispatch for the governor and the legate. Tell them the frontier wall at the bend has fallen, and the barbarian tribes are massing in the forest.
 
 PRISCUS
-(reed poised over the ledger)
 And Rome?
 
 CASSIUS
@@ -2729,8 +2644,8 @@ From Buch, the report grew wilder still. The horsemen who fled the culvert insis
 Valerius tossed the tablets onto the cedar table with an exasperated laugh.
 
 VALERIUS
-(with an exasperated laugh, voice sharp with disgust)
-Women. Our cavalry breaks in panic, and the survivors invent fairy tales to excuse their shame.
+(disgusted)
+<laugh> Women. Our cavalry breaks in panic, and the survivors invent fairy tales to excuse their shame.
 
 SENECIO
 The guards at our own south postern swore to a woman holding a curved blade.
@@ -2739,11 +2654,10 @@ VALERIUS
 Raeticus indulged that superstition, and fever consumed his command. A Roman officer records military reality, Senecio. We face disciplined deserters who disguise their tracks, while our auxiliaries fabricate fables to mask their disgrace.
 
 SENECIO
-(voice flat with anger)
+(angry)
 Deserters or fables, they are bleeding us daily. They butcher our horses at the hock. They shoot sentries from three hundred paces, drop out of trees, and slip postern gates with Roman darts. Buch has barred its gates at noon. Schirenhof's horsemen refuse to mount patrols. Our outposts are crippled, stranded on foot, while the Ala sits behind stone.
 
 VALERIUS
-(hand flattening against the timber)
 We preserve the Ala. If we send squadrons into those gorges, our mounts will be houghed in the defiles just like the rest.
 
 SENECIO
@@ -2785,7 +2699,6 @@ Vettius read the text, his finger tracing the lines down the sheet. An Alemannic
 Vettius stood and carried the sheet to Caecilius's table. Caecilius looked up from a requisition for grain storage.
 
 VETTIUS
-(laying the sheet before him)
 From Raetia. Castra Regina forwards a battle report from the frontier.
 
 NARRATOR
@@ -2815,10 +2728,7 @@ VETTIUS
 Lorch was reported as an internal fire.
 
 CAECILIUS
-(voice hard)
-That was our assumption. Now Raetia reports an assault on an imperial shrine, eight dead soldiers, and a general muster of the largest cavalry unit on the Danube border. Barbarians are crossing the boundary at will. They strike Lorch, and then they strike Dalkingen. <pause>
-(eyes sharp)
-This is an organized offensive across two commands. The frontier wall is breached.
+That was our assumption. Now Raetia reports an assault on an imperial shrine, eight dead soldiers, and a general muster of the largest cavalry unit on the Danube border. Barbarians are crossing the boundary at will. They strike Lorch, and then they strike Dalkingen. <pause> This is an organized offensive across two commands. The frontier wall is breached.
 
 VETTIUS
 Legatus Flaccus reports the raiders repelled. He states the border stands secure.
@@ -2855,11 +2765,9 @@ Winter had set in along the Kocher, and the stream in the hollow ran under a thi
 Toria sat near the coals, flexing her fingers.
 
 TORIA
-(flexing her fingers)
 It barely pulls now. I could hold a blade today.
 
 TOVE
-(turning the meat with her knife)
 You will still take it easy, my dear. We could try a bit of sparring to see if you can swing iron in the cold without splitting the scab.
 
 THANA
@@ -2936,14 +2844,14 @@ Marcius remained kneeling, Tacita's blade biting into his skin. He had watched s
 Thana stepped over a dead mount and crouched beside Marcius with a thin smirk.
 
 THANA
-(with a thin smirk)
+(smug)
 You really shouldn't ride in the woods in winter, Decurion. The frost makes the leather so brittle.
 
 NARRATOR
 She unbuckled his sword-belt, drew his spatha, and tossed it down the twenty-foot drop into the creek. She pulled his pugio from his hip and flicked it across the track, burying it deep into a tree trunk.
 
 THANA
-(murmuring)
+(amused)
 A decurion of the Ala. Such fine scales. But not very good at keeping your seat, are you?
 
 NARRATOR
@@ -2958,7 +2866,7 @@ Tacita eased the blade back a finger's breadth, caught him by the shoulder-guard
 Tove walked over with a length of stiff rawhide.
 
 TOVE
-(cheerfully)
+(cheerful)
 Hands behind your back, lad. Don't make me break cold fingers.
 
 NARRATOR
@@ -2979,7 +2887,7 @@ She thrust him between the shoulders.
 Marcius stumbled forwards, then regained his footing and began his descent.
 
 TOVE
-(calling after him)
+(teasing)
 Off you trot now, Decurion. Don't dawdle.
 
 
@@ -3009,7 +2917,6 @@ The decurion's face was grey with frost and exhaustion, and his hands had gone w
 Valerius cut the binding, and helped him through the wicket.
 
 VALERIUS
-(quietly)
 Keep your hands under your cloak. Keep your head down, and walk beside me.
 
 NARRATOR
@@ -3026,7 +2933,6 @@ When he finished, the room remained silent for a long time.
 Valerius walked to the window. Outside, the yard was quiet, troopers leading horses to the water troughs in orderly pairs.
 
 VALERIUS
-(turning from the sill)
 You need to stay in here, Marcius.
 
 NARRATOR
@@ -3051,7 +2957,7 @@ SENECIO
 Seven troopers from this garrison are lying in the snow just over a mile from our gate.
 
 VALERIUS
-(dry and cold)
+(cold)
 And if you ride thirty heavy horse into that same rocky gorge, you will give them thirty more carcasses to butcher. Have you forgotten Dalkingen? Have you forgotten the defile at Böbingen? They choose narrow ground because our cavalry cannot form. The moment your column enters that brush, your mounts will be hamstrung in the rocks, and you will achieve nothing.
 
 SENECIO
@@ -3070,15 +2976,14 @@ NARRATOR
 Valerius met Senecio's gaze with a cold stare.
 
 VALERIUS
-(cold stare)
 I told the Legatus what the provincial administration needed to hear. An officer does not panic the high command over rumours and broken patrols.
 
 SENECIO
-(voice rising)
+(angry)
 You lied to save your standing, and you are hiding behind these walls because you cannot explain what stands outside them. I am acting commander of this Ala. The tactical disposition of these twenty-four turmae is my responsibility.
 
 VALERIUS
-(coldly)
+(cold)
 You hold acting command by my appointment. I hold the seal of Legio III Italica and the mandate of the governor by extension. My authority over this sector is clear. If you order a squadron out of that gate against my judgement, I will relieve you of command immediately and place you under arrest for insubordination.
 
 NARRATOR
@@ -3091,14 +2996,13 @@ NARRATOR
 He turned on his heel and left the chamber.
 
 VALERIUS
-(calling after him)
+(angry)
 Senecio. Stand fast.
 
 NARRATOR
 Senecio did not check his stride. He crossed the flagged floor of the basilica, pushed through the bronze doors, and walked out onto the principia steps.
 
 SENECIO
-(calling down into the yard)
 Cornicularius.
 
 NARRATOR
@@ -3118,14 +3022,12 @@ They made their way back to the hollow after watching Marcius begin his solitary
 Toria stood by the frozen stream, opening and closing her hand.
 
 TORIA
-(looking down at her arm)
 It didn't pull once. Not even when that bastard tried to block me.
 
 NARRATOR
 Tove came over and peeled back the linen to inspect the skin.
 
 TOVE
-(smoothing the cloth back down)
 It's looking good. Just don't go trying anything too heroic.
 
 TIATA
@@ -3233,8 +3135,7 @@ Beyond Schirenhof, the road dropped towards the dark valley where Lorch lay empt
 Tove looked back towards line of Raetian forts, shaking her head.
 
 TOVE
-(with a quiet laugh)
-Foolish lads. They outdo themselves. At this rate they'll have the whole empire down around their ears.
+<chuckle> Foolish lads. They outdo themselves. At this rate they'll have the whole empire down around their ears.
 
 
 
@@ -3249,11 +3150,9 @@ The dispatch stated that the limes stood firm and the stone wall remained intact
 Calpurnius took the sheet, his eyes scanning the summary.
 
 CALPURNIUS
-(eyes scanning the summary)
 Senecio holds the command together. The cavalry maintains the border, and the timber roads remain open.
 
 FLACCUS
-(placing the letter into the provincial archive box)
 Valerius handles his duties with proper discipline. He restores order to an auxiliary garrison and prevents false alarms.
 
 NARRATOR
@@ -3265,14 +3164,13 @@ CALPURNIUS
 Tribune. Your dispatch arrived yesterday.
 
 VALERIUS
-(voice hoarse and thin)
+(exhausted)
 I must report to the Legatus.
 
 CALPURNIUS
 Flaccus attends the cavalry stables. You look spent from the saddle.
 
 VALERIUS
-(murmuring)
 The road was hard. I require rest before I speak.
 
 NARRATOR
@@ -3283,14 +3181,13 @@ At dawn the following morning, Flaccus summoned Valerius to the record room behi
 Flaccus leaned forwards, his hands resting flat on the timber.
 
 FLACCUS
-(voice even)
 Your written report described a quiet frontier, Tribune. You stated the Ala held the sector and the only trouble was minor friction among farmers. Yet you rode through my gates twenty-four hours behind your own courier, leaving Senecio alone with a thousand horses. Explain your presence in Castra Regina.
 
 NARRATOR
 Valerius swallowed hard. He clutched his belt with shaking hands.
 
 VALERIUS
-(breath coming fast)
+(anxious)
 The written report preserved public order, Legatus. The reality on the limes is slaughter.
 
 NARRATOR
@@ -3300,14 +3197,14 @@ FLACCUS
 Speak plainly.
 
 VALERIUS
-(voice rising)
+(terrified)
 Alemannic war-bands occupy the entire timber belt between the Rems and the frontier wall. They strike from deep cover in the rocky defiles. They ambush every patrol. They butcher the cavalry mounts at the hock, severing the hamstrings with heavy blades and leaving the horses screaming in the rocks. They drop from overhead branches onto mounted troopers. They slaughter whole squads and leave the dead to rot in the brush.
 
 CALPURNIUS
 And the Ala? A thousand heavy horse?
 
 VALERIUS
-(sweat glistening on his temples)
+(panicked)
 Paralyzed. Senecio keeps the squadrons behind the stone ramparts because the mounts are butchered the moment they enter the trees. Buch bars its gates at midday. Böbingen and Schirenhof keep their gates shut and abandon the road. The outposts are cut off and bleeding every morning. I rode south to deliver the true scale of the disaster before the enemy surrounds Aalen.
 
 NARRATOR
@@ -3318,14 +3215,14 @@ Flaccus saw a dedicated staff officer broken by the horror of savage warfare. He
 Flaccus stepped around the table and placed a firm hand on Valerius's shoulder.
 
 FLACCUS
-(voice softening with respect)
+(respectful)
 You endured severe strain at Aalen, Valerius. You held the command steady while Raeticus collapsed, and you brought the truth through hostile roads. That required true virtus.
 
 NARRATOR
 Valerius blinked, tears wetting his eyes as he absorbed the praise.
 
 FLACCUS
-(kindly)
+(gentle)
 Rest in your quarters, Tribune. You served the legion well. The medics will tend to you.
 
 NARRATOR
@@ -3355,7 +3252,6 @@ Vettius read the casualty lists, his brow furrowing as the numbers climbed. The 
 Vettius brought the dispatch directly to Caecilius. Caecilius read every line, his face turning pale. The memory of his earlier mockery returned to him.
 
 CAECILIUS
-(voice flat)
 This was an actual siege.
 
 VETTIUS
@@ -3415,7 +3311,7 @@ Julia Mamaea took the cylinder from the messenger, breaking the chancellery seal
 Alexander stared at his mother, his hands shaking against his fur trim.
 
 ALEXANDER
-(hands shaking, tears welling in his eyes)
+(terrified)
 The Germanic frontier has broken. The barbarians will cross the Alps.
 
 MAMAEA
@@ -3433,14 +3329,14 @@ Mamaea spread the sheet before the imperial council. The news was grave. An Alem
 Alexander gripped the arms of his ivory chair, his voice rising in panic.
 
 ALEXANDER
-(gripping the arms of his chair, voice rising in panic, weeping)
+(panicked)
 Raetia is burning. The tribes are inside the province! We must send gold. We must buy peace before they reach Rome!
 
 NARRATOR
 Mamaea scowled at her son, her fingers tightening on the dispatch.
 
 MAMAEA
-(scowling, sharply)
+(angry)
 We buy peace when it suits our treasury. Raetia has eight hundred legionaries at Castra Regina and a thousand heavy horse at Aalen. They can patrol their own woods. Our legions stay here until the eastern borders are secure.
 
 NARRATOR
@@ -3463,8 +3359,8 @@ Inside the great hall, the clamor of the soldiers shook the palace guards.
 Alexander collapsed onto a cushioned couch, sobbing openly into his hands, completely overwhelmed by the roaring crowd outside the walls.
 
 ALEXANDER
-(sobbing openly into his hands, stammering, shaking with dread)
-They will kill me. The soldiers will tear down the gates.
+(terrified)
+<sob> They will kill me. The soldiers will tear down the gates.
 
 NARRATOR
 Julia Mamaea stepped between the Emperor and the cowering magistrates, her face set hard.
@@ -3476,7 +3372,6 @@ NARRATOR
 She turned to the Praetorian prefect and the assembled tribunes.
 
 MAMAEA
-(voice carrying across the marble hall)
 The Emperor has heard the will of the army. We will march for the West.
 
 
@@ -3523,8 +3418,7 @@ TORIA
 Aren't the grooms with them? Or did they all run like rabbits?
 
 THANA
-(laughing)
-They didn't all run like rabbits. Some ran like hairy goats.
+<laugh> They didn't all run like rabbits. Some ran like hairy goats.
 
 TIGRATAVA
 No, I saw them run when the horn blew.
@@ -3560,7 +3454,6 @@ The eight horses picked their way down the ditch bank, stepping over the split t
 Toria glanced over her shoulder, where the noise of the Roman column could be heard approaching the breach in the palisade.
 
 TORIA
-(glancing over her shoulder)
 It's a pity they caved so easily. I was hoping to join in the fun again once my arm healed.
 
 THANA

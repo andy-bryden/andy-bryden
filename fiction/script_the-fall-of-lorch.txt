@@ -97,14 +97,12 @@ THANA
 You've been tracking us.
 
 TIGRATAVA
-(with a tilt of her head toward the distant patrol)
 I've been tracking the patrol. Or attempting to, but you've been getting in my way doing it badly. I decided I'd fix that before it got one of you killed.
 
 TORIA
 We've left a trail of dead Romans behind us, all the way from Byzantium. I think we already know how to handle these boys, wind or no wind.
 
 TIGRATAVA
-(her voice unhurried)
 In close quarters, no doubt. Out here in the open it's different. They'll catch your scent fifty paces off and meet you with javelins. <pause> I'm Tigratavā. The patrol has already turned at the bend. If you want them, circle west behind the rise downwind from them. I can take the ridge, and we'll easily have them.
 
 
@@ -144,11 +142,10 @@ NARRATOR
 It was a bold enough answer that Toria's mouth twitched toward something sharper — an edge she rarely bothered to leash when a stranger tested her — and it might have gone further than words if Tacita hadn't simply looked at her. Toria exhaled through her nose and let it go.
 
 TORIA
-(her voice a shade cooler)
+(cool)
 I'm Toria. We're headed north. You're welcome to ride with us, if you've a mind to.
 
 TIATA
-(with a glance that took in the four tired horses)
 I have a camp a half hour from here. You'll want to rest your mounts before going too much further.
 
 NARRATOR
@@ -162,11 +159,10 @@ THANA
 You kill Roman surveyors for sport, or is there a cause behind it somewhere?
 
 TIATA
-(softly)
 There's a province behind it. A hundred and thirty years of one. You'd know something about causes, I'd think, given how loudly you don't have one.
 
 THANA
-(smile not moving, eyes narrowed)
+(cold)
 I have plenty of cause. I simply don't feel the need to announce it to strangers with strange swords.
 
 TIATA
@@ -176,15 +172,13 @@ THANA
 I know what it is.
 
 TIATA
-(turning the blade slightly where it lay across her knees)
 Then you'll know it's not for show either. You wear your skill like it's an entitlement, rather than having earned it. I've known many Roman officers like that, and they tend not to survive contact with people who earn what they carry.
 
 THANA
-(jaw tightening, voice thin)
+(angry)
 You don't know anything about what I earned.
 
 TIATA
-(flatly)
 Then tell me.
 
 NARRATOR
@@ -194,7 +188,7 @@ THANA
 I wasn't born to a cage. My family had standing — not wealth, but standing, in a town on the coast that many thought too small for pirates to bother with. We were wrong about that. <pause> I was fourteen. They didn't take the town. A dozen men came ashore at night, took what they could carry that breathed, and were gone before anyone could raise an alarm.
 
 TIATA
-(not unkindly)
+(gentle)
 The market at Thessaloniki, or somewhere smaller?
 
 THANA
@@ -207,7 +201,6 @@ THANA
 It's not arrogance. It's arithmetic. I already know how most fights end before they start. I've simply never found it useful to pretend otherwise.
 
 TIATA
-(studying her for a moment longer, then nodding once)
 Good. I can use arithmetic.
 
 
@@ -228,7 +221,7 @@ THANA
 We've killed enough patrols. Taken enough supply. Put enough dead officers back on Roman desks that someone has to explain them. We're not avoiding the empire anymore. We're hurting it, but it's only small cuts. Nothing it can't absorb.
 
 TORIA
-(her passion rising)
+(fierce)
 The cuts do add up. But there are garrisons out past where anyone bothers to look — frontier postings, undermanned, half-forgotten by whoever's supposed to be minding them. Hit the right one, hard enough, in the right place, and it isn't a supply raid anymore. It's a message that travels further than we do.
 
 TIATA
@@ -238,14 +231,12 @@ TORIA
 I mean to make it bleed somewhere it can't hide the wound.
 
 TIATA
-(turning the falx over where it lay across her knees)
 That's not a plan. That's an appetite with a direction. Which isn't nothing — it's more than most people manage. But it isn't a plan yet.
 
 NARRATOR
 She paused briefly, then stood up.
 
 TIATA
-(banking the last of the fire with the flat of her boot)
 I'm not ready to move on this morning. There's a matter or two I haven't finished settling in this province, and I'd rather not leave it half done. But I wouldn't mind the company while I finish it.
 
 
@@ -255,7 +246,6 @@ NARRATOR
 6 — Old Ground
 
 TIATA
-(as they broke camp)
 A survey team consisting of six men. An escort of four and two surveyors have been working their way along the old boundary stones. They're measuring the land so it can be given away — parcelled out to men who've never set foot on it, veterans owed land for service, officials owed favours. Once the stones are moved and the record's made in Rome, it no longer belongs to the people of Dacia. That's how a province disappears. Stone by stone, until one day the name on the map is the only Dacian thing left.
 
 NARRATOR
@@ -270,7 +260,6 @@ It wasn't flattery. Tiata didn't deal in flattery. It was a genuine ceding of ju
 She studied the tree line, the fall of the ground, the place where the old boundary stones sat half-swallowed by grass.
 
 TIGRATAVA
-(pointing to a shallow rise choked with scrub, downwind of the stones and low enough to stay unseen)
 There. I would open from here. Thana and I can pin the escort from two angles. Tacita takes whoever's left standing. You and Toria go straight for the stones and the men measuring them, before they think to run with the record they've already made.
 
 NARRATOR
@@ -292,15 +281,14 @@ TIATA
 You understood him.
 
 TORIA
-(not looking up)
+(sad)
 I heard enough of it. He said it wasn't personal. That he was only doing the measuring — someone else decides where the lines go, he just walks them. <pause> Someone said something very like that to me once before. Different words. Same meaning. <pause> I was small when Rome came through my village. Small enough that nobody explained anything to me. There'd been trouble — I never learned what kind, or whether it was even trouble my own people had caused. Rome doesn't bother finding out before it burns something down. It just puts down what's in front of it and calls the job finished. <pause> I remember smoke. I remember my mother's voice stopping in the middle of a word. I don't remember the ship, or the market, or most of the first year after. Just that I was young, and quick, and worth more living than dead, and that was the whole of the mercy anyone showed me.
 
 TIATA
-(quietly)
 And the surveyor?
 
 TORIA
-(vehemently)
+(furious)
 He was measuring the same kind of thing that was done to me. Somebody's already decided where this land goes. He's just walking the lines so Rome doesn't have to admit that's what happened. I know that walk. I've been the thing at the end of it.
 
 NARRATOR
@@ -333,22 +321,22 @@ TIATA
 I don't ask to be cruel. I ask because I've noticed you're the one among all of us who never once has to be corrected. Tigratavā reads ground. Thana reads fights. Toria acts before she thinks and is usually right anyway. But you— <pause> you never do anything that needs undoing. That's not nature. That's discipline. And discipline like that is built, not born, whatever quiet you started with.
 
 TACITA
-(voice low and raw)
+(guarded)
 I was always quiet.
 
 TIATA
-(nodding, more gently)
+(gentle)
 I imagine you were. But quiet isn't silence. Not this kind. <pause> What made the difference?
 
 TACITA
-(still looking at the fire, each word costing great effort)
+(numb)
 My father owed a debt he could not pay. <pause> He found a way to pay it that did not cost him anything he valued. <pause> Rome bought what he sold. That is all there is.
 
 NARRATOR
 A stillness stole over the little group, broken only by a soft reassurance from Tiata.
 
 TIATA
-(softly)
+(gentle)
 That is enough.
 
 
@@ -366,7 +354,6 @@ TIGRATAVA
 How many men actually man it, that you know of?
 
 TIATA
-(glancing her way)
 I don't know precisely. That's the first thing we need to find out before anything else. You'll want eyes on it before we're anywhere near close enough to be seen.
 
 TORIA
@@ -433,7 +420,6 @@ TIGRATAVA
 She's wearing layered leather, riveted and quilted, with a wolf-fur collar at the throat, a wide leather belt, dark leggings, and tall leather boots.
 
 TIATA
-(considering for a moment)
 Do you think she's dangerous?
 
 TIGRATAVA
@@ -460,7 +446,6 @@ Tigratavā led them in, quiet as ever, and the woman by the fire didn't so much 
 She was tall and broad, an axe within easy reach of one hand and a boar half-dressed in front of her.
 
 TOVE
-(in accented but serviceable Latin, nodding once toward where Tigratavā had been)
 You've been standing in my tree line for over an hour. I was starting to wonder if you were ever going to come down and say something, or if I'd have to finish this boar alone.
 
 NARRATOR
@@ -484,22 +469,20 @@ TIATA
 Gothic raiders took you.
 
 TOVE
-(turning a piece of bone over in her hands, not quite looking at any of them)
 Took quite a few of us, over a few bad years. I wasn't the only one, and I wouldn't have been the last. They didn't keep me for themselves, not for long. I was traded on. Somewhere in all that moving, I ended up in the keeping of Vandal traders. Hasdingi, if the distinction matters to you.
 
 TIATA
-(quietly)
 It does.
 
 TOVE
-(a touch of bitterness)
+(bitter)
 Then you'll know they'd made themselves useful to Rome by then. Land for loyalty, or something close enough to it — I never heard the whole of the arrangement, only enough to understand that whatever I was worth to them, some part of that worth was owed, one way or another, to keeping Rome content.
 
 TORIA
 How did you get free of them?
 
 TOVE
-(warmth creeping back, threaded with real satisfaction)
+(warm, satisfied)
 Mostly by being underestimated. People who move captives for profit get careless about which of us they think capable of anything beyond carrying what we're told to carry. I waited until that carelessness became an actual mistake, and then I made sure it cost them more than they'd bargained for, and I've been on my own since. Long enough now that I'd stopped expecting company worth keeping — until an hour of watching five strangers not quite manage to sneak up on me.
 
 THANA
@@ -512,8 +495,7 @@ TOVE
 Sure. Where are we headed?
 
 THANA
-(with a laugh)
-We're sure not heading back to the outpost we silenced. But we are going to keep dogging the Romans.
+<laugh> We're sure not heading back to the outpost we silenced. But we are going to keep dogging the Romans.
 
 TOVE
 If it's Romans you're after, you don't want to go any further north. All you'll find there is Goths and Vandals, and I've seen enough of them for one lifetime.
@@ -524,7 +506,7 @@ Tacita rose to her feet, drawing her sword. She held it out, arm level, blade st
 Tove studied the line of the blade for a moment, then looked back at the others with a smile.
 
 TOVE
-(smiling)
+(warm)
 West. That suits me fine.
 
 
@@ -542,7 +524,6 @@ Where the plain broke against timbered hills, they struck the line of the Danube
 Moving through their territory meant picking a careful path.
 
 TIATA
-(looking down from a crest at the river road below)
 I think we should only move at night. The Quadi won't fight for Rome out of loyalty. But they'll trade five horses and six sets of iron to an auxiliary prefect if it buys them goodwill and grain.
 
 NARRATOR
@@ -577,7 +558,6 @@ TORIA
 That's a lot of work for a gate in the woods.
 
 THANA
-(looking up at the bronze)
 It's an advertisement. Rome builds things like that when it needs to convince the border it isn't losing control. It's cheaper than marching three more legions up from the south.
 
 TOVE
@@ -591,7 +571,6 @@ This was the Upper Germanic limes. And the Alemanni were constantly breaking thr
 Tigratavā found a recent breach less than an hour before sunset. A twenty-pace section of the split oak had been pulled forward and broken, scarred with old scorch marks from fire. It must have been breached recently, as no repairs had been carried out. Down in the bottom of the ditch lay two auxiliaries, stripped of boots and armour, left where they had fallen only days earlier.
 
 TIATA
-(looking down at the bodies)
 The garrisons must be badly undermanned here. They're not even holding the palisade.
 
 
@@ -619,7 +598,6 @@ She stood, in full view, and walked down toward the fire.
 They were on their feet before she'd covered half the distance — fast, controlled, six weapons raised. She stopped well short of striking range and simply waited, both hands visible, spear planted upright in the dirt beside her.
 
 THILDA
-(in workable if accented Latin)
 I'm alone. I've been alone a long while. I saw your fire three ridges back and decided to investigate.
 
 NARRATOR
@@ -659,26 +637,15 @@ THILDA
 You're not from here.
 
 TIATA
-(nodding to the one with the falcata)
-True, none of us are from anywhere near here. I'm from Dacia. Tiata. This is Toria. Iberian-born. Gladiatrix escaped from Byzantium. <pause>
-
-TIATA
-(indicating the one with the easy, sharp smile)
-Thana. Greek. Sold into the same arena. <pause> Tacita.
+True, none of us are from anywhere near here. I'm from Dacia. Tiata. This is Toria. Iberian-born. Gladiatrix escaped from Byzantium. <pause> Thana. Greek. Sold into the same arena. <pause> Tacita.
 
 NARRATOR
 A level glance from the quiet one was the whole of her greeting.
 
 TIATA
-(nodding to the broad-shouldered one with the warm smile)
-She usually lets her gladius speak for her. <pause> Tove. Rugii, from a long way north of this frontier. Taken by Gothic raiders, traded on to Hasdingi hands, then decided to leave them and wander alone in the woods. <pause>
-
-TIATA
-(nodding to the one already watching the tree line)
-And Tigratavā. <pause> Which is, I realise, a name I've often spoken, but have never heard the story behind.
+She usually lets her gladius speak for her. <pause> Tove. Rugii, from a long way north of this frontier. Taken by Gothic raiders, traded on to Hasdingi hands, then decided to leave them and wander alone in the woods. <pause> And Tigratavā. <pause> Which is, I realise, a name I've often spoken, but have never heard the story behind.
 
 TIGRATAVA
-(faint and dry)
 You've never asked.
 
 TIATA
@@ -687,12 +654,10 @@ That's not an answer.
 TIGRATAVA
 No. It isn't. <pause> Roxolani. One of the Sarmatian peoples. My father led forty riders as auxiliary cavalry for Rome for eleven years. Paid in grain and little else. When a Roman patrol raided a village to the north, the governor decided my father and his riders should pay with their lives for something they didn't do. <pause> I was moving the herd east at the time. Came back to a burned-out camp and forty unburied dead. <pause>
 
-TIGRATAVA
-(with obvious distaste)
+(disgusted)
 There were other family groups I could have joined, but all were confederates of Rome. <pause>
 
-TIGRATAVA
-(brightening a bit)
+(warm)
 I watched these three for the better part of a day before I ever spoke to them. Decided they were worth the trouble before they knew I existed. That's simply how I do things. It served me well enough on my own. It's served well since.
 
 
@@ -710,14 +675,9 @@ NARRATOR
 Thilda considered before answering.
 
 THILDA
-If you travel north along the palisade, you'll find watch-posts, patrols, the occasional supply line worth bleeding. <pause>
-
-THILDA
-(nodding westward, away from the frontier entirely)
-West, the ground changes. Fewer eyes and less discipline. It's harder country to move through safely. To the south, not far from here, is the fort of Lorch, which is right at the point where the palisade meets the wall running east. All the other forts have the frontier on opposite sides; either north and south, or east and west. Lorch has the frontier north and east, so they don't think they need to watch west or south. You'd be surprised how much Rome doesn't watch.
+If you travel north along the palisade, you'll find watch-posts, patrols, the occasional supply line worth bleeding. <pause> West, the ground changes. Fewer eyes and less discipline. It's harder country to move through safely. To the south, not far from here, is the fort of Lorch, which is right at the point where the palisade meets the wall running east. All the other forts have the frontier on opposite sides; either north and south, or east and west. Lorch has the frontier north and east, so they don't think they need to watch west or south. You'd be surprised how much Rome doesn't watch.
 
 TIATA
-(slowly)
 The fort of Lorch. I think we should have a look at that.
 
 NARRATOR
@@ -735,11 +695,7 @@ TIATA
 You found it?
 
 TIGRATAVA
-I found the fort. Stone-built. Real numbers, not a skeleton crew. <pause>
-
-TIGRATAVA
-(looking at Toria)
-It's the one you were imagining, back in Dacia. We can't take the fort like we took the watch station, but the western approach is very loosely patrolled. I think we could make them stop believing that road is safe.
+I found the fort. Stone-built. Real numbers, not a skeleton crew. <pause> It's the one you were imagining, back in Dacia. We can't take the fort like we took the watch station, but the western approach is very loosely patrolled. I think we could make them stop believing that road is safe.
 
 
 
@@ -752,14 +708,12 @@ They crossed the ford at first light, and made their way through to the ridge ov
 What the west side gave up matched everything Tigratavā had reported. Wagons rolled through the gate on that side on a loose, trusting schedule, waved through without a challenge called down from the wall. No patrol crossed that ground all morning. Every patrol that did go out swung east and north instead, walking the line the fort had always watched.
 
 TIGRATAVA
-(watching a wagon roll through unchallenged)
 They simply don't look this way.
 
 NARRATOR
 Tove found ground worth using not far back from the road, on the blind side — a hollow with water close by, and thick cover on three sides.
 
 THILDA
-(once she'd paced the surroundings)
 There's a patrol runs somewhere near this ground. Small. Four men, maybe five. Not part of the northern loop — a stray from it, most likely. If we hold here quiet, we could take it tomorrow morning.
 
 NARRATOR
@@ -798,7 +752,6 @@ Toria held.
 Tiata studied the boy a long moment.
 
 TIATA
-(in workable Latin)
 How long have you served here?
 
 RECRUIT
@@ -862,6 +815,7 @@ TIGRATAVA
 Something came off that wall. Another movement near the foot of the wall, then a third further north, moving into the trees.
 
 TIATA
+(urgent)
 Down. All of you. Now.
 
 
@@ -1063,7 +1017,6 @@ TIATA
 No movement from the fort?
 
 THILDA
-(shaking her head)
 Nothing yet.
 
 TIATA
@@ -1089,7 +1042,6 @@ NARRATOR
 The Praefectus was clearly rattled.
 
 PRAEFECTUS
-(slower this time, to his aide)
 Numbers. I want to know exactly who went out on that patrol, by name, and I want it before I decide anything else.
 
 NARRATOR
@@ -1150,6 +1102,7 @@ One man had stood a rotation two nights past and sworn the gate hinge had compla
 The Praefectus felt the room slipping out from under him.
 
 PRAEFECTUS
+(furious)
 Enough!
 
 NARRATOR
@@ -1191,7 +1144,6 @@ By then the sun was well up, and the household had moved on without him. Men wer
 He found the Praefectus in the middle of it, half into his armour, giving orders.
 
 PRAEFECTUS
-(not looking at him)
 Speak quickly. I've a garrison to move.
 
 NARRATOR
@@ -1200,9 +1152,11 @@ The villicus told him.
 The Praefectus's hands stopped on the strap he'd been buckling. First seven women destroy a patrol. Now Taran was gone from her chamber.
 
 PRAEFECTUS
+(stunned)
 Gone. Where? Since when?
 
 VILLICUS
+(frightened)
 I don't know. Her chamber was empty this morning.
 
 NARRATOR
@@ -1210,9 +1164,6 @@ The Praefectus raised a hand, and the yard went still.
 
 PRAEFECTUS
 Halt it. All of it. Nobody rides west until I know what happened inside my own walls.
-
-
-
 
 NARRATOR
 21 — The Ambush
@@ -1222,7 +1173,6 @@ Marcellus had known his cousin since they were boys, and he had never seen him t
 He didn't argue when the command fell to him. Someone with a clear head needed to ride out west.
 
 PRAEFECTUS
-(gripping his forearm)
 Take what you need. Bring back the dead. Bring back the truth, whatever it turns out to be. I'd rather know.
 
 NARRATOR
@@ -1233,7 +1183,6 @@ There were four bodies, roughly where the lad had said. Marcellus dismounted and
 The wounds were clean. Whoever had done this was skilled, and they hadn't been afraid.
 
 MARCELLUS
-(straightening)
 Recover them. Gently. They rode out as my men. They come home as my men.
 
 NARRATOR
@@ -1246,13 +1195,13 @@ A shout went up from the tree line to the north.
 Marcellus was moving, and four infantrymen fell in around him.
 
 MARCELLUS
-(calling back to his optio)
 Hold the recovery. Cavalry stays with the dead. I'll see what this is.
 
 NARRATOR
 He didn't get thirty paces into the trees when the man leading his file went down — an arrow found his throat, buried to the fletching.
 
 SOLDIER
+(panicked)
 Down! Cover!
 
 NARRATOR
@@ -1285,14 +1234,13 @@ She came unhurriedly through the chaos, a massive curved blade held with two han
 He tried to get to his feet, but a hand closed over his shoulder from behind, and a blade found his throat.
 
 TACITA
-(close to his ear)
 Don't.
 
 NARRATOR
 A second woman appeared at his other side, matching pace as he was hauled to his feet and moved away from the wreckage of his century. She gripped his arm with a power he would never have expected from a woman, and a faint smirk lifted one corner of her mouth.
 
 THANA
-(a faint smirk lifting one corner of her mouth)
+(smug)
 You shaved well this morning, centurion. Don't make us do it again now.
 
 
@@ -1343,7 +1291,6 @@ TORIA
 Four horses down before any of them understood what was happening. I've never seen a line come apart that fast.
 
 TIGRATAVA
-(not looking up from the arrow in her hands)
 They never had a chance to hold anything. They split their own line chasing two shouts that weren't where the real danger was. By the time they went back for the horses, half the century was still in the trees looking the wrong way.
 
 NARRATOR
@@ -1352,7 +1299,7 @@ Tiata sat a little apart, the falx laid flat across her knees. She'd already hea
 It was Thana who turned the talk toward Taran.
 
 THANA
-(tipping her chin at Taran, the old sharpness softened)
+(warm)
 And our newest terror. South side, drawing off half their foot before any of them knew there was a fight. First real work with us, and she puts an arrow through a man's throat before he's gone ten paces into the trees. I'd call that a fair morning's introduction.
 
 TARAN
@@ -1368,7 +1315,6 @@ TOVE
 First time with us, and already better than half the recruits I've ever seen a Roman drillmaster claim credit for.
 
 TARAN
-(turning the yew stave over in her lap)
 I've held a bow longer than I've held anything else. This very one. Just not for three years.
 
 NARRATOR
@@ -1381,7 +1327,7 @@ NARRATOR
 She ran a thumb lovingly along the grain.
 
 TARAN
-(with a hint of satisfaction)
+(satisfied)
 I took it down with my own two hands. It still remembers my draw.
 
 
@@ -1397,7 +1343,6 @@ He had told himself that a commander belonged where he could see the ground his 
 The sun had gone and the sky was darkening. He had been up there since midafternoon, watching the same stretch of trees for hours.
 
 SENTRY
-(pointing into the dark)
 Sir, over there. Coming out of the tree line. Low ground, past the old ford marker.
 
 PRAEFECTUS
@@ -1468,7 +1413,6 @@ The column came on slower than yesterday's had. Men rode close together, foot so
 The recovery went slowly, every man working with a hand on his weapon. A shout went up at one point, and the whole column went still for a full half-minute.
 
 TIGRATAVA
-(murmuring)
 They're jumping at nothing.
 
 TIATA
@@ -1519,7 +1463,7 @@ Taran strung the bow herself that morning, turning it in the light to check the 
 By midday full cloud cover had blocked out the sun, and the wind was coming from the north.
 
 THANA
-(lounging by the fire)
+(amused)
 The Praefectus's silver boy is beginning to tarnish. He's going purple around the edges.
 
 NARRATOR
@@ -1528,7 +1472,7 @@ He was shivering uncontrollably now, but said nothing.
 The light went early under the trees, and before long, he was shivering so hard his teeth were chattering.
 
 MARCELLUS
-(stammering)
+(frightened)
 I'll take it.
 
 NARRATOR
@@ -1547,35 +1491,33 @@ NARRATOR
 She slid the dress down over his head.
 
 TOVE
-(chucking him under the chin)
+(teasing)
 There we are. That's much warmer than virtus, isn't it.
 
 TORIA
+(confused)
 What's virtus?
 
 TOVE
 Virtus? It's a joke.
 
 TORIA
-(baffled)
+(confused)
 I don't get it.
 
 TIGRATAVA
 It's the Romans' idea of what makes a man. They think only men have the ability to act decisively under pressure.
 
 TORIA
-(bursting into laughter)
-He made a decision all right.
+<laugh> He made a decision all right.
 
 THANA
-(between snorts of laughter)
-Virtus! Looks more like a virgin now!
+<snort> Virtus! Looks more like a virgin now!
 
 NARRATOR
 They were all laughing now.
 
 THANA
-(wiping her eyes)
 Better tie it to the birch again. It'll shiver itself out of its sack, otherwise.
 
 
@@ -1610,7 +1552,7 @@ RIDER
 We don't know, sir. We searched as far as—
 
 PRAEFECTUS
-(bellowing)
+(furious)
 You searched. You searched and you come back and tell me you don't know.
 
 RIDER
@@ -1623,11 +1565,10 @@ RIDER
 Sir, the light—
 
 PRAEFECTUS
-(holding the rider's arm)
+(furious)
 I did not ask you the hour. You will turn this province inside out before you tell me a man of mine isn't anywhere. Men don't simply—
 
 RUFINUS
-(touching his arm)
 Praefectus. Let him go, sir. He's told you what there is.
 
 PRAEFECTUS
@@ -1719,7 +1660,6 @@ The Praefectus was first into the clearing, and first to the form on the ground.
 Marcellus's eyes found the Praefectus's and held there a moment, flat and still — without recognition. He said nothing. He made no sound at all, even when the Praefectus said his name.
 
 RUFINUS
-(taking the Praefectus by the arm)
 Come, sir.
 
 NARRATOR
@@ -1741,12 +1681,10 @@ THANA
 I've fought plenty of men who feared dying. This is the first time I've built one that fears living.
 
 TIGRATAVA
-(nodding)
 A man afraid of dying is done costing you anything the moment he's dead, but a man afraid of living spreads it into every room he sits in, for as long as he lasts.
 
 THANA
-(laughing)
-I won't argue that.
+<chuckle> I won't argue that.
 
 TORIA
 I keep thinking about tonight's report. The one the Praefectus has to write now, once his hand stops shaking enough to hold the stylus. What does a man like that even say? I lost a patrol. I lost a woman I kept three years and never once thought could leave. I lost half a century, and now I've lost my cousin's mind. I'd almost pity the wax.
@@ -1767,8 +1705,7 @@ TOVE
 Am I? Rome's whole trick is convincing everyone that who stands over whom can never change. Man over woman. Captor over captive. Citizen over everyone who isn't. Dress one man exactly the way he'd have dressed one of us, tether him exactly the way he tethered Taran, and you haven't just humiliated a centurion. You've shown every man who believed in that order that it isn't fixed. It only looked fixed because nobody had yet had the nerve to turn it around on them.
 
 THANA
-(letting her head fall back against the log, dry snort)
-Maybe not on its head just yet. But we've got it on its knees, at least.
+<snort> Maybe not on its head just yet. But we've got it on its knees, at least.
 
 NARRATOR
 Thilda looked up, glancing south through the dark toward where Lorch lay hidden behind the ridges.
@@ -1780,16 +1717,11 @@ TARAN
 That's exactly what they called it. Genu. The Knee. The officers cursed it every muster. Said a wall with a crook in its leg was twice the trouble to guard.
 
 THANA
-(with a short laugh)
-They were too busy watching the knee to see us coming up behind the hamstring.
+<chuckle> They were too busy watching the knee to see us coming up behind the hamstring.
 
 TARAN
-(eyes narrowing)
-I only care what it's done to a brute who used to hand me a practice blade and call it generous. For three years, he stood there and let his cousin show me off like a hound that had learned to heel. Now half a garrison lies awake wondering if the thing they can't see is standing at their own door. <pause>
-
-TARAN
-(smiling a thin smile with no warmth in it)
-Stand the empire on its head if you want to. I only wanted the one house to know it isn't as safe as it thought.
+(bitter)
+I only care what it's done to a brute who used to hand me a practice blade and call it generous. For three years, he stood there and let his cousin show me off like a hound that had learned to heel. Now half a garrison lies awake wondering if the thing they can't see is standing at their own door. <pause> Stand the empire on its head if you want to. I only wanted the one house to know it isn't as safe as it thought.
 
 NARRATOR
 Tiata had let the whole of it run without steering it. Only now did she weigh in.
@@ -1830,14 +1762,12 @@ PRISCUS
 That's the word I had for it.
 
 CASSIUS
-(tapping a line partway down the sheet)
 The patrol, the century, the missing centurion — that's one enemy, one fight, spread over a few bad days. He writes it plainly enough. A captive escaping in the night is unlikely to be tied to two ambushes and a missing man, yet he seems to think it's all one and the same.
 
 PRISCUS
 Why would Alemanni raiders abduct a single Caledonian woman?
 
 CASSIUS
-(shrugging, turning back to his own table)
 He's lost his cousin. More than a cousin, from the way he writes about him. Grief does strange things to a man.
 
 PRISCUS
@@ -1873,7 +1803,6 @@ CASSIUS
 Alive?
 
 PRISCUS
-(holding the dispatch out)
 Alive. Not right in the head. Read it.
 
 NARRATOR
@@ -1924,7 +1853,6 @@ LIGARIUS
 On what grounds?
 
 PRISCUS
-(leaning over, tapping the sheet in Ligarius's hand)
 The second dispatch. A found man should be a relief. Instead he's a fresh problem. He can't explain the six days nobody moved, the camp still warm with nobody in it, or what's wrong with the man he found. <pause> A man losing his composure over a death, I can understand, but not this.
 
 LIGARIUS
@@ -1951,7 +1879,7 @@ LIGARIUS
 Both.
 
 PRAEFECTUS
-(without shame)
+(defeated)
 Then you already know most of it. Ask what you need. I've nothing left to hide.
 
 
@@ -2023,7 +1951,7 @@ He asked him what he remembered of the six days in the camp of the attackers. Fo
 Ligarius decided to change tack. He stood over Marcellus now and raised his voice.
 
 LIGARIUS
-(raising his voice)
+(angry)
 Does Disciplina mean nothing to you? How can you claim to be a centurion when you allow your men to walk back to camp in disarray and without you? A Roman soldier holds his order even in captivity. How much more a centurion?
 
 NARRATOR
@@ -2036,14 +1964,12 @@ NARRATOR
 He leaned down and spoke directly into Marcellus's ear.
 
 LIGARIUS
-(directly into Marcellus's ear)
 And your Fama is destroyed. Do you have no regard for your father's house? Have you not thought of the man who put his confidence in you? You have brought shame on yourself, and your cousin, the Praefectus, is a ruined man. Do you not care about how your men will remember you?
 
 NARRATOR
 He sat down again, opposite Marcellus, and watched him. For a few moments there appeared to be no response. Then Marcellus lifted his head and looked Ligarius in the eye.
 
 MARCELLUS
-(looking Ligarius in the eye)
 Feminitas outweighs Disciplina. I have seen Virtus in women beyond anything you or I will ever have. Fama has no more substance than the morning mist.
 
 NARRATOR
@@ -2119,11 +2045,10 @@ THANA
 That's it. The boy from the first patrol would have reported seven, and nobody in that second attack would have been able to count anything.
 
 TARAN
-(jaw tight)
+(anxious)
 He'll figure out I'm here, won't he?
 
 TIATA
-(holding Taran's gaze a moment)
 You've left Lorch, that much he knows. But for him to believe that you're still this close, he'll be thinking either he's mad, or you are. <pause> Rome won't attack what it doesn't believe in.
 
 
@@ -2142,7 +2067,7 @@ THANA
 We could have sent it with those courier boys who just left.
 
 TOVE
-(grinning)
+(teasing)
 I must say, it would be nice to have a warm welcome when we visit.
 
 NARRATOR
@@ -2152,7 +2077,6 @@ TARAN
 Tigratavā and I could send messages from both north and south. The same as we did with the century.
 
 THILDA
-(looking to Tiata)
 Better still if we combine it with a patrol strike. What do you say, Tiata?
 
 TIATA
@@ -2171,7 +2095,6 @@ TIGRATAVA
 I know a couple of good vantage points, north and south, where the sentries on the ramparts are easily within striking distance. The wind around sundown is usually from the north-west, so the north shot will probably be the easier of the two. Do you have any preference, Taran?
 
 TARAN
-(thinking for a moment)
 I'd like to try the south shot.
 
 TIATA
@@ -2186,7 +2109,6 @@ TOVE
 There's a second part to this, if you want it. They've been in this camp twice now. If we accompany tonight's strike with a camp shift, they won't know where to look for us next.
 
 TIATA
-(considering that)
 You might be onto something there. Any suggestions of where to go?
 
 TOVE
@@ -2213,7 +2135,7 @@ Taran dropped from the branches overhead with a scream that even caught Tiata of
 One man at the rear suddenly felt cold steel at his throat and a harsh rasp in his ear.
 
 TACITA
-(harsh rasp)
+(cold)
 Stay.
 
 NARRATOR
@@ -2230,7 +2152,6 @@ He began walking immediately, and Tacita silently fell in behind him.
 Toria's forearm had taken a blade, deeper than she'd first thought. Tove noticed it first, and immediately attended to her.
 
 TOVE
-(already binding the arm)
 You'll live. But you're done for today.
 
 NARRATOR
@@ -2251,7 +2172,6 @@ Both women were already out of sight before a shout could be raised on either wa
 They came into the new camp after dark, Tacita first, followed by the other two pairs. Toria sat close to the fire, her arm bound and resting across her lap, watching the others settle.
 
 TIGRATAVA
-(dropping to sit)
 Four on the road. One north, one south. All in less time than it takes to walk a survivor through a gate.
 
 THANA
@@ -2280,10 +2200,11 @@ The Praefectus was on his feet and moving toward the yard with Ligarius close be
 Men were running toward the north rampart stair. Others were running toward the south. A knot of soldiers stood crowding around the eastern gate, and a runner was crossing the open ground at a sprint, heading directly for the Praefectus.
 
 RUNNER
-(out of breath)
+(panicked)
 Sir. North wall. A sentry's down. Arrow. From the north-east ridge.
 
 SECOND SOLDIER
+(panicked)
 South wall the same, sir. Both of them, struck at the same moment.
 
 NARRATOR
@@ -2297,7 +2218,7 @@ PRAEFECTUS
 Report.
 
 SOLDIER
-(halting)
+(frightened)
 Five of us went out on the eastern loop. We didn't come back on time. They were waiting for us on the bend before the ford. I'm the one they sent back with a message.
 
 PRAEFECTUS
@@ -2398,11 +2319,7 @@ THANA
 They're headed for the old site.
 
 TIATA
-They are indeed. <pause>
-
-TIATA
-(turning to Tove)
-You had us move camp yesterday. What did you see that I didn't?
+They are indeed. <pause> You had us move camp yesterday. What did you see that I didn't?
 
 TOVE
 I really don't know. <pause> I just didn't like how quiet it had been.
@@ -2423,11 +2340,7 @@ NARRATOR
 They talked through it standing where they were — the gate, the granary, the stables. It was Tigratavā who finally had an idea that might work.
 
 TIGRATAVA
-There are two ridges to the north that look straight down into the yard. I've marked them before. <pause>
-
-TIGRATAVA
-(nodding toward the fort)
-Look at the glow coming off that compound. They don't have that many regular sconces. Not for an ordinary watch. To get that many men and horses moving in the pitch dark, they've had to drag out every torch in the stores and stick them wherever they'd hold.
+There are two ridges to the north that look straight down into the yard. I've marked them before. <pause> Look at the glow coming off that compound. They don't have that many regular sconces. Not for an ordinary watch. To get that many men and horses moving in the pitch dark, they've had to drag out every torch in the stores and stick them wherever they'd hold.
 
 TIATA
 Temporary torches, you think?
@@ -2445,11 +2358,7 @@ TIATA
 Of course you are. I needn't have asked.
 
 TIGRATAVA
-No harm in certainty. <pause>
-
-TIGRATAVA
-(turning to Taran)
-Do you think you could snap some handles, too?
+No harm in certainty. <pause> Do you think you could snap some handles, too?
 
 NARRATOR
 Taran began to collect her gear.
@@ -2485,6 +2394,7 @@ The yard settled quickly once the dust from the column's departure cleared. What
 A short time later, he was in the record room, going through the week's requisitions with the clerk, when the first shout was raised.
 
 SOLDIER
+(panicked)
 Fire!
 
 NARRATOR
@@ -2515,7 +2425,6 @@ It couldn't be the column. They'd barely been gone an hour — nowhere near long
 The Alemanni had been pressing this whole stretch of frontier for a season now. Other forts along the line had gone the same way — overrun in an hour, garrisons that should have held for at least a day were gone before help could reach them. Draco had seen some of the reports. Now, with more than half the garrison outside the walls and the remnant fighting fires, it looked exactly like the kind of attacks those reports described.
 
 DRACO
-(moving for the rampart stair)
 Archers! Get me archers on that wall, now!
 
 NARRATOR
@@ -2542,7 +2451,7 @@ NARRATOR
 Nobody heard him over the shouting — a second volley, closer to the mark this time, and another man screaming as his horse went down beneath him.
 
 PRAEFECTUS
-(standing in his stirrups, both arms up, roaring)
+(desperate)
 CEASE! It's the Praefectus! Hold your arrows — it's the column, it's your own men—
 
 NARRATOR
@@ -2568,8 +2477,7 @@ NARRATOR
 Below, a second volley found its mark, and even at this distance the sound of the column breaking apart in confusion carried up to them — horses screaming, men shouting.
 
 THANA
-(laughing)
-We didn't do that part.
+<laugh> We didn't do that part.
 
 TIATA
 No. They managed that bit themselves.
@@ -2585,7 +2493,6 @@ It took another volley, and a fourth horse screaming down under its rider, befor
 By the time the gate opened, Draco was there to meet him, soot-blackened and drenched.
 
 DRACO
-(voice steady)
 Sir. Seven fires. Nobody saw a one of them start. The stables are gone. The stores and the armoury are half destroyed.
 
 PRAEFECTUS
