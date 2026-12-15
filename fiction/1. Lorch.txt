@@ -2,14 +2,14 @@ NARRATOR
 The Fall of Lorch
 When Rome was Hamstrung in two thirty-three AD
 
-The first chapter is called The Lion.
+<throat-clearing> The first chapter is called The Lion.
 Sand kicked up as Thana and Toria closed the distance...
 
 TORIA
-That's nonsense! That sand was so sodden with blood by that time of the afternoon that it didn't kick up. If it wasn't caked hard and black, it was still slippery.
+<snort> That's nonsense! That sand was so sodden with blood by that time of the afternoon that it didn't kick up. If it wasn't caked hard and black, it was still slippery.
 
 THANA
-Not quite, you could kick it up if you wanted to, but my mission that afternoon was to kill you.
+Not quite, you could kick it up if you wanted to, <chuckle> but my mission that afternoon was to kill you.
 
 TORIA
 You wouldn't have had a chance.
@@ -18,6 +18,7 @@ THANA
 You're quite right there. No chance I'd waste my time killing you when the lion came stalking in.
 
 TORIA
+(tense)
 I heard the iron rattle before the crowd did. The heavy gate at the far end of the ring jerked open, and out it came—gaunt, starved, yellow eyes, ribs showing through the hide like slats on an old fence.
 
 THANA
@@ -33,10 +34,12 @@ TORIA
 We'd done the paired kills before. We knew the drill without looking at each other. You'd split the beast's sightline; you'd take the blind quarter. The moment its head locked onto you, I hit its flank at a dead run.
 
 THANA
+(smug)
 You hacked into the hindquarters. Loud, sloppy work.
 
 TORIA
-The falcata went in to the curve, Thana! Bone stopped it. It took the muscle off the hip, and that brute let out a scream that shook the stones. It whipped around so fast the mane slapped my face. Jaws snapped shut right where my ribs had been half a heartbeat earlier.
+(indignant)
+The falcata went in to the curve, Thana! Bone stopped it. It took the muscle off the hip, and that brute let out a scream that shook the stones. <sharp intake> It whipped around so fast the mane slapped my face. Jaws snapped shut right where my ribs had been half a heartbeat earlier.
 
 THANA
 And when it turned to snap at you, the ribs on its right side stretched wide open.
@@ -45,19 +48,22 @@ TORIA
 You were already there.
 
 THANA
-It had no other way to turn. The chest was exposed, the lung was right behind the shoulder. I put the xiphos between the fifth and sixth ribs, buried it to the hilt, and leaned my shoulder into the pommel. It was dead before the blood reached the sand.
+It had no other way to turn. The chest was exposed, the lung was right behind the shoulder. I put the xiphos between the fifth and sixth ribs, buried it to the hilt, and leaned my shoulder into the pommel. <short pause> It was dead before the blood reached the sand.
 
 TORIA
+(excited)
 It dropped right across my feet. Twitched once, and that was it. Not even a minute from the gate opening to the beast dying.
 
 THANA
 And the arena went quiet for two breaths, then tore the roof off with shouting. Thousands of Roman citizens on their feet, screaming for the two gladiatrices who just ruined the slaughter they'd paid an entry coin to watch.
 
 TORIA
+(amused)
 I was covered in its gore from chin to knee. I looked up at the editor's box. Servius was standing at the railing, white as a sheet, both hands gripping the marble like he was about to vomit.
 
 THANA
-I raised my xiphos straight toward him. Let him see the blood dripping off the point. He had paid good coin to see one of our corpses carried out through the gate of death. Showing him a dead lion instead was the finest thing I'd done in three years.
+(triumphant)
+I raised my xiphos straight toward him. Let him see the blood dripping off the point. <dry chuckle> He had paid good coin to see one of our corpses carried out through the gate of death. Showing him a dead lion instead was the finest thing I'd done in three years.
 
 TORIA
 We didn't wait for the attendants. We turned our backs on the crowd and walked straight into the vomitorium.
@@ -66,7 +72,8 @@ THANA
 Beneath the stands, it was pure panic. A loose beast in the middle of a bout is an execution sentence for the slave who held the keys. Handlers were screaming, running up and down the service corridors with iron hooks and torches, looking for whoever pulled the bolt. Guards who should have been stationed at the gates had run down into the pit to cover their own necks.
 
 TORIA
-Nobody looked at us. We still had our swords out, blood drying on our fingers, walking right past the racks where they keep the nets. And then, at the mouth of the low corridor leading to the pens, there she was.
+(awed)
+Nobody looked at us. We still had our swords out, blood drying on our fingers, walking right past the racks where they keep the nets. <short pause> And then, at the mouth of the low corridor leading to the pens, there she was.
 
 THANA
 Full bronze. Greaves buckled, quiet as stone, holding a legionary's gladius she'd quietly lifted from the guard rack. Three years in that compound, and not once had Servius heard her utter a single syllable, nor make a sound when she moved. She didn't speak then, either.
@@ -75,15 +82,18 @@ TORIA
 She didn't need to. She just stood there in the torchlight and raised two fingers toward the outer passage.
 
 THANA
+(impressed)
 That was the moment I understood. A starved lion doesn't unlatch its own cage. While Servius was marching us into the sand to kill each other, Tacita had slipped down into the beast corridor, pulled the pin, and emptied every guard post between the cells and the street.
 
 TORIA
+(delighted)
 She traded Servius a dead lion for an open gate.
 
 THANA
 She turned her back, didn't wait to see if we were clever enough to follow, and stepped into the dark. And we were right behind her.
 
 TORIA
+(excited)
 Out the service door into the cool night. We had maybe a hundred paces before the shouts started behind us—hobnailed boots hammering cobblestones. Servius must have finally found his beast cages empty.
 
 THANA
@@ -93,6 +103,7 @@ TORIA
 Down a chute barely wide enough for our shoulders, under lines of rotting salt-fish, and straight over a courtyard wall. I took the coping stone at a dead run, cleared the drop, and didn't even look back to see if you two were still on my heels.
 
 THANA
+(teasing)
 I was right beside you. You clipped the wall with your heel, Toria. Clumsy.
 
 TORIA
@@ -102,7 +113,7 @@ THANA
 You didn't even brake.
 
 TORIA
-Brake? For two city watchmen? The first one hadn't even leveled his point before my falcata caught him across the throat. I rolled my wrist on the follow-through and took the second across the jugular with the back-stroke. Blood hit the wall before either man touched the stones.
+<scoff> Brake? For two city watchmen? The first one hadn't even leveled his point before my falcata caught him across the throat. I rolled my wrist on the follow-through and took the second across the jugular with the back-stroke. Blood hit the wall before either man touched the stones.
 
 THANA
 A third idiot rounded the corner at a dead sprint right behind them. He saw two corpses drop, panicked, and swung high with an arming sword. Wide, wild stroke.
@@ -111,16 +122,17 @@ TORIA
 You stepped right into his teeth.
 
 THANA
-Why back away from a dead man? He'd committed his weight to the swing; he couldn't check it. I took one half-step inside the arc, put the xiphos into his ribs right under the shoulder, and let his own momentum drive the steel in to the crossguard. He was dead before his knees gave out. Pure comedy.
+Why back away from a dead man? He'd committed his weight to the swing; he couldn't check it. I took one half-step inside the arc, put the xiphos into his ribs right under the shoulder, and let his own momentum drive the steel in to the crossguard. <short pause> He was dead before his knees gave out. Pure comedy.
 
 TORIA
+(tense)
 More boots were pounding down the lane, torches throwing orange flares against the plaster. That was when Tacita shoved us both sideways into a gap between two tenements so narrow my armour scraped off stone on both sides.
 
 THANA
 Straight into the tanners' quarter.
 
 TORIA
-Gods, the stench. Stagnant vats, piss, rotting goat hides hanging from every beam. Water splashing over our shins, half of it foul runoff from the scrapers.
+<groan> Gods, the stench. Stagnant vats, piss, rotting goat hides hanging from every beam. Water splashing over our shins, half of it foul runoff from the scrapers.
 
 THANA
 A watchman with clean linen and polished bronze isn't going to wade through tanners' slop in the pitch dark. They stopped at the mouth of the alley, waving torches and shouting insults into the mist. By the time they thought to skirt around it, we were already at the city's outer perimeter.
@@ -147,21 +159,24 @@ TORIA
 The night before was running and hacking to get clear. That morning in the scrub was different. We had time. We had cover.
 
 THANA
-Four men went into the thicket expecting three runaway slave girls. Four men stayed in the thicket. And Byzantium didn't even know they were missing until midday.
+Four men went into the thicket expecting three runaway slave girls. Four men stayed in the thicket. <short pause> And Byzantium didn't even know they were missing until midday.
 
 TORIA
-Three weeks over the Haemus mountains. Limestone scree sliding under our sandals, goat tracks hanging over sheer drops, and not a single hot meal that didn't come off a dead Roman sentry's belt.
+(weary)
+<exhale> Three weeks over the Haemus mountains. Limestone scree sliding under our sandals, goat tracks hanging over sheer drops, and not a single hot meal that didn't come off a dead Roman sentry's belt.
 
 THANA
 Mountain sentries are lazy. The wind screams through those ravines so loud a man doesn't hear a blade leaving its scabbard until the iron is already against his windpipe. It was tidy work. We ate their grain, lifted three decent shields, and kept moving.
 
 TORIA
+(bleak)
 Until the rock gave way to this endless yellow ocean.
 
 THANA
 The steppe. Flat earth, dry gullies, grass bleached dry by the sun, stretching all the way to the Danube. Nowhere to hide. If you stand upright, a rider can spot you from five miles out. So we took to the washes, belly-crawling through the dirt like adders.
 
 TORIA
+(eager)
 And we found meat. Six auxiliaries and a junior officer marching west along the dirt trail, kicking up dust like they owned the province. We slid down into that dried-out creek bed, matched their pace stride for stride under the rim, and waited for the trail to bend.
 
 THANA
@@ -171,12 +186,14 @@ TIGRATAVA
 You were standing in the wrong wind. They would have smelled you before they saw you.
 
 TORIA
+(offended)
 Nobody sneaks up on me!
 
 THANA
-She didn't sneak, Toria. She just walked her mare right up to the lip behind our heads while you were drooling over Roman throats. Not a pebble dropped. Tacita didn't even twitch—she just turned her blade point-up toward the sky and waited.
+She didn't sneak, Toria. <chuckle> She just walked her mare right up to the lip behind our heads while you were drooling over Roman throats. Not a pebble dropped. Tacita didn't even twitch—she just turned her blade point-up toward the sky and waited.
 
 TORIA
+(indignant)
 Who asks for advice from a stranger on a ridge? We'd carved a bloody path all the way from the Kynegion arena to the Danube border without anyone holding our hands! I looked up at her—bronze-edged lamellar armour, gorytos on her hip, looking at us like we were three stray dogs caught in a ditch.
 
 TIGRATAVA
@@ -210,6 +227,7 @@ THANA
 One archer above, three blades below, and the wind blowing the dust straight into Roman eyes. The outcome was settled before we even climbed out of the ditch.
 
 TORIA
+(grumpy)
 We walked out of those mountains on our own two feet, with blisters the size of denarii and our boots falling apart.
 
 TIGRATAVA
@@ -222,12 +240,13 @@ TORIA
 Who was complaining? We hit those two courier stations at dusk, clean as a whistle! Smashed the door, took six grain sacks, lifted heavy winter sheepskins, and walked out with three solid Roman cavalry mounts. One for each of us.
 
 THANA
-A tidy trade. A few dead couriers in exchange for three horses and enough oats to last through the frosts. That was when Tigratavā decided we were ready to freeze our ribs off.
+A tidy trade. A few dead couriers in exchange for three horses and enough oats to last through the frosts. <short pause> That was when Tigratavā decided we were ready to freeze our ribs off.
 
 TIGRATAVA
 By midwinter, the steppe runs out of game and Roman patrols pull back into their garrisons. If you want to cross the Danube without galleys ramming you in the current, you wait for the deep freeze. The river had frozen solid—two feet of black ice stretching from bank to bank.
 
 TORIA
+(tense)
 Leading four horses across a sheet of ice in the dead of night under a full moon. Every time a hoof struck a rut, the whole river groaned under our boots like a dying giant. Freezing mist so thick you couldn't see your own hand on the lead rope.
 
 TIGRATAVA
@@ -240,6 +259,7 @@ TIGRATAVA
 I went ahead on point, keeping downwind along the timberline. Half a mile past the second ridge, I caught the smell of cold iron and fresh blood. One woman. Standing dead centre of the mountain road.
 
 TORIA
+(grumpy)
 You were gone an hour. We were freezing in a hollow holding the mounts when you slid back through the boughs.
 
 TIGRATAVA
@@ -273,6 +293,7 @@ TIATA
 It wasn't for want of caring. I wanted the next one to see him.
 
 TORIA
+(angry)
 You said it with that flat, arrogant bite, just like you did then. My hand went straight to the falcata on my hip. Nobody sneers at me on a frontier track, Dacian or Roman. I had half a mind to clear the road myself—
 
 THANA
@@ -294,16 +315,18 @@ TIATA
 I took one look at your beasts. Ribs showing through their winter coats, hocks trembling from two hours of slogging through drifts. Four women who knew how to kill, but didn't know the first thing about keeping a mount alive in Dacian snow. I told you I had a camp half an hour out, and that you'd better rest your horses before you broke their wind.
 
 TORIA
+(amused)
 And then you swung up onto that big mountain cob of yours and rode off into the pines! Didn't even look over your shoulder to see if we were following!
 
 TIATA
 Why look back? The living follow the trail; the dead stay in the drifts. If you had the sense to cross the Danube, you had the sense to want dry firewood.
 
 THANA
-Your camp was well-kept, I'll grant you that. Dry pine stacked out of the wet, clean spring water running under thin ice, and a low, smokeless fire in a sunken hollow. Not a scrap of ash trailing above the spruce trees for a patrol to spot. We sat around that flame, ate hot grain, and watched you turn that curved falx over on your knees like it was your baby. It was about the first time in my life that something really annoyed me. I decided to needle you to see what reaction I'd get, so I said, Do you kill Roman surveyors for sport, or is there a cause behind it? I got a reaction all right!
+Your camp was well-kept, I'll grant you that. Dry pine stacked out of the wet, clean spring water running under thin ice, and a low, smokeless fire in a sunken hollow. Not a scrap of ash trailing above the spruce trees for a patrol to spot. We sat around that flame, ate hot grain, and watched you turn that curved falx over on your knees like it was your baby. It was about the first time in my life that something really annoyed me. I decided to needle you to see what reaction I'd get, so I said, Do you kill Roman surveyors for sport, or is there a cause behind it? <dry chuckle> I got a reaction all right!
 
 TIATA
-I wouldn't call it a reaction. It was a response. I merely told you that there's a province behind it. One hundred and thirty years of one. A survey team takes six men—two to measure, four with spears to guard the stakes. They walk the old ridges, hammer iron-capped pins into the soil, and draw lines on sheepskin. Then the parchment goes south to Rome, and land my ancestors bled over gets handed to some retired auxiliary decurion who's never set foot in the snow. That's how a people disappears. Not in a day. Stone by stone, until the name on the map is the only Dacian thing left.
+(cold, angry)
+I wouldn't call it a reaction. It was a response. I merely told you that there's a province behind it. One hundred and thirty years of one. A survey team takes six men—two to measure, four with spears to guard the stakes. They walk the old ridges, hammer iron-capped pins into the soil, and draw lines on sheepskin. Then the parchment goes south to Rome, and land my ancestors bled over gets handed to some retired auxiliary decurion who's never set foot in the snow. <short pause> That's how a people disappears. Not in a day. Stone by stone, until the name on the map is the only Dacian thing left.
 
 THANA
 A very fine speech. But boundary lines don't bleed.
@@ -312,19 +335,21 @@ TIATA
 You asked like someone who proudly had no cause at all, Greek. You wore your skill like a crown you hadn't earned. I've met Roman officers who carried themselves the exact same way—smug, untouchable, convinced the world owed them an easy path. They usually die the first time they meet someone who earned what they carry, and I told you so.
 
 THANA
+(angry)
 I'll tell you, that made my blood boil. I was seething, and hissed, You don't know anything about what I earned.
 
 TIATA
 That's why I said, Then tell me.
 
 THANA
-Yeah. <pause> That's when the history came tumbling out. I said I wasn't born to a cage. My family had standing—not wealth, but standing, in a town on the coast that many thought too small for pirates to bother with. We were wrong about that. I was fourteen. They didn't take the town. A dozen men came ashore at night, took what they could carry that breathed, and were gone before anyone could raise an alarm.
+(quiet, bitter)
+Yeah. <pause> That's when the history came tumbling out. I said I wasn't born to a cage. My family had standing—not wealth, but standing, in a town on the coast that many thought too small for pirates to bother with. <exhale> We were wrong about that. I was fourteen. They didn't take the town. A dozen men came ashore at night, took what they could carry that breathed, and were gone before anyone could raise an alarm.
 
 TIATA
 I asked if you'd been taken to the market at Thessalonica, but you said it was somewhere smaller.
 
 THANA
-It didn't matter. What mattered was that the man who bought me didn't buy me for my arms or my back. He watched me for one day and he told his overseer I'd last longer than the fighters twice my size, because I wasn't going to make the mistake of fighting fair. He was right. Eleven bouts. Eleven women who thought strength was the only thing that mattered in that sand, and eleven times I let them believe it right up until it killed them.
+It didn't matter. What mattered was that the man who bought me didn't buy me for my arms or my back. He watched me for one day and he told his overseer I'd last longer than the fighters twice my size, because I wasn't going to make the mistake of fighting fair. <bitter chuckle> He was right. Eleven bouts. Eleven women who thought strength was the only thing that mattered in that sand, and eleven times I let them believe it right up until it killed them.
 
 TIATA
 I challenged you about your arrogance, but you said it wasn't arrogance.
@@ -339,11 +364,10 @@ TORIA
 You were up before the sun even cleared the ridges.
 
 TIATA
-Waiting on the sun in a Dacian winter is how people freeze to death in their sleep. The wood was dry, the fire was stoked, and food was hot before any of you even stirred. You were guests in my camp, but you weren't tourists. That's why I asked the question.
-
-Where are you headed?
+Waiting on the sun in a Dacian winter is how people freeze to death in their sleep. The wood was dry, the fire was stoked, and food was hot before any of you even stirred. You were guests in my camp, but you weren't tourists. That's why I asked the question. Where are you headed?
 
 TORIA
+(sheepish)
 We didn't know! We started out running. Byzantium wasn't exactly going to invite three escaped gladiatrices back for dinner.
 
 THANA
@@ -353,15 +377,14 @@ TORIA
 The cuts add up!
 
 THANA
-They add up to nothing. It's like swatting horseflies off an ox.
+<scoff> They add up to nothing. It's like swatting horseflies off an ox.
 
 TORIA
+(fierce)
 Not if you hit the right spot! I told her then, and I'd say it again tonight, there are garrisons out past where anyone bothers to look. Undermanned, forgotten frontier posts rotting away at the edge of the world. You hit one of those—hit it hard enough, in the right place—and it's not a supply raid anymore. It's a message that travels further than we do.
 
 TIATA
-I remember looking across the pot at you. Leaning forward, teeth bared, ready to burn the world down with one short sword.
-
-You mean to make the empire flinch.
+I remember looking across the pot at you. Leaning forward, teeth bared, ready to burn the world down with one short sword. You mean to make the empire flinch.
 
 TORIA
 I mean to make it bleed somewhere it can't hide the wound.
@@ -373,7 +396,7 @@ TIATA
 Which is why I told you flat, That's not a plan. That's an appetite with a direction.
 
 TORIA
-I hated that line.
+<groan> I hated that line.
 
 TIATA
 Because it was the truth. An appetite isn't nothing—most people don't even manage that much. Most people just crawl into a ditch and wait to be told what to do. But hunger doesn't take down an auxiliary cohort.
@@ -384,6 +407,7 @@ THANA
 The surveyors.
 
 TIATA
+(bitter)
 The surveyors. Two men with chains and measuring stakes, four with spears, carving up land that didn't belong to them. I told you I wouldn't mind the company while I finished it.
 
 A survey team is six men. Two to stretch the ropes and take the sightings, four with spears to keep their hands warm. They were working their way along the old boundary ridge, moving from one moss-covered marker to the next.
@@ -393,6 +417,7 @@ Just six men. You made it sound like an army.
 
 TIATA
 An army takes ground and leaves. Surveyors are worse. They measure the earth so Rome can give it away to men who've never bled for it—veterans owed land for twenty years of marching, magistrates owed political favours in the capital. Once an iron pin goes into the dirt and a clerk scratches a mark on calfskin, the land stops belonging to the people who were born on it. That's how a province dies. Stone by stone.
+
 So we scouted an hour ahead of their line. And when we reached the crest, I didn't waste time pretending I knew the brush better than someone who was born in a saddle. I looked at Tigratavā and asked where she'd put us.
 
 TIGRATAVA
@@ -414,19 +439,22 @@ TIATA
 While we took the stones. The younger surveyor tried to bolt with his satchel—the falx caught him across the spine before he cleared five paces. But the older one didn't run.
 
 TORIA
+(haunted, sad)
 Grey at the temples. Heavy wool cloak, hands empty, kneeling right in the slush over an oak stake he'd been hammering into the dirt beside the stone. He looked up at me coming at him with the falcata, and he didn't even lift an arm to shield his face. Just knelt there and mumbled in Latin.
 
 TIATA
 You didn't drop him immediately. You paused half a breath before the iron took his neck. And when he hit the snow, you stood over him looking like you'd seen a ghost from your own cradle. I asked if you understood what he said.
 
 TORIA
+(bitter)
 I understood every syllable. He said, It isn't personal. I only walk the lines.
 
 THANA
 They always say that.
 
 TORIA
-A Roman officer said the exact same words to my village in Hispania. Different dialect. Same rotten meaning. I was small—small enough that nobody bothered explaining why the legionaries were setting fire to the thatch. My mother's voice just stopped in the middle of a scream. I don't remember the march to the coast, or the hold of the slave ship, or the market block. Just that I was quick, healthy, and worth more alive in a sand pit than dead in the ashes of my home. That was the whole of Rome's mercy.
+(raw, furious)
+A Roman officer said the exact same words to my village in Hispania. Different dialect. Same rotten meaning. <halting breath> I was small—small enough that nobody bothered explaining why the legionaries were setting fire to the thatch. My mother's voice just stopped in the middle of a scream. <short pause> I don't remember the march to the coast, or the hold of the slave ship, or the market block. Just that I was quick, healthy, and worth more alive in a sand pit than dead in the ashes of my home. That was the whole of Rome's mercy.
 
 TIATA
 And the surveyor was doing the very same thing.
@@ -435,9 +463,7 @@ TORIA
 He was walking the line so Rome doesn't have to look at the blood! Somebody south of the mountains decides an entire people shouldn't exist anymore, and poor old grey-haired bastards like him just carry the wooden mallet and say it isn't personal! I know that walk. I've been the thing crushed at the end of it.
 
 TIATA
-Which is why I reached down into the red snow, took that half-driven stake in both hands, and ripped it out of the ground.
-
-I threw it as far into the pines as my arm could manage. Let their magistrates wait in Rome with their empty sheepskins. Those boundary stones stayed right where my ancestors carved them.
+Which is why I reached down into the red snow, took that half-driven stake in both hands, and ripped it out of the ground. I threw it as far into the pines as my arm could manage. Let their magistrates wait in Rome with their empty sheepskins. Those boundary stones stayed right where my ancestors carved them.
 
 TORIA
 We got back to the hollow before full dark. Tacita had the fire laid before I'd even finished unbuckling my greaves—dry kindling, three larger logs set in a wedge, flame catching without a single puff of grey smoke. Not a wasted motion. She never snapped a branch too loud. She never fumbled a flint.
@@ -455,32 +481,38 @@ TIATA
 And I held my hand up to stop you. I didn't ask to be cruel. But that kind of discipline isn't something a person is born with. It's forged. Hammered into the bone until there's nothing soft left. I told her flat, You don't speak because you've decided against it. Not because you can't.
 
 TORIA
+(tense)
 The whole camp went cold as iron. Even the horses stopped chewing. I thought Tacita was going to draw on her right across the embers.
 
 TACITA
-I told you that I was always quiet.
+(guarded)
+<throat-clearing> I told you that I was always quiet.
 
 THANA
 Hearing her voice for the first time… it sounded like a door opening that had been rusted shut for a decade. Raw. Every syllable dragged out by its teeth.
 
 TIATA
+(gentle)
 I told her the truth, quiet is nature, but silence like hers is an iron wall. I asked what made the difference, and... <pause>
 
 Yeah, she told us.
 
 TACITA
-My father owed a debt he could not pay.
-He found a way to pay it that did not cost him anything he valued.
-Rome bought what he sold.
+(numb)
+My father owed a debt he could not pay. <short pause>
+He found a way to pay it that did not cost him anything he valued. <halting breath>
+Rome bought what he sold. <short pause>
 That was all there was to tell.
 
 TIATA
 That was enough. You didn't need to say more.
 
 TORIA
-Gods. It still gives me a shiver, even now.
+(shaken)
+<exhale> Gods. It still gives me a shiver, even now.
 
 THANA
+(disgusted)
 Sold by your own blood to settle a Roman tax ledger. And tossed into Servius's kennels because a daughter wasn't worth the silver.
 
 TIATA
@@ -514,6 +546,7 @@ THANA
 Nine men asleep on straw pallets. Some of them reached for their tunics before they reached for their swords. You don't need a strategy when men are stumbling over their own bedrolls in the pitch dark. Toria took the left bunks, Tiata took the right, and I stood in the doorway to catch the ones who tried to bolt.
 
 TORIA
+(excited)
 They were dead before they even understood they were under attack! Blood soaking into the blankets, boots slipping on the floorboards. Nine men down in the time it takes to draw twenty breaths, and not a single shout made it past the palisade.
 
 TIGRATAVA
@@ -532,6 +565,7 @@ TIATA
 From the road, it looked completely untouched. A courier rides past, waves to the rampart, sees no smoke, and assumes the watch is doing its duty. Days pass. Then a week.
 
 TORIA
+(amused)
 And all that time, nine dead legionaries are rotting in their beds.
 
 TIATA
@@ -544,13 +578,16 @@ TIGRATAVA
 Until I caught the smoke. Half a mile through the spruce, tucked in a hollow. One woman, dressing a wild boar over a spit. Quilted leather, tall boots, and a wolf-fur collar at the throat. Not a Gothic brooch on her, and no kinship markers anywhere near the clearing.
 
 TOVE
-And you sat on a dead spruce trunk for a full hour watching me cut pork!
+(teasing)
+<laugh> And you sat on a dead spruce trunk for a full hour watching me cut pork!
 
 TIGRATAVA
+(defensive)
 I was reading the perimeter. A lone woman carving up three hundred pounds of meat in the middle of Gothic territory is either bait for an ambush or someone looking to die. You didn't look up once. I thought either you hadn't noticed me—unlikely—or you'd decided one watcher in the boughs wasn't worth spoiling dinner over.
 
 TOVE
-Noticed you? Tigratavā, you're good, but you smell like horse leather and dried mutton! I could hear your bay mare shifting her hooves two hundred paces back. I kept carving because a boar doesn't skin itself, and I was wondering how long you were going to freeze your breeches off before you came down and asked for a rib.
+(cheerful)
+Noticed you? Tigratavā, you're good, but you smell like horse leather and dried mutton! <chuckle> I could hear your bay mare shifting her hooves two hundred paces back. I kept carving because a boar doesn't skin itself, and I was wondering how long you were going to freeze your breeches off before you came down and asked for a rib.
 
 TORIA
 We walked into that clearing with our hands on our hilts, ready for fifty Goths to come howling out of the brush. And she just looks up from the grease, wipes her knife on her leather breeches, and smiles like she'd invited us for a midwinter feast!
@@ -568,7 +605,7 @@ TIATA
 You don't meet many women alone in those woods who speak Latin that clean. I asked where a Rugian ended up so far south of the Baltic Sea.
 
 TOVE
-Lovely cold water, bitterly cold winters. Beautiful coast. Rome never once bothered sending an eagle up there—nothing to conquer but ice, seal fat, and people who like freezing. But the Goths wanted it. They raided south, swept through our villages, and dragged half of us away in ropes.
+Lovely cold water, bitterly cold winters. Beautiful coast. Rome never once bothered sending an eagle up there—nothing to conquer but ice, seal fat, and people who like freezing. <short pause> But the Goths wanted it. They raided south, swept through our villages, and dragged half of us away in ropes.
 
 TORIA
 And traded you to the Vandals.
@@ -580,7 +617,7 @@ THANA
 They made a mistake.
 
 TOVE
-A very loud mistake. I waited until they left the camp unguarded during a horse deal, broke two heads with an iron spit, lifted my axe, and walked into the trees. I'd been living off the woods long enough that I'd given up on finding company worth keeping—until five armed women tried to tiptoe through my timber.
+A very loud mistake. <chuckle> I waited until they left the camp unguarded during a horse deal, broke two heads with an iron spit, lifted my axe, and walked into the trees. I'd been living off the woods long enough that I'd given up on finding company worth keeping—until five armed women tried to tiptoe through my timber.
 
 THANA
 I offered you a simple trade, trade one kind of alone for a different kind.
@@ -595,6 +632,7 @@ THANA
 Didn't say a word. Just drew her gladius, held her arm dead-level with the ground, and turned her shoulder until the point was aimed straight into the setting sun.
 
 TOVE
+(warm)
 Due west. Right toward the Leemess. I looked at that blade, looked at the five of you, and said, West. That suits me fine.
 
 I'll say this for Tiata's mount, that mare was built like a stone barn. Carrying two grown women across three hundred leagues of soggy spring grass, and she barely broke a lather.
@@ -603,7 +641,8 @@ TIATA
 She was bred for mountain scree, not Roman parades. Though having you bouncing on her rump behind my saddle didn't do her temper any favours.
 
 TOVE
-I kept your back warm! And those Iazyges horsemen on the ridges didn't know what to make of us. Six women riding in a file, half of us in bronze, armed to the eyebrows, trotting right across their open grazing lands.
+(proud, cheerful)
+<laugh> I kept your back warm! And those Iazyges horsemen on the ridges didn't know what to make of us. Six women riding in a file, half of us in bronze, armed to the eyebrows, trotting right across their open grazing lands.
 
 TIGRATAVA
 They didn't bother us because six armed women who aren't driving cattle aren't a threat. To them, we were just an oddity. But once the plains crumpled into timber and we hit the Danube again, the game changed. Late spring. The river was running high, brown, and violent with snowmelt coming down from the Alps.
@@ -615,15 +654,18 @@ TIATA
 They don't love Rome, but they love Roman wheat and silver subsidies. If an auxiliary prefect across the water offers five sacks of grain for runaway fugitives, a Quadi chieftain will trade five horses and six heads of iron without blinking. That's why we moved like ghosts.
 
 TORIA
+(tense)
 Night marching for two weeks straight. Shivering in deep ravines all day while the sun was up, listening to the native roundhouse villages laughing on our side of the water, and watching the square stone Roman forts glaring back from the southern bank.
 
 TIGRATAVA
 And you nearly gave us away when that patrol galley drifted past at dusk.
 
 TORIA
+(defensive)
 I didn't sneeze, Tigratavā!
 
 TIGRATAVA
+(exasperated)
 You stepped on a dry willow branch! Tacita had to shove your nose into the mud while that bireme slid by—twenty oars dipping into the brown water, muffled with rag-wrap, thudding in the mist. If that deck watch had looked thirty paces into the reeds, they'd have put ballista bolts into our horses before we cleared the bank.
 
 THANA
@@ -648,6 +690,7 @@ THANA
 And was I wrong? We tracked the white wall for days, staying deep enough in the oak timber to keep off the cleared apron. The Roman watchtowers stood every thousand paces, but the auxiliaries on the timber catwalks were half-asleep in the autumn heat, staring out into the trees like cows waiting for rain.
 
 TORIA
+(amused)
 Until we hit Dalkingen. That was the stupidest thing I've ever seen a human being build in the woods.
 
 TOVE
@@ -700,6 +743,7 @@ THILDA
 Your mounts. Shod cavalry iron heading deep into the forest where no Roman unit had any business riding alone. I followed those hoofprints through the pines until I crested a rise and saw a thin thread of blue smoke curling up three ridges back.
 
 TOVE
+(teasing)
 And you crept in to take a look.
 
 THILDA
@@ -733,13 +777,15 @@ TIATA
 You didn't flinch. You didn't reach for an iron tip. I told you to sit if you were going to, and we'd decide the rest after.
 
 THILDA
-So I sat. Toria brought over a share of the evening's meal, set it down in the grass beside me without a word, and went right back to watching the timberline. The first meal in a long winter I didn't have to eat standing up with one hand on my spear shaft.
+(grateful)
+So I sat. Toria brought over a share of the evening's meal, set it down in the grass beside me without a word, and went right back to watching the timberline. <exhale> The first meal in a long winter I didn't have to eat standing up with one hand on my spear shaft.
 
 TIATA
 I could tell by your scars you'd fought Rome directly.
 
 THILDA
-More than anyone else that past year. Rome wants land, and it's patient about taking it. The raiding tribes pressing down from the north just want whatever Rome hasn't burned yet, and they aren't patient at all. That's Upper Germania in a single sentence. I told you, my people held this forest for centuries, but the losing of ground was slow, and then sudden. I've buried more of my own than I care to remember.
+(weary, sorrowful)
+More than anyone else that past year. Rome wants land, and it's patient about taking it. The raiding tribes pressing down from the north just want whatever Rome hasn't burned yet, and they aren't patient at all. That's Upper Germania in a single sentence. I told you, my people held this forest for centuries, but the losing of ground was slow, and then sudden. <short pause> I've buried more of my own than I care to remember.
 
 THANA
 And then Tiata told you who we were.
@@ -760,15 +806,18 @@ THILDA
 And how did Rome repay forty loyal riders?
 
 TIGRATAVA
+(cold, bitter)
 A Roman patrol crossed the river and slaughtered a northern village for sport. When the tribes gathered for war, the provincial governor needed someone to take the blame. It was easier to hang forty barbarians than admit his own legionaries were murderers. They called my father and his men into the compound, took their weapons, and executed every one of them in the yard.
 
 TORIA
+(disgusted)
 Scum. Filthy Roman scum.
 
 TIGRATAVA
-I was moving our horse herds east across the summer pastures. When I came back to the river camp, there was only black ash and forty unburied corpses rotting in the dirt. The other Sarmatian clans made deals with the governor—took Roman coin, took Roman titles, called themselves allies. I took my father's gorytos, mounted my bay mare, and rode west.
+I was moving our horse herds east across the summer pastures. When I came back to the river camp, there was only black ash and forty unburied corpses rotting in the dirt. <short pause> The other Sarmatian clans made deals with the governor—took Roman coin, took Roman titles, called themselves allies. I took my father's gorytos, mounted my bay mare, and rode west.
 
 TOVE
+(teasing)
 Until you found three escaped arena fighters bumbling along the Danube.
 
 TIGRATAVA
@@ -781,19 +830,21 @@ TIATA
 And you knew the country ahead of us.
 
 THILDA
+(eager)
 I knew every stone, every gully, and every fort. And south of our ridge sat the fattest prize on the entire Upper Germanic line.
 
 TIATA
 The next morning, while we were saddling the mounts, I looked across at Thilda. You knew that frontier better than any of us. Before we pointed our horses in any direction, I wanted to hear where you'd take us.
 
 THILDA
-I laid it out plain. If you ride north along the split oak, all you find are petty watch-posts, routine patrols, and the occasional grain wagon worth bleeding. West, the ground turns rough—fewer eyes, wilder country, but moving a pack of horses through it safely is slow, miserable work. But south… south sat the fort of Lorch.
+I laid it out plain. If you ride north along the split oak, all you find are petty watch-posts, routine patrols, and the occasional grain wagon worth bleeding. West, the ground turns rough—fewer eyes, wilder country, but moving a pack of horses through it safely is slow, miserable work. <short pause> But south… south sat the fort of Lorch.
 
 TORIA
 Right at the crook in the wall.
 
 THILDA
-Right at the knee. Where the split-oak palisade coming down from the north meets the plastered limestone wall running east toward the Danube. Every other auxiliary fort on the Leemess sits between two borders—they watch north and south, or east and west. But Lorch? Lorch has the wilderness to its north and east. So their commanders convince themselves the south and west are safe country. They don't think they need to watch their own back door. You'd be surprised how much Rome doesn't look at when it thinks it's safe.
+(amused)
+Right at the knee. Where the split-oak palisade coming down from the north meets the plastered limestone wall running east toward the Danube. Every other auxiliary fort on the Leemess sits between two borders—they watch north and south, or east and west. But Lorch? Lorch has the wilderness to its north and east. So their commanders convince themselves the south and west are safe country. They don't think they need to watch their own back door. <chuckle> You'd be surprised how much Rome doesn't look at when it thinks it's safe.
 
 TIATA
 A three-hundred-man auxiliary garrison sitting on a blind bend. I told you right then, The fort of Lorch. I think we should have a look at that.
@@ -802,15 +853,18 @@ TIGRATAVA
 I took the bay mare. Stripped off everything that could clatter or catch the morning sun—no bronze buckles, no loose iron, nothing but my recurve bow, my quiver, and a waterskin.
 
 TOVE
+(amused)
 You were gone all day. By midafternoon, Toria was already pacing ruts into the grass, convinced you'd taken a javelin in the ribs.
 
 TORIA
+(grumpy)
 I wasn't pacing! I just don't like sitting on my hands while someone else scouts the iron.
 
 TIGRATAVA
 I rode south through the pines until I found the ford—a shallow creek crossing, stones worn flat and smooth by years of supply carts. Across the water, I climbed a long ridge that angled west, slid off my mare, and bellied up through the ferns to the crest. And there it was. Down in the valley, sitting like a grey fist in the clearing, the fort of Lorch.
 
 THANA
+(impressed)
 A real garrison.
 
 TIGRATAVA
@@ -838,6 +892,7 @@ TORIA
 The eastern side was bristling with iron. Catwalks manned, sentries pacing every fifty strides, horn-blowers at the gate. You couldn't have slipped a weasel through the brush on that side without catching three javelins.
 
 THANA
+(amused)
 While on the west side, it was an open tavern. Tigratavā and I lay in the ferns and watched hay wagons roll right through the portal without a single challenge called down from the tower. The gate guard was leaning against the stone archway, chewing an apple, waving teamsters through with his thumb. Every patrol that marched out that morning turned east or north toward the Leemess. Nobody looked west. Not once.
 
 TOVE
@@ -850,6 +905,7 @@ TIATA
 We were just setting the marks—where Tigratavā would open with the bow, where Tove's weight would hit their flank—when Tigratavā held up a flat hand.
 
 TIGRATAVA
+(tense)
 I heard the gravel. Hobnails crunching along the path through the spruce. Unhurried voices, laughing about kitchen rations. They'd drifted off their regular line and were walking straight into our hollow.
 
 TORIA
@@ -868,6 +924,7 @@ TIATA
 And I told you to hold.
 
 TORIA
+(angry)
 I wanted to drop him! You leave a Roman breathing, he brings the legion back on your heels!
 
 TIATA
@@ -883,18 +940,21 @@ THANA
 And don't soften it for your own skin, and don't guess at numbers. Just the plain truth.
 
 TORIA
+(amused)
 He looked like he'd swallowed his own tongue. Turned around and stumbled down the road in his bare feet like a ghost.
 
 TIGRATAVA
 I watched him go until the timber swallowed him. And then I turned to Tiata. I said, That wasn't silence. That's the opposite of what we did at the watch station.
 
 TIATA
+(satisfied)
 Exactly, because a forgotten outpost in the forest tells its own story when it stops sending reports. But a three-hundred-man fortress? A fortress needs a story it can't control. If you kill five men, the commander writes down barbarian raiders and doubles the rations. But if a shaking recruit walks through the main gate, stripped naked, stammering that seven women slaughtered his file without drawing a breath on ground the commander swore was secure?
 
 THANA
 That report doesn't get filed away. That report rots a commander's spine from the inside out. Let them sit behind their high stone walls and wonder what's waiting in the trees.
 
 TOVE
+(grumpy)
 It was a beautiful little campsite, and the Romans came along and fouled it up with their dead bodies.
 
 TORIA
@@ -913,27 +973,33 @@ TOVE
 Pitch black down there. Not a single torch along the whole western parapet.
 
 TIGRATAVA
-For two hours, there was nothing. Just the grey outline of the towers slowly sharpening against the sky. Then something changed. I couldn't have named what it was—not a sound, not a shape. Just a shift in the dark at the western wall. It was like a streak down the wall. It flickered once against the rough masonry, vanished, and then showed again thirty paces further north, hugging the ditch line before cutting straight into the timber. Stillness. Complete, absolute stillness. I didn't wait to see if more were coming. I slid back through the brush, didn't make a twig snap, and touched Tiata once on the shoulder.
+(tense)
+For two hours, there was nothing. Just the grey outline of the towers slowly sharpening against the sky. Then something changed. I couldn't have named what it was—not a sound, not a shape. Just a shift in the dark at the western wall. It was like a streak down the wall. It flickered once against the rough masonry, vanished, and then showed again thirty paces further north, hugging the ditch line before cutting straight into the timber. <short pause> Stillness. Complete, absolute stillness. I didn't wait to see if more were coming. I slid back through the brush, didn't make a twig snap, and touched Tiata once on the shoulder.
 
 TIATA
 I was awake before your hand left my collar.
 
 TIGRATAVA
+(urgent)
 I whispered it straight into her ear, Something came off that wall. Another movement near the foot of the stone, then a third further north, heading into the trees.
 
 TIATA
+(urgent)
 I didn't ask questions. I rolled onto my knees, drew the falx, and told the others, Down. All of you. Now.
 
 NARRATOR
 Right, my turn now. Chapter fifteen - The Tigress of Lorch.
 
 TARAN
-Ha! Is that what your notes call me? Probably not wrong. Forget it, I'll tell the story.
+(amused)
+<laugh> Ha! Is that what your notes call me? Probably not wrong. Forget it, I'll tell the story.
 
 NARRATOR
-Okay.
+(resigned)
+<sigh> Okay.
 
 TARAN
+(bitter)
 I'd been at Lorch for three years. And let me tell you, captivity doesn't need iron bars to be a cage.
 
 I woke up that morning where I always woke up—in that cramped stone room off the Praefectus's own quarters. Dressed in the rough Roman wool the household forced on me, red hair combed out loose over my shoulders, exactly as required. Breakfast taken on my feet, standing by the door frame, as required. I didn't care about their rules; standing by the door meant I had my eyes on the entire hall.
@@ -944,9 +1010,11 @@ Watching where the guards put their keys.
 TARAN
 Watching everything. That morning, two junior officers rode in from Raetia on some petty border business. And the Praefectus did what he always did whenever new eyes came through the gate. He called me into the hall, puffed out his chest, and put on that oily, swaggering voice he saved for company.
 
+(mocking)
 Taken in Caledonia three years past, he told them. Fought three of my best men to a standstill before they netted her. And even now, three years tamed, she could probably put an edge through a man's throat if you gave her the chance.
 
 THANA
+(disgusted)
 An idiot showing off a wolf he keeps by the hearth.
 
 TARAN
@@ -958,14 +1026,14 @@ You were biding your time.
 TARAN
 Three years of it. I knew which guards stole wine from the cellar and slept off their watch by the third hour. I knew the armoury was inspected at sunrise and never touched again until the following morning. The Praefectus's own personal armoury, that is. I knew when a bad dispatch made the Praefectus cruel, and when an easy week made him careless. I had no plan yet. Just cold, bitter patience.
 
-Then came dusk. Cook-fires burning in the yard, mist rolling in off the western ridges. I was standing in my usual corner near the Praefectus while he took the evening reports.
-
-Suddenly, the heavy oak doors banged open. Two sentries hauled a recruit into the hall.
+Then came dusk. Cook-fires burning in the yard, mist rolling in off the western ridges. I was standing in my usual corner near the Praefectus while he took the evening reports. Suddenly, the heavy oak doors banged open. Two sentries hauled a recruit into the hall.
 
 TORIA
+(excited)
 Our boy!
 
 TARAN
+(gleeful)
 Your boy. Stripped to his ragged under-tunic, covered in dirt, skin white as curd, shaking so hard he could barely stay on his feet. The whole hall went dead silent.
 
 The lad fell on his knees and stammered it out. Four of his patrol dead on the western ground. Down in less than a dozen heartbeats. Done by seven women lying in the brush. And then he told the Praefectus what the tall Dacian woman had ordered him to do, To walk. Not run. So he'd remember it right, and tell it plain.
@@ -974,13 +1042,11 @@ TIATA
 And how did the Praefectus take the news?
 
 TARAN
-The blood drained right out of his ears, then rushed back until his face was purple as an imperial hem! He jumped up from his bench, knocked over his wine cup, and started screaming at his aides. He wanted a muster. He wanted a headcount. He wanted cavalry riding in four directions.
+(amused)
+The blood drained right out of his ears, then rushed back until his face was purple as an imperial hem! He jumped up from his bench, knocked over his wine cup, and started screaming at his aides. He wanted a muster. He wanted a headcount. He wanted cavalry riding in four directions. Nobody moved. Not a single officer in that room had the first idea what to do, because for ten years Rome had sworn that the western ground was empty country.
 
-Nobody moved. Not a single officer in that room had the first idea what to do, because for ten years Rome had sworn that the western ground was empty country.
-
-I stood back against the lime-plaster wall, looking at the panic in that room, and felt something snap tight in my chest. Seven women out in the western timber. With iron, with purpose, leaving Roman dead in the ferns.
-
-I didn't know who you were. I didn't care. I just knew you were the same breed as me—women who'd been taken, measured, and chained, who had decided to stop being trophies and start being something with teeth.
+(determined)
+I stood back against the lime-plaster wall, looking at the panic in that room, and felt something snap tight in my chest. Seven women out in the western timber. With iron, with purpose, leaving Roman dead in the ferns. I didn't know who you were. I didn't care. I just knew you were the same breed as me—women who'd been taken, measured, and chained, who had decided to stop being trophies and start being something with teeth.
 
 The Praefectus was still bellowing at his centurions when I slipped into the shadows of the corridor and headed straight for the armoury.
 
@@ -996,6 +1062,7 @@ TOVE
 A long wait, I imagine. Especially with that hornet's nest buzzing.
 
 TARAN
+(tense)
 Hours. The garrison took half the night to settle. Officers were shouting across the compound, boots pounding the duckboards, lanterns swinging behind the Praefectus's window shutters long after midnight. I stayed curled in that gap, barely drawing breath, until the lights finally died and the yard went dead quiet. Even then I waited for a while longer before making for the wall.
 
 I headed for the lowest point on the rampart, where an old winter frost had cracked the stone and left the mortar rough and bulging. Plenty of footholds if you don't mind skinning your knuckles. But the rampart above was still walked by sentries. I crouched in the shadow of a rain butt and counted their beats. Left foot, right foot, turn at the turret, walk twenty paces back.
@@ -1007,24 +1074,20 @@ TARAN
 Aye. I picked the exact spot where two sentries met in the middle of their beat. I waited until they reached the far ends of their sweep, then went up the stone hand over hand, flat as a lizard, pausing with every grip to listen for the creak of leather. I stopped two feet below the timber catwalk, caught the rough oak corbels with my fingers, and hung there.
 
 TORIA
+(awed)
 Suspended in mid-air?
 
 TARAN
-Hanging straight down into the dark. And right above my knuckles, two sets of hobnailed sandals came marching along the planks.
-
-They met right over my head. I could smell the stale garlic on their breath. One of them tapped his spear butt on the wood—two inches from my thumb—and grunted something about the cold wind coming off the hills. The other laughed, spat over the rail, and both turned their backs to walk the other way.
+Hanging straight down into the dark. And right above my knuckles, two sets of hobnailed sandals came marching along the planks. They met right over my head. I could smell the stale garlic on their breath. One of them tapped his spear butt on the wood—two inches from my thumb—and grunted something about the cold wind coming off the hills. The other laughed, spat over the rail, and both turned their backs to walk the other way.
 
 THANA
 The furthest point of their rotation.
 
 TARAN
-The very heartbeat. The second their footfalls faded, I hauled myself up, rolled flat across the catwalk boards for less than a breath, and dropped over the outer face.
+The very heartbeat. The second their footfalls faded, I hauled myself up, rolled flat across the catwalk boards for less than a breath, and dropped over the outer face. Twenty feet down into the ditch. Hit the turf, rolled into the long grass, and pressed myself flat against the cold base of the stone. I didn't move a muscle until both guards had paced their beat, met above me, and walked apart a second time. Then I slid along the foot of the wall, hugging the shadow until I lined up with the black wall of the northern timber. One sprint across fifty paces of open cleared ground, and the spruce trees swallowed me whole.
 
-Twenty feet down into the ditch. Hit the turf, rolled into the long grass, and pressed myself flat against the cold base of the stone. I didn't move a muscle until both guards had paced their beat, met above me, and walked apart a second time.
-
-Then I slid along the foot of the wall, hugging the shadow until I lined up with the black wall of the northern timber. One sprint across fifty paces of open cleared ground, and the spruce trees swallowed me whole.
-
-I stood in the pine needles, listening to the wind in the boughs. Fort Lorch was behind my back. For the first time in three bloody years.
+(relieved)
+I stood in the pine needles, listening to the wind in the boughs. <exhale> Fort Lorch was behind my back. For the first time in three bloody years.
 
 For three years, I'd seen that forest through arrow slits in the stone. I'd never set one foot in it. I had no idea what tracks to follow, what ravines were dead ends, or where the patrols usually ran. All I had in my head was what that terrified recruit had stammered in the hall, seven women, four dead Romans, somewhere out in the western timber.
 
@@ -1032,11 +1095,10 @@ TOVE
 A thin thread to follow in the pitch dark.
 
 TARAN
-Thin enough, but it was all I had. I pushed deep into the boughs until the fort fell back, took a bearing due west, and held that line. The black sky was just beginning to turn grey over the ridges when I turned south, keeping the fort far off to my left.
+Thin enough, but it was all I had. I pushed deep into the boughs until the fort fell back, took a bearing due west, and held that line. The black sky was just beginning to turn grey over the ridges when I turned south, keeping the fort far off to my left. I'd taken maybe thirty paces down that new line when the world stopped.
 
-I'd taken maybe thirty paces down that new line when the world stopped.
-
-No twig snapped. No leaf rustled. Just cold iron suddenly bit into my windpipe, right over the pulse.
+(frightened)
+<sharp intake> No twig snapped. No leaf rustled. Just cold iron suddenly bit into my windpipe, right over the pulse.
 
 THANA
 Tacita.
@@ -1045,14 +1107,13 @@ TARAN
 I froze. I didn't even dare swallow—the steel was literally pressing into the skin. And while I was standing there, holding my breath, this massive shadow detached itself from the mist ahead of me. Silent as smoke. Carrying a weapon I'd never seen before in my life—a hooked, forward-curving blade nearly the length of my own arm.
 
 TIATA
-I stepped out of the ferns and told Tacita to lower the iron.
-
-Tacita. Thank you.
+I stepped out of the ferns and told Tacita to lower the iron. Tacita. Thank you.
 
 TARAN
 The blade left my throat as quiet as it arrived, but I didn't drop my guard. That hooked scythe was resting easy in Tiata's hands, and those grey Dacian eyes were looking right through my ribs.
 
 TORIA
+(eager)
 Go on, now. Pretend it's that night again.
 
 TIATA
@@ -1143,12 +1204,14 @@ TORIA
 I broke off half my ration of dried beef and handed it to you. You took it like someone who hadn't eaten an honest meal in three years.
 
 TARAN
-It tasted of pine needles and horse grease. Best meat I ever had.
+It tasted of pine needles and horse grease. <chuckle> Best meat I ever had.
 
 TOVE
+(warm, gentle)
 I watched you chewing. Sitting on that log with your spine locked stiff as a spear, eyes darting at every crow in the canopy. You still had the captive's twitch. You were waiting for the whip, or the order to stand by the door.
 
 TARAN
+(tired, sad)
 Three years of it, Tove. You don't unlearn the cage in an hour.
 
 TOVE
@@ -1164,7 +1227,8 @@ THANA
 The wild Caledonian tigress practically dissolved into Tove's wolf mantle.
 
 TARAN
-My whole chest caved in. The red hair, the cold face, the rage—it all just broke for ten heartbeats. A solid, warm arm around my back that didn't want anything from me, didn't want to show me off, didn't order me to swing a wooden blade. For the first time since they took me out of the glens, I let my breath all the way out.
+(choked up, relieved)
+My whole chest caved in. The red hair, the cold face, the rage—it all just broke for ten heartbeats. A solid, warm arm around my back that didn't want anything from me, didn't want to show me off, didn't order me to swing a wooden blade. <halting breath> For the first time since they took me out of the glens, <exhale> I let my breath all the way out.
 
 TIATA
 Eight of us now. And Lorch was about to find out what it had lost.
@@ -1174,24 +1238,27 @@ Well, since none of you can tell this next bit, I'll have a turn.
 Chapter nineteen - Not Possible
 
 PRAEFECTUS
+(indignant)
 Well, it wasn't possible!
 
 NARRATOR
+(startled)
 Hey, where did you come from?
 
 PRAEFECTUS
+(grumpy)
 Moguntiacum. Where did you think I was?
 Let me tell the truth here.
 
+(defensive)
 He's about to tell you that I was clearly rattled. It's not the case. I just wanted to know numbers. I wanted to know exactly who went out on that patrol, by name, and I wanted it before I decided anything else. That is not panic. That is command. That is Disciplina.
 
-I turned back to the lad. Standing in the middle of my reception hall in his shredded under-tunic, tracking wet dirt across my mosaics, shuddering like a dog caught in the sleet. I made him tell it again.
-
-The western ground, he blubbered.
+I turned back to the lad. Standing in the middle of my reception hall in his shredded under-tunic, tracking wet dirt across my mosaics, shuddering like a dog caught in the sleet. I made him tell it again. The western ground, he blubbered.
 
 Nothing in the second telling made any more sense than the first. A raw recruit, barely six months into his enlistment, sent out on terrain he didn't know in failing light. A boy like that will mistake a windblown spruce for a war band. And then he had the gall to look me in the eye and say it, Women. Seven of them.
 
-Preposterous! Women do not dismantle a Roman auxiliary file. They simply don't. Roman women know their households and their weaving. Even the native Germanic women along this frontier grow tractable enough once a firm hand has been laid on them.
+(scornful)
+<snort> Preposterous! Women do not dismantle a Roman auxiliary file. They simply don't. Roman women know their households and their weaving. Even the native Germanic women along this frontier grow tractable enough once a firm hand has been laid on them.
 
 Naturally, my mind went to Taran. The girl had put three of my best soldiers on their backs before we netted her in the glens, but that was Caledonia. Caledonia is a howling bog at the edge of the world; it breeds unnatural things. And even she had been broken to the harness. Three years under my roof, and she stood by the plaster and didn't speak unless I gave the command.
 
@@ -1199,33 +1266,24 @@ I actually glanced over toward her corner near the door to make the comparison, 
 
 So I told the recruit flat, It couldn't be right! Not even seven women from these parts could stand against one patrol of my men. If we were in Caledonia, I might give it credence, but not Germania.
 
-And do you know what the miserable wretch said to me?
+(angry)
+And do you know what the miserable wretch said to me? They didn't fight the patrol so much as end it. Insolence! Pure hysteria! And then he repeated the message they'd supposedly given him. To walk, not run. So he'd remember it right.
 
-They didn't fight the patrol so much as end it.
-
-Insolence! Pure hysteria! And then he repeated the message they'd supposedly given him. To walk, not run. So he'd remember it right.
-
+(uneasy)
 That was what turned my stomach. I have fought northern tribesmen from the wall to the sea. Barbarians kill everything within reach. They scream, they take heads, and they vanish into the peat. They do not release a single survivor with calculated, measured instructions aimed directly at the commanding officer's head. That was a cruelty that had no place on a civilised frontier.
 
-Then the gate captain brought in the rest of the watch, and the whole hall dissolved into an utter farce.
+(exasperated)
+Then the gate captain brought in the rest of the watch, and the whole hall dissolved into an utter farce. I looked at my veterans and said, Ah, here is the watch! So, this lad is of the belief that he is the sole survivor of this evening's western patrol. It's a fabrication, isn't it! Not one of them could give me a straight answer! One fool swore the west gate hinge had groaned two nights past without a hand on it—blamed it on the draft, then retracted it. Another claimed he'd heard nothing, and puffed out his chest as if being deaf were a military virtue. A third started mumbling about a shadow near the timberline, but when I pressed him for distance and bearing, he turned bright red and choked on his own tongue.
 
-I looked at my veterans and said, Ah, here is the watch! So, this lad is of the belief that he is the sole survivor of this evening's western patrol. It's a fabrication, isn't it!
+The gate captain tried to restore order, but voices climbed over each other. Every man had a fragment of a ghost story, each feeding each other's cowardice, and not a single shred of tangible fact among the lot of them. I could feel the entire room slipping out from under me. Fear spreading through my garrison like rot in wet grain.
 
-Not one of them could give me a straight answer! One fool swore the west gate hinge had groaned two nights past without a hand on it—blamed it on the draft, then retracted it. Another claimed he'd heard nothing, and puffed out his chest as if being deaf were a military virtue. A third started mumbling about a shadow near the timberline, but when I pressed him for distance and bearing, he turned bright red and choked on his own tongue.
-
-The gate captain tried to restore order, but voices climbed over each other. Every man had a fragment of a ghost story, each feeding each other's cowardice, and not a single shred of tangible fact among the lot of them.
-
-I could feel the entire room slipping out from under me. Fear spreading through my garrison like rot in wet grain.
-
+(furious)
 So I ended it. I slammed both hands down on the cedar table and bellowed, ENOUGH!
 
-The room went dead.
+The room went dead. Whatever is out there will keep till morning. Go to your posts. All of you. A sensible commander does not send men stumbling into black timber after phantoms. Morning would bring the sun. Morning would bring clarity.
 
-Whatever is out there will keep till morning. Go to your posts. All of you.
-
-A sensible commander does not send men stumbling into black timber after phantoms. Morning would bring the sun. Morning would bring clarity.
-
-Or so I believed.
+(hollow, defeated)
+<exhale> Or so I believed.
 
 NARRATOR
 Chapter twenty - Vanished
@@ -1233,16 +1291,17 @@ Chapter twenty - Vanished
 The villicus was up before the household.
 
 VILLICUS
-That wasn't unusual. Same every day. I worked through the morning's accounting—stores, staff, bread, water, the kitchen fires.
+That wasn't unusual. Same every day. I worked through the morning's accounting—stores, staff, bread, water, the kitchen fires. And I always check the doorposts. Every morning, without fail. That Caledonian woman—Taran—she should have been standing beside her door by the time the kitchen fires were lit.
 
-And I always check the doorposts. Every morning, without fail. That Caledonian woman—Taran—she should have been standing beside her door by the time the kitchen fires were lit.
-
+(anxious)
 I didn't think much of it at first, truly I didn't! The whole household was completely off its rhythm after that half-naked recruit came howling into the hall the night before. Nobody had slept properly. I simply thought she'd dropped five minutes behind. A domestic matter, nothing to trouble the Praefectus with.
 
 PRAEFECTUS
+(angry)
 You should have troubled me immediately!
 
 VILLICUS
+(frightened)
 I tried to, sir! Forgive me, sir, I went back to the stores to tally the oil jars, and when I checked again a quarter-hour later, there was still no sign of her near your quarters, nor anywhere in the kitchens. So I went to her small chamber, eased the latch up as quietly as I could—and my stomach dropped straight into my sandals.
 
 The room was bare. Not messy, not tossed in a struggle—just empty. The straw mattress hadn't even been pressed flat for sleep. And the few pitiful scraps she kept for herself were gone. I stood there in the doorway staring at an empty cot, then I ran straight for your door!
@@ -1251,49 +1310,41 @@ PRAEFECTUS
 And I was already knee-deep in my centurions, arguing over the western ground!
 
 VILLICUS
+(miserable)
 Yes, sir. I could hear the shouting through the oak planks. Your aide opened the door an inch, took one look at me standing there in my apron, and slammed it nearly in my nose. Not now, he snapped. He's occupied. I'll call you.
 
-So what could a domestic do? I went back to the storehouse and waited. For nearly a full hour I sat on a flour sack, staring at the floorboards, wondering how I was going to tell the Praefectus of Fort Lorch that his trophy had evaporated through solid stone.
+<sigh> So what could a domestic do? I went back to the storehouse and waited. For nearly a full hour I sat on a flour sack, staring at the floorboards, wondering how I was going to tell the Praefectus of Fort Lorch that his trophy had evaporated through solid stone.
 
 PRAEFECTUS
 By the time that idiot orderly finally remembered to fetch you, the sun was well up over the ramparts. I had the entire fort turning out.
 
 VILLICUS
-The yard was roaring when I finally stepped outside. Shields banging against cuirasses, horses being dragged out of the stables at a trot, grooms cursing, leather creaking. And there you were in the middle of the dust, sir, half-buckled into your armour, barking orders across the cobbles.
-
-You didn't even look at my face when I hurried up beside you. You just growled, Speak quickly. I've a garrison to move.
-
-So I told you. Everything. The untouched bed, the empty room, not a trace of her since the evening meal.
+The yard was roaring when I finally stepped outside. Shields banging against cuirasses, horses being dragged out of the stables at a trot, grooms cursing, leather creaking. And there you were in the middle of the dust, sir, half-buckled into your armour, barking orders across the cobbles. You didn't even look at my face when I hurried up beside you. You just growled, Speak quickly. I've a garrison to move. So I told you. Everything. The untouched bed, the empty room, not a trace of her since the evening meal.
 
 PRAEFECTUS
-I remember my fingers stopping dead on the bronze strap of my shoulder-plate. I couldn't pull the buckle through.
-
-First, seven women ambush a patrol on ground nobody watches. Now, a Caledonian captive who's stood mute against my wall for three years simply vanishes from her locked chamber inside my own compound.
-
-I looked at you and demanded, Gone. Where? Since when?
+(stunned)
+I remember my fingers stopping dead on the bronze strap of my shoulder-plate. I couldn't pull the buckle through. First, seven women ambush a patrol on ground nobody watches. Now, a Caledonian captive who's stood mute against my wall for three years simply vanishes from her locked chamber inside my own compound. I looked at you and demanded, Gone. Where? Since when?
 
 VILLICUS
+(terrified)
 And all I could stammer was, I don't know, sir. Her chamber was empty this morning.
 
 PRAEFECTUS
-I raised one hand. Just lifted it above my helmet. And the entire noisy, clattering yard went silent as a tomb. Men stopped mid-stride. Horses stood breathing in the cold air.
+I raised one hand. Just lifted it above my helmet. And the entire noisy, clattering yard went silent as a tomb. Men stopped mid-stride. Horses stood breathing in the cold air. Halt it, I told them. All of it. Nobody rides west until I know what happened inside my own walls.
 
-Halt it, I told them. All of it. Nobody rides west until I know what happened inside my own walls.
-
-Marcellus was my cousin, and he'd known me since we were boys.
-
-He didn't argue when the command fell to him. Out of all my centurions, I could tell he had a clear head and I needed someone like that to ride out west.
-
-Take what you need, I told him. Bring back the dead. Bring back the truth, whatever it turns out to be. I'd rather know.
+Marcellus was my cousin, and he'd known me since we were boys. He didn't argue when the command fell to him. Out of all my centurions, I could tell he had a clear head and I needed someone like that to ride out west. Take what you need, I told him. Bring back the dead. Bring back the truth, whatever it turns out to be. I'd rather know.
 
 Marcellus rode out with a full century.
 
+(alarmed)
 Hey, what's going on?
 
 NARRATOR
+(panicked)
 Stop! Toria, stop! You can't go in there.
 
 TORIA
+(gleeful)
 I most certainly can, and I will.
 He has absolutely no idea what happened after Marcellus rode out that gate, so he can clear out and let us tell the rest of what happened. Go on, you snivelling little cur. Get out of here before we turn your brain to porridge too! GO!
 
@@ -1301,14 +1352,17 @@ THANA
 Easy, Toria. No plot spoilers.
 
 TORIA
+(triumphant)
 Good, he's gone. <laughing> Gathered up his skirts and took off like he had a strix on his tail.
 
+(mocking)
 So, Marcellus comes rolling out of that gate with sixty men—infantry, cavalry, plumed helmet gleaming in the morning mist like he was marching on Parthia. Found the four corpses right where the recruit left them, dismounted, and knelt in the mud beside the nearest body.
 
 THANA
 I watched him from the trees. Touching the wounds with two fingers, frowning at the clean steel marks. Then he stood up, chest puffed out, and gave the grand Roman speech, Recover them. Gently. They rode out as my men. They come home as my men.
 
 TOVE
+(mocking)
 So touching. And to load four dead bodies onto the carts, half his brave boys laid their shields and spears right down in the grass.
 
 TIATA
@@ -1324,16 +1378,18 @@ TIGRATAVA
 He didn't make thirty paces into the pines. I waited until his point man cleared a spruce trunk, drew to my cheek, and loosed. The trilobate head took him dead centre in the throat, buried right down to the goose fletching.
 
 TORIA
+(delighted)
 His own boots tripped him as he went down. The rest of his squad threw themselves flat in the moss screaming Down! Cover!
 
 THANA
 And then—nothing. No second arrow. Just dead quiet on the north side while those four idiots hugged the pine needles waiting for a volley that wasn't coming.
 
 TARAN
+(proud, fierce)
 Until I let out a yell from the south ridge!
 
 TOVE
-Ha! Should've seen Marcellus's crest whip around when Taran's shaft dropped a man on the opposite flank!
+<laugh> Ha! Should've seen Marcellus's crest whip around when Taran's shaft dropped a man on the opposite flank!
 
 TARAN
 Three years staring at Lorch's stone walls, and my yew bow still knew my hand. One draw, one dead auxiliary kicking in the ferns.
@@ -1345,12 +1401,14 @@ TORIA
 Too late, centurion! The horses were already half-mad from the shouting and the smell of four rotting corpses being slung across saddles.
 
 THILDA
+(amused)
 Marcellus got one hand on his pommel, swung his left boot up, and his big bay stallion panicked. Reared straight up on its hind legs and pitched the great Roman commander flat onto his arse in the dirt!
 
 TIATA
 The horse didn't just panic. It was one of Tacita's plumbatae lodged in its shoulder that made it rear like that. Perfect timing, as usual.
 
 THILDA
+(surprised)
 I never realised that!
 
 THANA
@@ -1372,6 +1430,7 @@ TORIA
 Thana and I closed the rear of the column before a single cavalryman could wheel around. Steel flashing in the mist, horses screaming, men trapped under horse flanks, saddles snapping.
 
 THANA
+(ecstatic)
 It was magnificent. Fifty trained soldiers running in circles over dying horses, tripping over their own cloaks while not a single one of us had a scratch on us.
 
 TIATA
@@ -1384,14 +1443,12 @@ THANA
 And that's when a hand clamped onto his left shoulder from behind, and a gladius teased his jugular.
 
 TACITA
+(cold)
 Don't.
 
 THANA
-I stepped up on his right side, hooked my fingers under his armoured elbow, and hauled him straight onto his feet. He braced against me like I was a tavern girl he could shrug off, and I nearly twisted his shoulder out of its socket.
-
-I looked up at his pale, scrubbed face—smooth chin, razor-nicked jaw—and couldn't resist giving him a nice, warm smile.
-
-You shaved well this morning, centurion. Don't make us do it again now.
+(amused)
+I stepped up on his right side, hooked my fingers under his armoured elbow, and hauled him straight onto his feet. He braced against me like I was a tavern girl he could shrug off, and I nearly twisted his shoulder out of its socket. I looked up at his pale, scrubbed face—smooth chin, razor-nicked jaw—and couldn't resist giving him a nice, warm smile. You shaved well this morning, centurion. Don't make us do it again now.
 
 Tacita kept her point riding the hinge of his jaw the entire walk back to camp. One stumble, one stiff breath, and she'd have opened him like a grain sack. The rest of you came drifting in through the pines from every direction until all eight of us converged on the clearing.
 
@@ -1405,12 +1462,14 @@ TIGRATAVA
 And I told you he wouldn't know anything worth hearing. My father rode eleven years under Roman Disciplina. They drill those men until there's nothing left inside their heads except obedience. Hold your place, pass the order down, don't look over the next hill. A centurion is just an iron spoke in a very big wheel. Ask him about his own patrol, maybe he babbles. Ask him what the rest of the frontier is doing, he's as blind as a mule.
 
 TORIA
+(angry)
 Still, I wanted to give him a proper thrashing! He'd ridden out that morning all shiny brass and horsehair crest, thinking he was a great Roman warlord. A few broken teeth and a cracked rib would've taught him who owned the woods.
 
 TOVE
 And that would've been the worst thing we could do, Toria. Look at his type. If you beat a Roman officer, he goes straight into his little cage inside his head and tells himself he's suffering nobly for his Emperor. You bruise his ribs, you just hand him a bedtime story to crow about later.
 
 TARAN
+(bitter)
 He didn't deserve mercy. He and his cousin kept me standing against a stone wall like a cur for three years. I knew his voice—always barking orders over the wine table, treating me like furniture. He deserved no better himself.
 
 TIATA
@@ -1420,15 +1479,18 @@ THANA
 Tacita sat him down in the dirt against the white bark, cinched the leather cord tight behind the trunk, and walked away without giving him a second look. I gave him one parting sneer—just enough to see the colour drain out of his face when he realised he wasn't even going to be interrogated—and then we left him in the cold shadow and turned our backs.
 
 TOVE
+(cheerful)
 I piled that fire higher than usual! Dry oak and pine logs—wanted the flames snapping loud and warm so every bit of heat drifted right past his shivering nose without touching him.
 
 THILDA
 I sat close to the embers with my framea across my knees, running a whetstone along the edge to work out a notch where it had struck a saddle iron.
 
 THANA
-I stretched my boots toward the coals, leaned back on my elbows, and shut my eyes for a bit. Best evening I'd had since leaving the arena.
+(content)
+<sigh> I stretched my boots toward the coals, leaned back on my elbows, and shut my eyes for a bit. Best evening I'd had since leaving the arena.
 
 TORIA
+(excited)
 Four mounts down before those fools even understood what hit them! I've never seen a Roman line unravel that fast. One moment they were loading corpses, the next they were screaming in the dirt under their own horses.
 
 TIGRATAVA
@@ -1438,6 +1500,7 @@ TIATA
 I sat a little apart from the circle, listening to the fire crackle with the falx laid flat across my knees. We'd walked the whole fight over once already on the way back. Every angle, every cut. Now it was time to look at the newcomer.
 
 THANA
+(warm)
 I tipped my chin across the flames toward Taran, sitting there cradling that stave in her lap. And our newest terror, I told them. South side, pulling half their infantry into the scrub before they knew there was a fight. First real morning's work with us, and she puts an arrow straight through a man's throat before he takes ten paces into the timber. A fair introduction.
 
 TARAN
@@ -1447,73 +1510,63 @@ TIGRATAVA
 No. All you had to do was draw, hold steady, and not flinch. Most people flinch the first time they kill at range. You didn't.
 
 TOVE
+(proud)
 I reached over and knocked my shoulder square against hers. First time with us, and already cleaner than half the recruits a Roman drillmaster claims credit for.
 
 TARAN
 I've held a bow longer than I've held anything else in this life. This very stave. Just not for three years.
 
 TIATA
+(surprised)
 You hadn't mentioned taking a bow when you broke out of the fort.
 
 TARAN
-When I slipped into the Praefectus's armoury for the daggers, I wasn't even looking for it. I thought they'd snapped it or tossed it on a cook-fire years ago. Then I looked up in the dark, and there it was—hanging on iron pegs right above his own armoury rack. Something shiny for his Raetian guests to squint at while he poured his wine. The wild woman's bow, same as the wild woman herself.
-
-I reached up, lifted it off the wall with my own two hands, and slung it across my back before I climbed that parapet. It still remembers my draw. And out by the birch, Marcellus was sitting in the dark staring straight at it.
+(satisfied)
+When I slipped into the Praefectus's armoury for the daggers, I wasn't even looking for it. I thought they'd snapped it or tossed it on a cook-fire years ago. Then I looked up in the dark, and there it was—hanging on iron pegs right above his own armoury rack. Something shiny for his Raetian guests to squint at while he poured his wine. The wild woman's bow, same as the wild woman herself. I reached up, lifted it off the wall with my own two hands, and slung it across my back before I climbed that parapet. It still remembers my draw. And out by the birch, Marcellus was sitting in the dark staring straight at it.
 
 NARRATOR
 Yes, it's safe to return, sir. Sorry about that last interruption.
 
 PRAEFECTUS
-That's all right. It's not your fault.
+(grumpy)
+<throat-clearing> That's all right. It's not your fault.
 So, I stood at the tower rail. Don't look at me like that—a commander belongs where he can see the ground his men are on. Down in the yard, the garrison had spent the morning watching me try to keep a lid on things. Up on the rampart, there was only the western tree line, the timber rail under my palms, and the sentry standing beside me.
 
-I'd been up there since midafternoon. Watching the same wall of black spruce until my eyes burned. The sun dropped behind the ridge, and the sky turned the colour of bruised iron.
+(weary)
+I'd been up there since midafternoon. Watching the same wall of black spruce until my eyes burned. The sun dropped behind the ridge, and the sky turned the colour of bruised iron. Then the sentry pointed into the dusk. Sir, over there. Coming out of the tree line. Low ground, past the old ford marker.
 
-Then the sentry pointed into the dusk. Sir, over there. Coming out of the tree line. Low ground, past the old ford marker.
+I squinted into the murk. Figures. Moving in a loose, ragged scatter. On foot. How many? I asked him. Can't say yet, sir. Too far. Could be a dozen. Could be less.
 
-I squinted into the murk. Figures. Moving in a loose, ragged scatter. On foot.
-
-How many? I asked him.
-
-Can't say yet, sir. Too far. Could be a dozen. Could be less.
-
+(dread)
 My fingers locked onto that rail so hard the splinters bit into my palms. They were limping—some of them dragging their boots, leaning half their weight onto the men beside them. And as I strained my eyes into the dark, I couldn't spot a single horse anywhere in that broken line. Not one.
 
-Send down, I told him. Tell the gate captain I want torches on the wall, and I want every man who can carry a light out on that approach.
+Send down, I told him. Tell the gate captain I want torches on the wall, and I want every man who can carry a light out on that approach. He bolted down the stairs. I stayed on the walkway, watching the torches flare up one by one along the parapet below me, waiting for that long, unmistakable stride of Marcellus's to step out into the orange glow. It didn't.
 
-He bolted down the stairs. I stayed on the walkway, watching the torches flare up one by one along the parapet below me, waiting for that long, unmistakable stride of Marcellus's to step out into the orange glow.
+I went down to the yard myself. The gate stood wide, and the wreckage of an entire Roman century was still shuffling through the portal. I didn't wait in my quarters for polished scrolls to be written up by clerks. I went from man to man under the torches. I wanted the truth raw.
 
-It didn't.
-
-I went down to the yard myself. The gate stood wide, and the wreckage of an entire Roman century was still shuffling through the portal.
-
-I didn't wait in my quarters for polished scrolls to be written up by clerks. I went from man to man under the torches. I wanted the truth raw.
-
+(disgusted)
 And what did I get? Madness. One soldier near the gate—dried black blood crusted down half his cheek—told me the story start to finish twice in a row, and the two tellings didn't even agree with each other! Another lad further in swore he hadn't heard a shout at all. Said he'd been holding the horse lines the whole time, and the beasts had simply started screaming and dying around him, one after another, out of thin air. A third started telling me how Marcellus went down, stopped dead halfway through the sentence, and admitted he couldn't swear whether he'd actually seen him fall or not.
 
-It took an hour just to piece the shape of it together. The recovery had started. A shout from the north trees—one man down before he cleared ten paces, an arrow buried to the feathers in his throat. Then a second shout from the south—too far to be the same bow—and another man down.
+It took an hour just to piece the shape of it together. The recovery had started. A shout from the north trees—one man down before he cleared ten paces, an arrow buried to the feathers in his throat. Then a second shout from the south—too far to be the same bow—and another man down. And then the horses. Blades to the hocks, spears straight into the chest. One animal after another collapsing onto its own rider. They hadn't even aimed at my cavalrymen! What kind of enemy ignores fifty armed legionaries just to butcher their mounts?
 
-And then the horses. Blades to the hocks, spears straight into the chest. One animal after another collapsing onto its own rider. They hadn't even aimed at my cavalrymen! What kind of enemy ignores fifty armed legionaries just to butcher their mounts?
-
+(bleak)
 In the middle of all that screaming horseflesh and blind mud, not one soldier spared a glance to see where his officer had gone. It wasn't until they dragged themselves back inside my gate under the torches that any of them realised the centurion wasn't with them.
 
 I stood in the middle of that bloody, trembling yard and gave the order, At first light, a party goes out. Full strength. We bring back our dead. All of them. And we do not come back inside these walls until we know that every man is accounted for.
 
 NARRATOR
+(panicked)
 Okay, quick. Use this door. They're coming in now.
 
 TORIA
+(grumpy)
 Gone already? I was hoping to send him off with a few more striges.
 
 THANA
 Leave him be, Greek.
 
 TIGRATAVA
-I caught the muster at first light. Too many torches flaring at the gate for an ordinary dawn shift—more men crowding the yard than yesterday, and nobody riding out ahead on point.
-
-I didn't wake the whole camp. Just slid back between the trunks and touched Tiata and Thilda on the shoulder.
-
-They're moving again, I told them. Same ground as yesterday, by the look of the column. More men this time.
+I caught the muster at first light. Too many torches flaring at the gate for an ordinary dawn shift—more men crowding the yard than yesterday, and nobody riding out ahead on point. I didn't wake the whole camp. Just slid back between the trunks and touched Tiata and Thilda on the shoulder. They're moving again, I told them. Same ground as yesterday, by the look of the column. More men this time.
 
 TIATA
 I was on my feet before the words settled. How many more?
@@ -1525,9 +1578,8 @@ THILDA
 The three of us crept along the ridge Tigratavā had marked the night before and settled flat in the fern. Below us, the column came out of the mist like a beaten hound. Slow. Horses bunched tight together, infantry hugging the stirrups instead of spreading into a screen. Every dozen paces, fifty helmets snapped toward the tree line at once.
 
 TIGRATAVA
-They worked the clearing with one hand on their hilts. Somewhere in the brush, a jay squawked—or maybe a branch cracked—and someone shouted. The entire column froze dead for half a minute, spears levelled at empty spruce.
-
-They're jumping at nothing, I whispered to Tiata.
+(amused)
+They worked the clearing with one hand on their hilts. Somewhere in the brush, a jay squawked—or maybe a branch cracked—and someone shouted. The entire column froze dead for half a minute, spears levelled at empty spruce. They're jumping at nothing, I whispered to Tiata.
 
 TIATA
 That's the point, I told her. Yesterday cost them a centurion and whatever dead they were still counting in the mud. Today they didn't know if the trees were going to open up again, or when, or from which side.
@@ -1539,26 +1591,18 @@ TOVE
 By the time you three wandered back, the morning at our fire was well underway. And our silver centurion by the birch looked like he hadn't shut an eye all night.
 
 TIATA
-I walked straight up to him, crouched down, and sliced the leather off his wrists and ankles.
-
-The armour comes off, I told him. The tunic under it, the greaves, the braccae, the boots, the cloak. All of it.
-
-He blinked up at me, stiff and red-eyed. But I'm a Roman officer—
-
-You were. I kept the blade steady and waited.
+I walked straight up to him, crouched down, and sliced the leather off his wrists and ankles. The armour comes off, I told him. The tunic under it, the greaves, the braccae, the boots, the cloak. All of it. He blinked up at me, stiff and red-eyed. But I'm a Roman officer— You were. I kept the blade steady and waited.
 
 TORIA
+(gleeful)
 Hands shaking like dry leaves! Piece by piece, he unbuckled the brass and dropped it in the pine needles until there was a neat little pile of iron at his feet, and a grown man kneeling in the dirt in nothing but a thin linen shift, shivering in the east wind.
 
 TOVE
 I walked over and dropped a folded bundle of grey wool right on the moss in front of his knees. That's the choice, I said. Wear it, or don't. I don't care either way, but you might.
 
 THANA
-A peasant girl's rough wool dress. Frayed at the hem, worn soft at the seams. He stared at it like it was a coiled viper and turned his chin away.
-
-I'll manage, he muttered.
-
-I couldn't help snorting. That's what he thinks now.
+(amused)
+A peasant girl's rough wool dress. Frayed at the hem, worn soft at the seams. He stared at it like it was a coiled viper and turned his chin away. I'll manage, he muttered. <snort> I couldn't help snorting. That's what he thinks now.
 
 TIATA
 We tied his bare ankles together, bound his wrists in front of him this time, and left him there. The camp went on around him as if he were another stump.
@@ -1567,33 +1611,24 @@ TARAN
 I strung my yew bow myself that morning. Checked the tiller in the grey light, tested the draw, slung it across my back. Ate hot meat when I was hungry, sat by the fire when I wanted warmth, laughed when Tove cracked a joke. I walked past that birch tree a dozen times before noon, and never once looked at his face.
 
 THANA
-By midday, thick grey cloud rolled in over the ridges and killed the sun. The wind swung around from the north, sharp as ice water. I lounged by the embers, warming my boots, and nodded toward the birch.
-
-The Praefectus's silver boy is beginning to tarnish, I said. He's going purple around the edges.
+By midday, thick grey cloud rolled in over the ridges and killed the sun. The wind swung around from the north, sharp as ice water. I lounged by the embers, warming my boots, and nodded toward the birch. The Praefectus's silver boy is beginning to tarnish, I said. He's going purple around the edges.
 
 TOVE
-Not a sound out of him, though. Stubborn bastard. Just hugged his knees to his chest in that thin linen, shaking so hard his ribs rattled. By late afternoon, when the light started dying under the trees, his teeth were clacking together like castanets.
+Not a sound out of him, though. Stubborn bastard. Just hugged his knees to his chest in that thin linen, shaking so hard his ribs rattled. By late afternoon, when the light started dying under the trees, his teeth were clacking together like castanets. I strolled past him toward the water skins, and out came a tiny, pathetic stammer. I'll take it.
 
-I strolled past him toward the water skins, and out came a tiny, pathetic stammer.
-
-I'll take it.
-
-I stopped, bent down, and scooped the grey wool off the dirt. Can't have you catching cold on top of everything else, can we now.
-
-I called across the fire to Taran. Help me dress the sweet lad, if you don't mind. I think he took his virtus off with his armour and he wants his dress on now.
+(teasing)
+I stopped, bent down, and scooped the grey wool off the dirt. Can't have you catching cold on top of everything else, can we now. I called across the fire to Taran. Help me dress the sweet lad, if you don't mind. I think he took his virtus off with his armour and he wants his dress on now.
 
 TARAN
-Oh, I didn't mind at all! I came right over, drew the Praefectus's own dagger from my belt, and held it right in front of Marcellus's nose while I sliced the cord off his wrists.
-
-He watched my hands the whole time. He knew those hands—three years standing idle by his cousin's wall, only allowed to hold wood for his dinner guests' amusement. And he knew the brass pommel on that knife, too.
-
-Arms in the air, I told him, and pulled the grey sack straight down over his ears.
+(gleeful)
+Oh, I didn't mind at all! I came right over, drew the Praefectus's own dagger from my belt, and held it right in front of Marcellus's nose while I sliced the cord off his wrists. He watched my hands the whole time. He knew those hands—three years standing idle by his cousin's wall, only allowed to hold wood for his dinner guests' amusement. And he knew the brass pommel on that knife, too. Arms in the air, I told him, and pulled the grey sack straight down over his ears.
 
 TOVE
+(teasing)
 I adjusted the collar, gave him a gentle little chuck under his bristly chin, and smiled. There we are. That's much warmer than virtus, isn't it.
 
 TORIA
-I still laugh thinking about that! I looked across the coals at the two of them and asked, What's virtus? Tove said it was just a joke.
+<chuckle> I still laugh thinking about that! I looked across the coals at the two of them and asked, What's virtus? Tove said it was just a joke.
 
 TOVE
 Well, it is a joke.
@@ -1605,46 +1640,30 @@ TIGRATAVA
 So I explained it to her. It's the Romans' idea of what makes a man. They think only men have the ability to act decisively under pressure.
 
 TORIA
-I fell about laughing at that! Well, he made a decision all right!
+<laugh> I fell about laughing at that! Well, he made a decision all right!
 
 THANA
-I tell you, Virtus! He looked more like a virgin then!
+<snort> I tell you, Virtus! He looked more like a virgin then!
 
 TOVE
-Every woman in that hollow was roaring!
+<laugh> Every woman in that hollow was roaring!
 
 THANA
 I wiped the tears out of my eyes and pointed at him. Better tie it to the birch again. It'll shiver itself out of its sack, otherwise.
 
 NARRATOR
+(exasperated)
 Okay, out you all go now.
 
 TORIA
+(grumpy)
 Hey, why do we have to go? Is the snivelling little cur having another shot?
 
 NARRATOR
 Just go... please!
 
 PRAEFECTUS
-I stayed in that yard the entire morning. Walking the cobbles from the gate to the praetorium, waiting for the column to return. When the gates finally swung open around midday, I was at the first rider's side before his horse stopped moving.
-
-Well? I demanded. Well?
-
-He was young, dust-caked, hollow-eyed. It took him two breaths just to understand I was speaking to him.
-
-Sir, we recovered six more of the fallen, as well as the four fallen the previous evening. The ground was—
-
-Is he among them? I asked.
-
-No, sir.
-
-Then where?
-
-I was getting desperate.
-
-We don't know, sir. We searched as far as—
-
-I almost lost my reason.
+I stayed in that yard the entire morning. Walking the cobbles from the gate to the praetorium, waiting for the column to return. When the gates finally swung open around midday, I was at the first rider's side before his horse stopped moving. Well? I demanded. Well? He was young, dust-caked, hollow-eyed. It took him two breaths just to understand I was speaking to him. Sir, we recovered six more of the fallen, as well as the four fallen the previous evening. The ground was— Is he among them? I asked. No, sir. Then where? I was getting desperate. We don't know, sir. We searched as far as— I almost lost my reason.
 
 RUFINUS
 You did lose it, sir.
@@ -1652,6 +1671,7 @@ You did lose it, sir.
 PRAEFECTUS
 Yes, I was being a bit unreasonable.
 
+(furious)
 You searched! I roared. Couldn't help it—every man in the yard turned to look, and I didn't care. You searched and you come back and tell me you don't know!
 
 RUFINUS
@@ -1659,14 +1679,10 @@ The poor young lad was shaking.
 Sir, every man who rode out yesterday is accounted for now. Six dead. Fifty-four returned. Centurion Marcellus is the only one who isn't.
 
 PRAEFECTUS
-Then go out again, I snapped. Now. Every man who can still sit a horse.
-
-Well he glanced up at the sky and started mumbling.
+(desperate)
+Then go out again, I snapped. Now. Every man who can still sit a horse. Well he glanced up at the sky and started mumbling.
 Sir, the light—
-
-By this stage, I really was being unreasonable.
-
-I did not ask you the hour! I grabbed the boy's forearm right over his leather bracer. You will turn this province inside out before you tell me a man of mine isn't anywhere. Men don't simply—
+By this stage, I really was being unreasonable. I did not ask you the hour! I grabbed the boy's forearm right over his leather bracer. You will turn this province inside out before you tell me a man of mine isn't anywhere. Men don't simply—
 
 RUFINUS
 That's when I stepped up and touched your arm.
@@ -1685,6 +1701,7 @@ RUFINUS
 I leaned in close and said, Sir. Not here.
 
 PRAEFECTUS
+(angry)
 I wasn't done, and said so.
 I am not finished—
 
@@ -1695,21 +1712,21 @@ DRACO
 I caught your other arm, and between the two of us we steered you across the cobbles, into the record room off the praetorium, and shut the oak door behind us. You paced those stone flags for five minutes before you could even draw a level breath.
 
 PRAEFECTUS
+(ashamed)
 They saw that, I said.
 
 DRACO
 They saw a man who's lost more in two days than most commanders lose in a year, I told you. It will pass.
 
 PRAEFECTUS
-I knew it would not pass! Four men. Then a woman gone from my own house without a trace. Then a full century sent out and come back in pieces. Now this. My cousin. Gone.
-
-Neither of you had an answer for that. You just stood there staring at the wax tablets on the table.
+(despairing, exhausted)
+I knew it would not pass! Four men. Then a woman gone from my own house without a trace. Then a full century sent out and come back in pieces. Now this. My cousin. Gone. Neither of you had an answer for that. You just stood there staring at the wax tablets on the table.
 
 RUFINUS
 Because there wasn't an answer, sir. Only procedure. You need to send word up the line, I said. Tonight. Before it's a week old and looks like something you sat on.
 
 PRAEFECTUS
-And say what? By Jupiter, I was exhausted. My throat felt full of ash. Say that seven women ended a patrol and left a witness on purpose? Say that a woman kept three years under guard walked out of a secure fort leaving no trace? Say a centurion, my own cousin, vanished off a battlefield right under the noses of his own century? Say that the same century returned in total disarray, having been shattered by the same hands—by seven women? Say that the entire cavalry division of that century returned on foot, having had—every man of them—his steed cut down beneath him? And I have no consistent account of any of it because not one man among them saw it clearly enough to give account!
+And say what? By Jupiter, I was exhausted. My throat felt full of ash. <exhale> Say that seven women ended a patrol and left a witness on purpose? Say that a woman kept three years under guard walked out of a secure fort leaving no trace? Say a centurion, my own cousin, vanished off a battlefield right under the noses of his own century? Say that the same century returned in total disarray, having been shattered by the same hands—by seven women? Say that the entire cavalry division of that century returned on foot, having had—every man of them—his steed cut down beneath him? And I have no consistent account of any of it because not one man among them saw it clearly enough to give account!
 
 I looked at both my senior officers. Tell me which part of that I write down, so whoever reads it doesn't think I've lost my mind.
 
@@ -1717,6 +1734,7 @@ NARRATOR
 Right, the next chapter...
 
 THANA
+(annoyed)
 Shut up, please. We're telling the story.
 On the first day, that fancy boy flinched at every shadow that crossed near the birch. By the fourth, he'd stopped noticing the sun moving across the sky.
 
@@ -1733,6 +1751,7 @@ TIGRATAVA
 Six days went by, and not a single Roman boot crossed the western road. The fort had pulled its head inside its shell. We couldn't let them forget we were still sitting outside their walls.
 
 TARAN
+(playful)
 On the fourth night, I crept down to the clearing edge and put a shaft straight into the west gatepost. Two fingers from the sentry's shoulder. Just a gentle tap on the wood to say good evening.
 
 THILDA
@@ -1760,51 +1779,48 @@ RUFINUS
 Which is why I didn't waste breath arguing with you, sir. I just asked how many men you wanted at your back and formed the square.
 
 DRACO
+(tense)
 Every man in that column walked into those woods expecting to die. Shields locked up under their chins, javelins raised, eyes tearing at every shadow in the ferns. Half of them looked ready to bolt before we even smelled the smoke.
 
 PRAEFECTUS
-Then we broke into the clearing.
+(dread)
+Then we broke into the clearing. It looked as though they'd stepped away to fetch water. A cook-fire still sending up thin grey wisps. Eight wool bedrolls laid out around the ash. Gear and tack stacked neatly. Five horses standing tethered at the far brush, calm, well-brushed, saddled and ready to mount. And beside a silver birch at the edge of the grass… a figure curled in the dirt.
 
-It looked as though they'd stepped away to fetch water. A cook-fire still sending up thin grey wisps. Eight wool bedrolls laid out around the ash. Gear and tack stacked neatly. Five horses standing tethered at the far brush, calm, well-brushed, saddled and ready to mount.
-
-And beside a silver birch at the edge of the grass… a figure curled in the dirt.
-
-I was the first out of the saddle. First across the moss. I dropped to both knees beside him, caught his shoulder, and turned his face up out of the pine needles.
-
-The same Marcellus I'd grown up beside. The same cousin whose arm I'd gripped at my own gate six days earlier. Wearing a ragged grey peasant woman's dress. No ropes on his wrists. No shackles on his ankles. Nothing holding him there at all.
-
-His eyes came up and met mine. Flat. Empty. Not a flicker of recognition. I said his name—twice—and he didn't make a sound. Didn't even blink.
+(shocked, heartbroken)
+I was the first out of the saddle. First across the moss. I dropped to both knees beside him, caught his shoulder, and turned his face up out of the pine needles. The same Marcellus I'd grown up beside. The same cousin whose arm I'd gripped at my own gate six days earlier. Wearing a ragged grey peasant woman's dress. No ropes on his wrists. No shackles on his ankles. Nothing holding him there at all. His eyes came up and met mine. Flat. Empty. Not a flicker of recognition. I said his name—twice—and he didn't make a sound. Didn't even blink.
 
 RUFINUS
+(urgent)
 I knelt behind you and caught your shoulder, sir. Come, sir. We couldn't linger in that open bowl.
 
 PRAEFECTUS
-I stood up like a man made of lead while two soldiers stooped and lifted him between them like a sack of flour. Every man in that clearing stood braced for an arrow out of the trees, a dart in the neck, waiting for the ambush to slam shut.
-
-We didn't search the brush. We didn't count the bedrolls twice. We turned around and marched straight back to the fort the way we came, every single man among us sweating through his wool, certain that several pairs of merciless eyes were watching our backs.
+(shaken)
+I stood up like a man made of lead while two soldiers stooped and lifted him between them like a sack of flour. Every man in that clearing stood braced for an arrow out of the trees, a dart in the neck, waiting for the ambush to slam shut. We didn't search the brush. We didn't count the bedrolls twice. We turned around and marched straight back to the fort the way we came, every single man among us sweating through his wool, certain that several pairs of merciless eyes were watching our backs.
 
 TORIA
+(gleeful)
 We're back!
-Oh, and we were watching! The second the last terrified legionary stumbled out of earshot down that track, I thought I was going to split my ribs laughing!
+Oh, and we were watching! The second the last terrified legionary stumbled out of earshot down that track, <laugh> I thought I was going to split my ribs laughing!
 
 THANA
-All eight of us leaning against the spruce trunks, howling!
-
-I've fought plenty of men who feared dying, I told them, wiping my eyes. This is the first time I've built one that fears living.
+(delighted)
+All eight of us leaning against the spruce trunks, howling! I've fought plenty of men who feared dying, I told them, wiping my eyes. This is the first time I've built one that fears living.
 
 TIGRATAVA
 A man afraid of dying stops costing you anything the heartbeat his throat opens. A man afraid of living carries that rot into every room he sits in, for as long as he breathes.
 
 THANA
-Can't argue with that.
+<chuckle> Can't argue with that.
 
 TORIA
+(amused)
 All I could think about was that night's report! That poor Praefectus sitting at his desk once his hand stopped shaking enough to hold a stylus! What does a Roman commander even scratch onto the wax? I lost a patrol. I lost a woman I kept three years and never thought could climb a fence. I lost half a century, and now I've lost my cousin's mind. Gods, I almost pitied the wax!
 
 THILDA
 It wasn't going to stay buried at Lorch, though. Whatever he wrote would go up the road to some desk clerk who's never breathed this forest's air. That man reads numbers he can't square, and he gets two choices, believe it, and admit the frontier is rotting from the inside; or doubt it, and wait for the next courier to prove him wrong. Either way, he loses sleep. Fear climbs a chain of command slower than it drops down one, but it climbs all the same.
 
 TOVE
+(excited)
 That's the part I like best! Not just Lorch. Whoever sits above the man who sits above the Praefectus. Some soft-handed magistrate who's never even heard of this place, staring at a parchment that says eight women tore up a century and sent a Roman officer home in a girl's dress, and nobody can explain how! That's not a bad week for one fort anymore. That's the whole of Rome on its head!
 
 THANA
@@ -1814,27 +1830,24 @@ TOVE
 Was I? Rome's whole trick is convincing everybody alive that the ladder can never flip. Man over woman. Master over slave. Citizen over everyone else. Put one officer in the exact rag he'd throw at one of us, tether him to a tree the exact way he tethered Taran for three years, and you haven't just broken one centurion. You've proved to every terrified soldier in that yard that the order isn't carved in stone. It only looked fixed because nobody had the nerve to turn it around on them!
 
 THANA
-Maybe not on its head just yet. Still—we had it on its knees, at least.
+<snort> Maybe not on its head just yet. Still—we had it on its knees, at least.
 
 THILDA
-I glanced south through the dark toward where Lorch sat hidden under the ridges. Right at the knee of their own frontier, I said.
-
-I turned to Taran. You probably heard them calling it the knee, didn't you?
+I glanced south through the dark toward where Lorch sat hidden under the ridges. Right at the knee of their own frontier, I said. I turned to Taran. You probably heard them calling it the knee, didn't you?
 
 TARAN
 Genu, I told her. The Knee. Every officer in that house cursed it at morning muster. Swore a wall with a crook in its leg was twice the headache to guard.
 
 THANA
-Too busy watching the knee to see us coming up behind the hamstring.
+<laugh> Too busy watching the knee to see us coming up behind the hamstring.
 
 TARAN
+(bitter)
 I wasn't laughing then. You can stand the whole empire on its head if it pleases you, I told them. I only care what it's done to the brute who used to toss me a wooden stick and call himself generous. Three years he let his cousin parade me across that hall like a dog taught to sit on command. Tonight, half his garrison is lying awake in the dark, staring at their own doors, wondering if the thing they can't see is already inside the room.
 I only wanted that one house to learn it isn't safe.
 
 TIATA
-I let them run it out before I spoke. It was good to hear them laugh—good to let the tension bleed off after a week in cold wet timber.
-
-All of that is true, I said, and exactly how we meant it to be. But Rome doesn't fall down because of one shattered century, or one broken centurion, or one dispatch a Praefectus can't bring himself to write straight. Empires rot from years of it. Done over and over, by people they never thought worth watching. Tonight was one more weight stacked onto the pile. There'll be others before we're done.
+I let them run it out before I spoke. It was good to hear them laugh—good to let the tension bleed off after a week in cold wet timber. All of that is true, I said, and exactly how we meant it to be. But Rome doesn't fall down because of one shattered century, or one broken centurion, or one dispatch a Praefectus can't bring himself to write straight. Empires rot from years of it. Done over and over, by people they never thought worth watching. <short pause> Tonight was one more weight stacked onto the pile. There'll be others before we're done.
 
 NARRATOR
 Right. Let's jump north and west a bit—up to Moguntiacum. Chapter twenty-eight.
@@ -1842,36 +1855,22 @@ Right. Let's jump north and west a bit—up to Moguntiacum. Chapter twenty-eight
 Priscus had been cornicularius for six years.
 
 PRISCUS
-It was closer to seven by then. Sitting at the same ink-stained oak table, wading through the same miserable mountains of papyrus.
+<sigh> It was closer to seven by then. Sitting at the same ink-stained oak table, wading through the same miserable mountains of papyrus. That morning started like any other. A requisition for boiled tent leather. A petty squabble from Nida over short-changed wheat measures. Two cavalry decurions writing three-page letters calling each other thieves over a single horse neither of them had actually paid for.
 
-That morning started like any other. A requisition for boiled tent leather. A petty squabble from Nida over short-changed wheat measures. Two cavalry decurions writing three-page letters calling each other thieves over a single horse neither of them had actually paid for.
+And tucked underneath all that clutter sat a thick stack of frontier reports tied tight with hemp cord. I'd been putting it off since sunrise. You cut that cord, and it's all the same thing off the Leemess—fort after fort bleeding out, Alemanni war bands smashing palisades at will. I sliced the string and read them down the pile. Men dead, exact figures inked in the margins. Ground lost, or held at a cost some centurion wanted noted for his pension. Half of them begged for fresh grain. The other half begged for men. A few didn't beg for anything—just wanted the dead written down before someone forgot they existed.
 
-And tucked underneath all that clutter sat a thick stack of frontier reports tied tight with hemp cord. I'd been putting it off since sunrise. You cut that cord, and it's all the same thing off the Leemess—fort after fort bleeding out, Alemanni war bands smashing palisades at will.
+Near the very bottom sat the dispatch from Fort Lorch. Its wax seal was already cracked open by the courier chain. I read it once. Then I laid one finger under the lines and read it again. A routine patrol wiped out west of the fort, one recruit sent back alive on purpose to talk. A captive Caledonian woman vanished from the Praefectus's own house the very same night. A full century marched out to collect the four dead—ambushed in turn, every cavalry horse cut down beneath its rider. And the centurion commanding them—the Praefectus's own cousin, the parchment made sure to underline—gone missing off the field without a footprint, even after a thorough search.
 
-I sliced the string and read them down the pile. Men dead, exact figures inked in the margins. Ground lost, or held at a cost some centurion wanted noted for his pension. Half of them begged for fresh grain. The other half begged for men. A few didn't beg for anything—just wanted the dead written down before someone forgot they existed.
-
-Near the very bottom sat the dispatch from Fort Lorch. Its wax seal was already cracked open by the courier chain.
-
-I read it once. Then I laid one finger under the lines and read it again.
-
-A routine patrol wiped out west of the fort, one recruit sent back alive on purpose to talk. A captive Caledonian woman vanished from the Praefectus's own house the very same night. A full century marched out to collect the four dead—ambushed in turn, every cavalry horse cut down beneath its rider. And the centurion commanding them—the Praefectus's own cousin, the parchment made sure to underline—gone missing off the field without a footprint, even after a thorough search.
-
-Cassius sat at the next desk. A tribune, six months off the boat from Italy, buried behind a neat little wall of morning wax tablets.
-
-Cassius, I called over. Read this one.
+Cassius sat at the next desk. A tribune, six months off the boat from Italy, buried behind a neat little wall of morning wax tablets. Cassius, I called over. Read this one.
 
 CASSIUS
-I came over without even setting my stylus down. Read it standing up, mouthing the worst parts.
-
-Peculiar, I said.
+I came over without even setting my stylus down. Read it standing up, mouthing the worst parts. Peculiar, I said.
 
 PRISCUS
 That's the word I had for it.
 
 CASSIUS
-I looked at the structure of it. The patrol, the century, the missing centurion—that's one war band, one engagement stretched across three ugly days. He sets it down clearly enough.
-
-I tapped a line halfway down the sheet. A house slave slipping out in the dark has nothing to do with two tactical ambushes and an abducted officer, yet he writes the whole mess as if it's one continuous assault.
+I looked at the structure of it. The patrol, the century, the missing centurion—that's one war band, one engagement stretched across three ugly days. He sets it down clearly enough. I tapped a line halfway down the sheet. A house slave slipping out in the dark has nothing to do with two tactical ambushes and an abducted officer, yet he writes the whole mess as if it's one continuous assault.
 
 PRISCUS
 We couldn't figure out why Alemanni raiders would steal a single Caledonian woman.
@@ -1890,19 +1889,14 @@ So I tucked Lorch back in with Dalkingen, Abusina, and a burned granary off the 
 
 <pause>
 
-A week passed. Maybe ten days. Then a second dispatch from Lorch came clattering through the yard at dusk.
+A week passed. Maybe ten days. Then a second dispatch from Lorch came clattering through the yard at dusk. One single sheet of papyrus. Shorter than the first. The red wax was still warm and soft enough that my thumb left a print in it when I cracked it open by the window, straining against the last grey smear of daylight.
 
-One single sheet of papyrus. Shorter than the first. The red wax was still warm and soft enough that my thumb left a print in it when I cracked it open by the window, straining against the last grey smear of daylight.
-
+(stunned)
 The centurion had been found alive.
 
-I read the rest of it. The first recovery sent for four corpses had lost the centurion. The second recovery the next morning dragged back ten bodies total and proved he was the only man still unaccounted for. Then—six full days passed with not a single patrol leaving the gates. Not one. Until the Praefectus finally rode out himself with every soldier who could still sit a saddle.
+I read the rest of it. The first recovery sent for four corpses had lost the centurion. The second recovery the next morning dragged back ten bodies total and proved he was the only man still unaccounted for. Then—six full days passed with not a single patrol leaving the gates. Not one. Until the Praefectus finally rode out himself with every soldier who could still sit a saddle. They found a camp. Fire still smoking. Horses standing saddled. And the centurion curled in the dirt beside it—alive, stripped of his brass, and completely out of his wits. Hasn't uttered a word since. The fort's surgeon couldn't name the fever.
 
-They found a camp. Fire still smoking. Horses standing saddled. And the centurion curled in the dirt beside it—alive, stripped of his brass, and completely out of his wits. Hasn't uttered a word since. The fort's surgeon couldn't name the fever.
-
-I walked straight across the floor and dropped the sheet onto Cassius's tablets.
-
-The Lorch report. From a fortnight back.
+I walked straight across the floor and dropped the sheet onto Cassius's tablets. The Lorch report. From a fortnight back.
 
 CASSIUS
 I remembered it.
@@ -1913,6 +1907,7 @@ The cousin's turned up, I said. Alive. Not right in the head. Read it.
 CASSIUS
 I held it close to the oil lamp and went through it line by line.
 
+(uneasy)
 That's not grief, I said when I reached the bottom.
 He writes that six days went by with nobody in a three-hundred-man fort willing to cross that ground. Then when he finally musters the nerve to go himself, they walk into an active camp—cook-fire smoking, mounts saddled, packs stacked like whoever owns it just stepped behind a bush—and nobody there. I laid the papyrus flat. Six days of paralysis, followed by an inhabited camp with no inhabitants.
 
@@ -1926,11 +1921,7 @@ PRISCUS
 So I took the dispatches in to Ligarius.
 
 LIGARIUS
-As a beneficiarius, I didn't take orders from a fort centurion. I answered straight to the governor's office, and rode wherever the ink pointed. Some months I sat idle sharpening reeds; other months I was in the saddle before dawn because someone's numbers didn't add up.
-
-I'd worked that position in three provinces before Germania Superior. My reports had put two officers in front of courts-martial. Usually, though, it's dull mud—a quartermaster skimming barley sacks, or a roadside killing blamed on bandits that turns out to be two drunken legionaries arguing over dice.
-
-Early autumn, Priscus walked into my chamber carrying two sheets of papyrus.
+As a beneficiarius, I didn't take orders from a fort centurion. I answered straight to the governor's office, and rode wherever the ink pointed. Some months I sat idle sharpening reeds; other months I was in the saddle before dawn because someone's numbers didn't add up. I'd worked that position in three provinces before Germania Superior. My reports had put two officers in front of courts-martial. Usually, though, it's dull mud—a quartermaster skimming barley sacks, or a roadside killing blamed on bandits that turns out to be two drunken legionaries arguing over dice. Early autumn, Priscus walked into my chamber carrying two sheets of papyrus.
 
 PRISCUS
 Lorch, I said. Read both of these before I start talking.
@@ -1954,38 +1945,30 @@ PRISCUS
 We needed someone with cold eyes to walk that ground and ask the questions the Praefectus couldn't seem to answer.
 
 LIGARIUS
-I packed both dispatches in my leather case and rode out the next morning. Alone, leading one packhorse.
+I packed both dispatches in my leather case and rode out the next morning. Alone, leading one packhorse. The highway southeast ran smooth enough for the first day, then narrowed into rutted clay as Rome's stone gave way to timber. Four days in the saddle without seeing a single hostile blade.
 
-The highway southeast ran smooth enough for the first day, then narrowed into rutted clay as Rome's stone gave way to timber. Four days in the saddle without seeing a single hostile blade.
-
-When Lorch finally sat in front of me, it didn't look like a garrison under siege. Walls intact. Ditch clean. Gate manned. Nothing about those grey stones hinted at two butchered patrols, a vanished household slave, or a mute centurion.
-
-Yet when I reined up at the gate to give my name, the sentry didn't even run through the checklist—who I served, where I rode from, how long I meant to stay. He barely glanced at my belt seal. Just waved me through the arch while his eyes stayed glued to the dark line of trees west of the fort.
+When Lorch finally sat in front of me, it didn't look like a garrison under siege. Walls intact. Ditch clean. Gate manned. Nothing about those grey stones hinted at two butchered patrols, a vanished household slave, or a mute centurion. Yet when I reined up at the gate to give my name, the sentry didn't even run through the checklist—who I served, where I rode from, how long I meant to stay. He barely glanced at my belt seal. Just waved me through the arch while his eyes stayed glued to the dark line of trees west of the fort.
 
 PRAEFECTUS
-I received him the minute his boots hit the praetorium flags. Why pretend? Most commanders treat a governor's investigator like a hangman before he opens his satchel. I was past pride.
-
-You've read the dispatches? I asked him.
+(weary)
+I received him the minute his boots hit the praetorium flags. Why pretend? Most commanders treat a governor's investigator like a hangman before he opens his satchel. I was past pride. You've read the dispatches? I asked him.
 
 LIGARIUS
 Both.
 
 PRAEFECTUS
-So you already knew most of it. Ask what you need, I said. I've nothing left to hide.
+<exhale> So you already knew most of it. Ask what you need, I said. I've nothing left to hide.
 
 NARRATOR
+(anxious)
 But I think you'd better hide now, sir.
 
 TIGRATAVA
 I'd watched that gate from the same pine ridge for eleven straight mornings. Always the dawn hour—that's when night sentries get sloppy and cold. Mostly, nothing changed. Same lone guards pacing the parapet, same thin curls of kitchen smoke, and still not a single boot stepping onto the western road.
 
-Then, on the eleventh morning, a rider came down the trail from the northwest.
+Then, on the eleventh morning, a rider came down the trail from the northwest. Alone. Leading a packhorse loaded with two hide cases and a wool bedroll. Not a courier—couriers flog their horses and ride hard. This man kept an easy, steady walk. Good horse, well-fed, better iron on its hooves than any common soldier rides. Plain travelling wool cloak, no bronze glinting underneath, and a stiff leather document case slung diagonally across his shoulders.
 
-Alone. Leading a packhorse loaded with two hide cases and a wool bedroll. Not a courier—couriers flog their horses and ride hard. This man kept an easy, steady walk. Good horse, well-fed, better iron on its hooves than any common soldier rides. Plain travelling wool cloak, no bronze glinting underneath, and a stiff leather document case slung diagonally across his shoulders.
-
-The gate swung open the instant he reached the ditch. I'd watched that arch for weeks. Every other arrival—messengers, supply carts, patrols—had to sit in the dirt answering questions before those oak leaves budged an inch. This stranger didn't even have to slow his horse.
-
-I slipped down off the ridge and took it straight to Tiata.
+The gate swung open the instant he reached the ditch. I'd watched that arch for weeks. Every other arrival—messengers, supply carts, patrols—had to sit in the dirt answering questions before those oak leaves budged an inch. This stranger didn't even have to slow his horse. I slipped down off the ridge and took it straight to Tiata.
 
 TIATA
 I asked if there was any second rider hanging back in the timber, and how he was dressed.
@@ -2003,13 +1986,15 @@ TIATA
 Yes, but an officer doesn't cross open timber without at least one trooper at his back—usually four. This man was riding alone, hauling nothing but dried rations and parchment. That ruled out a field officer. Even if the sentries knew him by sight, a familiar face didn't explain a document satchel or riding solo through Alemanni country. No—it had to be an investigator. Someone sent down to read what happened here and ink it down for a desk above the Praefectus.
 Which is also exactly what we set out to make them do.
 
-I looked around the circle at the seven of them. It doesn't mean we've won, I said. Yet.
+I looked around the circle at the seven of them. It doesn't mean we've won, I said. <short pause> Yet.
 
 TARAN
+(playful)
 All right, we'll go, but we'll be back. Just like Tiata said.
 
 NARRATOR
-Sorry, sir. Proceed.
+(flustered)
+<sigh> Sorry, sir. Proceed.
 
 LIGARIUS
 I spent my first day at Lorch taking testimony, and that included spending time with Marcellus himself.
@@ -2026,21 +2011,18 @@ RUFINUS
 And we both knew gentle questions weren't going to reach him.
 
 LIGARIUS
-They weren't. So I changed tack, stood over him, and raised my voice.
+(stern)
+They weren't. So I changed tack, stood over him, and raised my voice. Does Disciplina mean nothing to you? I shouted at him. How can you claim to be a centurion when you allow your men to walk back to camp in disarray and without you? A Roman soldier holds his order even in captivity. How much more a centurion?
 
-Does Disciplina mean nothing to you? I shouted at him. How can you claim to be a centurion when you allow your men to walk back to camp in disarray and without you? A Roman soldier holds his order even in captivity. How much more a centurion?
+All he gave me was the faintest shake of his head. So I went harder. Where is your Virtus? I've seen the dress. How could you have allowed such a thing? Then I leaned right down and spoke directly into his ear. And your Fama is destroyed. Do you have no regard for your father's house? Have you not thought of the man who put his confidence in you? You have brought shame on yourself, and your cousin, the Praefectus, is a ruined man. Do you not care about how your men will remember you?
 
-All he gave me was the faintest shake of his head.
-
-So I went harder. Where is your Virtus? I've seen the dress. How could you have allowed such a thing? Then I leaned right down and spoke directly into his ear. And your Fama is destroyed. Do you have no regard for your father's house? Have you not thought of the man who put his confidence in you? You have brought shame on yourself, and your cousin, the Praefectus, is a ruined man. Do you not care about how your men will remember you?
-
-I sat down opposite him again and waited. For a few moments there appeared to be no response at all. Then he lifted his head and looked me dead in the eye. I'm telling you now, it was not the stare of the catatonic. He was fully lucid and I could swear he had his full senses, which made his statement all the more incomprehensible. I'll never forget his exact words. He said,
-
-Feminitas outweighs Disciplina, he said. I have seen Virtus in women beyond anything you or I will ever have. Fama has no more substance than the morning mist.
+(shocked)
+I sat down opposite him again and waited. For a few moments there appeared to be no response at all. Then he lifted his head and looked me dead in the eye. I'm telling you now, it was not the stare of the catatonic. He was fully lucid and I could swear he had his full senses, which made his statement all the more incomprehensible. I'll never forget his exact words. He said, Feminitas outweighs Disciplina, he said. I have seen Virtus in women beyond anything you or I will ever have. Fama has no more substance than the morning mist.
 
 Then his chin dropped back to his chest, and he said nothing more.
 
 PRAEFECTUS
+(hurt, indignant)
 He spoke to you? You never breathed a word of that to me.
 
 LIGARIUS
@@ -2049,15 +2031,14 @@ Why would I tell you? It was nonsense. I sat there watching him for several mome
 The second day, I asked for an escort out to the western ground.
 
 PRAEFECTUS
+(bitter)
 And I couldn't raise one. Men I'd commanded for years came up with one excuse after another rather than step out that gate.
 
 RUFINUS
 Excuses had nothing to do with it, sir—they were terrified. You had to order me to select four men I could trust and give them the choice between forming the escort or immediate dishonourable discharge. And send me along to make sure they went.
 
 LIGARIUS
-The ambush clearing was exactly as both dispatches had described it—ground churned wide by more than one fight, drag marks all running the same way toward where the recovery carts must have stood. Everything I expected to see, and not a single clue as to who the assailants were.
-
-Once I'd finished going over the site, I had Rufinus take me on to the place where you'd found Marcellus.
+The ambush clearing was exactly as both dispatches had described it—ground churned wide by more than one fight, drag marks all running the same way toward where the recovery carts must have stood. Everything I expected to see, and not a single clue as to who the assailants were. Once I'd finished going over the site, I had Rufinus take me on to the place where you'd found Marcellus.
 
 RUFINUS
 And we got within sight of that camp and all four of them stopped dead. Would not take another step closer. I put the threat of immediate dishonourable discharge right back in their faces, and every last one of them told me they'd rather take dishonourable discharge than face what Marcellus had faced.
@@ -2069,9 +2050,7 @@ RUFINUS
 Someone had to, sir. If I'd walked in behind you, those four would have bolted straight back to Lorch.
 
 LIGARIUS
-So I approached the camp alone.
-
-Stepped cautiously out of the tree line into a clearing that was plainly a lived-in camp, just as the second dispatch had described—fire burning low, five horses tethered nearby, calm and well-cared-for, and eight bedrolls arranged around the coals.
+So I approached the camp alone. Stepped cautiously out of the tree line into a clearing that was plainly a lived-in camp, just as the second dispatch had described—fire burning low, five horses tethered nearby, calm and well-cared-for, and eight bedrolls arranged around the coals.
 
 Eight. That was what threw me at the time. The lad from the first patrol had said seven, and I'd gone back over his testimony more carefully than anyone else's because it was the only account not given in the middle of a fight. Yet there were eight bedrolls on the ground. Either the lad had been in error, or an eighth had joined them—and the obvious thought was the Caledonian captive who'd vanished from your household.
 
@@ -2083,6 +2062,7 @@ Even so, I couldn't make it fit back then. I only knew her by report—three yea
 
 And even granting the eight—granting Taran, granting whatever local grievance had raised the rest—I still couldn't make the numbers answer for what had been done to Marcellus's century. Two ambush points working in coordination, timed apart just far enough to split the response. Every horse in a mounted division cut down inside minutes in a fight where fifty men couldn't hold together long enough to protect their own mounts. A centurion taken from under the noses of his own escort, and not one man among fifty who saw it happen.
 
+(awed)
 That was command—someone reading the ground, dividing the labour, timing the strikes to land when the confusion was thickest. I had questioned officers across three provinces who couldn't have managed that with a century of trained men under them.
 
 Walking back to the fort as the light went, I put the report into order in my head. I kept strictly to what I could stand behind, seven confirmed at the first engagement on the word of a released witness I judged reliable; a camp found after showing eight; a captive missing from the Praefectus's household that same night, timing noted and connection unproven; and coordination in the second engagement beyond what I'd expect of an undisciplined local band, suggesting direction from an unidentified source.
@@ -2091,17 +2071,14 @@ PRAEFECTUS
 And you left out the rest.
 
 LIGARIUS
-I left out the one thing I couldn't bring myself to set to wax—that eight women alone might have done all of it. I turned the sentence over all the way back through the trees. The ground had told me plainly enough; at the time, I just lacked a place in my own mind to hold it.
+I left out the one thing I couldn't bring myself to set to wax—that eight women alone might have done all of it. I turned the sentence over all the way back through the trees. <short pause> The ground had told me plainly enough; at the time, I just lacked a place in my own mind to hold it.
 
 TARAN
+(excited)
 We're back again! Look out!
 
 THILDA
-I held the ridge above Lorch's west gate the morning after the outsider rode in.
-
-Nothing stirred until mid-morning, when the gate opened and an escort marched out—four men on foot, one centurion, and the stranger Tigratavā had spotted the day before. No horses, no haste. Just a steady walking pace, aimed straight at the old ambush site.
-
-I slid down off the ridge and was back in camp within half an hour. I kept it plain, There's an escort heading this way. Four foot soldiers, one centurion and the stranger.
+I held the ridge above Lorch's west gate the morning after the outsider rode in. Nothing stirred until mid-morning, when the gate opened and an escort marched out—four men on foot, one centurion, and the stranger Tigratavā had spotted the day before. No horses, no haste. Just a steady walking pace, aimed straight at the old ambush site. I slid down off the ridge and was back in camp within half an hour. I kept it plain, There's an escort heading this way. Four foot soldiers, one centurion and the stranger.
 
 TIATA
 We cleared the camp and moved up into the tree line overlooking the ambush site, keeping deep in the timber the whole way. Below us, the stranger went to work on the churned earth—crouching over the drag marks, tracing them out to where the recovery carts had stood. Methodical. Noting everything down on a wax tablet he pulled from that leather pouch on his back.
@@ -2116,9 +2093,11 @@ TORIA
 Then he straightened up, turned to the centurion, and clearly told them to take him on to our camp. We slipped along the ridge behind the trees, staying well out of earshot.
 
 THANA
+(amused)
 That was the best part of the morning. The moment our clearing came into view, the escort's nerve snapped clean in half.
 
 TOVE
+(amused)
 You didn't need to be within earshot to read that argument! The centurion—Rufinus, was it?—started barking orders, pointing at the trees, clearly laying down the law. Those four legionaries just stood there with their boots nailed to the moss. Wouldn't move an inch.
 
 THILDA
@@ -2140,23 +2119,24 @@ TIGRATAVA
 When he finished, he stood up, left the clearing the exact way he'd come, unhurried, and rejoined his terrified escort to walk back to the fort.
 
 TOVE
-As soon as they were clear down the track, we laughed about how much the eight bedrolls seemed to interest him.
+<chuckle> As soon as they were clear down the track, we laughed about how much the eight bedrolls seemed to interest him.
 
 THANA
 Yes, because the boy from the first patrol would have reported seven, and nobody in that second attack would have been able to count anything.
 
 TARAN
+(anxious)
 I didn't like it. Eight bedrolls meant one too many, and I'd only been gone from Lorch a week. I was sure he'd figure out I was there.
 
 TIATA
-But you had left Lorch, that much he knew. But for him to believe that you were still that close, he'd have to be thinking either he's mad, or you are.
-
-It was true. Rome wouldn't attack what it didn't believe in.
+But you had left Lorch, that much he knew. But for him to believe that you were still that close, he'd have to be thinking either he's mad, or you are. It was true. Rome wouldn't attack what it didn't believe in.
 
 TOVE
+(cheerful)
 I was tired of sitting in the ferns watching Romans scratch their heads. So I looked around the group and suggested we pay our new friend a visit. He'd come all this way because of us. It would be rude not to return the courtesy.
 
 TORIA
+(teasing)
 And since gatecrashing seemed impolite, we decided we should send a message ahead, to let them know we were coming.
 
 THANA
@@ -2182,6 +2162,7 @@ TIGRATAVA
 And I had vantage points marked on both the north and south ridges—well inside bowshot of the ramparts. And since the evening wind usually blew out of the north-west, I figured the north shot the easier draw. I asked Taran if she had a preference.
 
 TARAN
+(eager)
 I jumped at the south shot. Didn't even have to think about it—that south wall looked straight down onto the praetorium roof.
 
 TIATA
@@ -2213,12 +2194,11 @@ TARAN
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaarrgh!!!
 
 TIATA
-Did you have to do that again? You make me jump every time you do it.
+(startled)
+<sharp intake> Did you have to do that again? You make me jump every time you do it.
 
 TARAN
-Why else do you think I do it?
-
-Anyway, that's the noise I made when I dropped straight out of the oak boughs. I landed right in the middle of their file with both daggers flying.
+<chuckle> Why else do you think I do it? Anyway, that's the noise I made when I dropped straight out of the oak boughs. I landed right in the middle of their file with both daggers flying.
 
 TOVE
 I swung in low from the left with the axe while Toria tore into the opposite flank with her falcata!
@@ -2227,10 +2207,11 @@ THANA
 And the last man at the tail of the file didn't even get to turn around before the skin on his neck became intimately acquainted with Domino Gladio.
 
 TACITA
+(cold)
 Stay.
 
 THANA
-He had no option, Tacita!
+<snort> He had no option, Tacita!
 
 TIATA
 Tigratavā and I stepped out and relieved him of his sword, his shield, and every scrap of armour, leaving him shivering in his wool under-tunic.
@@ -2240,9 +2221,11 @@ THANA
 He didn't wait to see if you had any more words of advice. He started walking straight down the road like a docile pack-mule, and Tacita melted into the scrub twenty paces behind his heels.
 
 TOVE
+(concerned)
 That was when I caught sight of the blood welling out of Toria's right bracer. One of those bastards had clipped her forearm deeper than she let on. I grabbed her wrist, pulled the bracer off, and started wrapping linen round it on the spot. She was grimacing like a gorgon, but trying to make out it was nothing. You'll live, I told her. But you're done for today.
 
 TORIA
+(defensive)
 I could've kept going! Still, you and Thana hauled me off back toward the new camp. They reckon I was leaning on your shoulder.
 
 TOVE
@@ -2270,10 +2253,10 @@ THANA
 He would have barely finished passing on our regards.
 
 TIATA
-I looked around the circle at all eight faces in the firelight before I voiced my thoughts. I wondered how soon their visitor would be leaving, because there wasn't a side of that fort he could trust.
+I looked around the circle at all eight faces in the firelight before I voiced my thoughts. <short pause> I wondered how soon their visitor would be leaving, because there wasn't a side of that fort he could trust.
 
 NARRATOR
-Right, moving on. Where were we? Oh yes, go on.
+<throat-clearing> Right, moving on. Where were we? Oh yes, go on.
 
 LIGARIUS
 I had sent my report north to Moguntiacum that very afternoon, sealed and handed to a courier. As far as I was concerned, my business at Lorch was finished, and I meant to ride home within the week. I told the Praefectus as much over dinner.
@@ -2281,40 +2264,21 @@ I had sent my report north to Moguntiacum that very afternoon, sealed and handed
 PRAEFECTUS
 I broke out the best Falernian wine in my cellar. For the first time since you arrived, the talk ran easy—old postings, mutual acquaintances back at headquarters—anything that didn't touch the western woods.
 
+(alarmed)
 And then the shouts went up. From everywhere at once—north, east, south.
 
 LIGARIUS
-We were on our feet and out through the praetorium door in two strides. Soldiers were sprinting toward the north rampart stair, others pelting south, and a tight knot of men was crowding the eastern gate. One runner came tearing straight across the cobbles toward us, gasping for air.
-
-Sir! he panted. North wall. A sentry's down. Arrow. From the north-east ridge.
-
-Before he'd even caught his breath, a second runner skidded up beside him, South wall the same, sir. Both of them, struck at the same moment.
+(urgent)
+We were on our feet and out through the praetorium door in two strides. Soldiers were sprinting toward the north rampart stair, others pelting south, and a tight knot of men was crowding the eastern gate. One runner came tearing straight across the cobbles toward us, gasping for air. Sir! he panted. North wall. A sentry's down. Arrow. From the north-east ridge. Before he'd even caught his breath, a second runner skidded up beside him, South wall the same, sir. Both of them, struck at the same moment.
 
 PRAEFECTUS
-The wine turned to vinegar in my belly. I marched straight for the eastern gate with Ligarius at my shoulder. The soldiers parted—and there in the torchlight stood another half-naked recruit, shivering in his under-tunic, skin blue with gooseflesh.
+(dread)
+The wine turned to vinegar in my belly. I marched straight for the eastern gate with Ligarius at my shoulder. The soldiers parted—and there in the torchlight stood another half-naked recruit, shivering in his under-tunic, skin blue with gooseflesh. I'd seen this exact tableau weeks ago. I barely got the word out, Report.
 
-I'd seen this exact tableau weeks ago. I barely got the word out, Report.
-
-Five of us went out on the eastern loop, he stammered. We didn't come back on time. They were waiting for us on the bend before the ford. I'm the one they sent back with a message.
-
-How many? I demanded.
-
-I never saw more than four. Could have been more I didn't see.
-
-Weapons?
-
-I don't know, sir. It was fast.
+Five of us went out on the eastern loop, he stammered. We didn't come back on time. They were waiting for us on the bend before the ford. I'm the one they sent back with a message. How many? I demanded. I never saw more than four. Could have been more I didn't see. Weapons? I don't know, sir. It was fast.
 
 LIGARIUS
-I stepped in before the Praefectus could rattle the boy further. You said they sent you back with a message. I said, What was the message?
-
-The big one said to tell your visitor we look forward to meeting him.
-
-I paused at that. Is that all they said? I asked.
-
-No, sir. They said, We haven't gone anywhere, have we?'
-
-I asked him if they'd mentioned the north or south walls. Nothing.
+I stepped in before the Praefectus could rattle the boy further. You said they sent you back with a message. I said, What was the message? The big one said to tell your visitor we look forward to meeting him. I paused at that. Is that all they said? I asked. No, sir. They said, We haven't gone anywhere, have we? I asked him if they'd mentioned the north or south walls. Nothing.
 
 I looked toward the north stair, then south, then back at that trembling boy. Then I ordered Rufinus to bring me the men nearest each wall shot—separately, and immediately—into the record room off the praetorium.
 
@@ -2324,46 +2288,39 @@ I had both witnesses in front of you within a quarter hour.
 LIGARIUS
 And both stories matched down to the breath. Neither man had seen a shadow at the tree line or heard a bowstring before the sentry beside him dropped. Both placed the strikes at the exact same moment, from deep inside the trees.
 
-I set my stylus down on the desk and rubbed my eyes. Two dead on the wall, I said. Struck within the same breath, on two sides of this fort that face away from each other. A patrol taken on a third side, the same evening, by the same method that was used on the first attack. One survivor released, stripped, sent back walking.
-
-I looked straight at the Praefectus. I've spent the last two days telling myself this was contained to the ground west of your walls. I don't know what to think now.
+(defeated)
+I set my stylus down on the desk and rubbed my eyes. Two dead on the wall, I said. Struck within the same breath, on two sides of this fort that face away from each other. A patrol taken on a third side, the same evening, by the same method that was used on the first attack. One survivor released, stripped, sent back walking. I looked straight at the Praefectus. I've spent the last two days telling myself this was contained to the ground west of your walls. I don't know what to think now.
 
 PRAEFECTUS
+(angry)
 It was clear to me that it was not just seven women in a forest. I told you as much. I said that it must be something that can stand at my own walls and put arrows through my sentries. You disagreed.
 
 LIGARIUS
-Well, I could see it was still seven women, or eight. What had changed was where I believed the edge of their reach to be.
-
-I stood up behind the table. I knew where their camp sat—I'd stood in the middle of it myself—and by every report at Lorch, it hadn't moved in over two weeks.
+Well, I could see it was still seven women, or eight. What had changed was where I believed the edge of their reach to be. I stood up behind the table. I knew where their camp sat—I'd stood in the middle of it myself—and by every report at Lorch, it hadn't moved in over two weeks.
 
 PRAEFECTUS
 I thought you'd finally lost your wits too, suggesting you thought it to be carelessness.
 
 LIGARIUS
-Yes, but I thought it more likely confidence, possibly overconfidence. As I said that night, your garrison had refused to set foot on that ground since well before I had arrived. They'd had two proofs that nobody from your fort would follow them home. A band that bold, sitting that long in one place, weren't hiding from you. They'd decided they didn't need to.
-
-I leaned on my knuckles. Tonight, while this fort is watching in every direction, I said, that camp is very likely unwatched. They've had no reason yet to think we'd dare attack.
+Yes, but I thought it more likely confidence, possibly overconfidence. As I said that night, your garrison had refused to set foot on that ground since well before I had arrived. They'd had two proofs that nobody from your fort would follow them home. A band that bold, sitting that long in one place, weren't hiding from you. They'd decided they didn't need to. I leaned on my knuckles. Tonight, while this fort is watching in every direction, I said, that camp is very likely unwatched. They've had no reason yet to think we'd dare attack.
 
 PRAEFECTUS
+(stunned)
 I stared at you for a long moment, because it dawned on me that you were proposing we go to them.
 
 LIGARIUS
 Exactly. Before sunrise the following day.
 
 NARRATOR
+(nervous)
 It's okay, it's just Tove, and she hasn't got her axe. Yes, the others are coming.
 
 TOVE
-I had the last watch before dawn—still over an hour till grey light—when Lorch lit up like midwinter solstice.
-
-They hadn't kept regular torches burning on the walls since the first week Tigratavā watched the place. Suddenly the entire parapet was blazing end to end, and men were swarming across the yard below. I slipped back and shook Tiata's shoulder.
-
-Something's happening at the fort, I told her. Torches lit along the whole wall. The yard is alive with men on the move.
+(excited)
+I had the last watch before dawn—still over an hour till grey light—when Lorch lit up like midwinter solstice. They hadn't kept regular torches burning on the walls since the first week Tigratavā watched the place. Suddenly the entire parapet was blazing end to end, and men were swarming across the yard below. I slipped back and shook Tiata's shoulder. Something's happening at the fort, I told her. Torches lit along the whole wall. The yard is alive with men on the move.
 
 THANA
-We crept up to the rise and watched the main gate yawn open. A column poured out—more than twice as thick as either of the ones before it—and swung straight west.
-
-I nearly laughed out loud when I realised they were headed for the old site.
+We crept up to the rise and watched the main gate yawn open. A column poured out—more than twice as thick as either of the ones before it—and swung straight west. <snort> I nearly laughed out loud when I realised they were headed for the old site.
 
 TIATA
 They were indeed. I glanced across at Tove in the dark. You had us move camp yesterday. What did you see that I didn't? I asked.
@@ -2375,14 +2332,15 @@ TIATA
 So I just said, Keep not liking it. It's useful.
 
 TORIA
-I wasn't watching the column; I was staring at that wide-open fort sitting down in the valley. More than half that garrison had just walked out its own front door. There I was, cradling my bandaged arm, and in front of us was an opportunity we shouldn't miss.
-
-Taran thought I was suggesting we take the fort.
+(eager)
+I wasn't watching the column; I was staring at that wide-open fort sitting down in the valley. More than half that garrison had just walked out its own front door. There I was, cradling my bandaged arm, and in front of us was an opportunity we shouldn't miss. Taran thought I was suggesting we take the fort.
 
 TARAN
+(teasing)
 Well, you were talking like you intended to do just that! Single-handed!
 
 TORIA
+(grumpy)
 Ha-ha, very funny! Don't you go poking fun at my bandaged arm. Besides, nobody was suggesting we take the fort. But we could give them a surprise to come home to.
 
 TIATA
@@ -2405,68 +2363,65 @@ TIGRATAVA
 No harm in certainty. I turned to Taran and asked if she thought she could snap some handles, too.
 
 TARAN
+(eager)
 I was keen, so we swung wide to the east first so the fort's stone walls hid us from the marching column, then cut north and climbed the ridge. Down below, the yard lay wide open like a bowl—dozens of hasty pine brands jammed crooked into walkway railings and shoved into fence-posts beside the storehouses.
 
 TIGRATAVA
 I drew a heavy trilobate head, took aim at a torch wedged above the hay, and loosed. The iron took the pine handle dead centre below the pitch-wrap, split the dry grain with a crack I almost heard up on the crest, and the blazing head tumbled straight down into a heap of stacked fodder.
 
 TARAN
+(gleeful)
 I wasn't going to let her have all the fun. My first arrow grazed off stone—sparks flying—so I adjusted a finger's width and split the next pine brand right off the granary rail! We worked steadily in the dark until five blazing torch-heads had dropped into the courtyard. One died in packed mud; the other four found dry straw and kindling.
 
 TIGRATAVA
 Then we shifted round to the north-west ridge and did it again. Two more trilobate shafts from me, one clean hit from Taran—three more burning brands plummeting straight down onto dry timber and bedding. Within five breaths, the whole roof of the cavalry stables bloomed orange.
 
 TARAN
+(satisfied)
 Then we slipped back to a ridge where we could watch both the fort and the road the column had taken, sat in the heather, and waited for the show.
 
 NARRATOR
+(anxious)
 Shh... Yes, I know it was nasty, but they've gone, so you can come through.
 
 DRACO
 Right, so I barred the gate behind the Praefectus's column and expected an easy morning. Hold the walls, wait for a messenger. The yard settled down quickly once the dust blew clear—bakers at the ovens, quartermasters at the stores. I walked the parapet end to end once, then stepped into the record room to go through the week's tallies with the clerk.
 
-Then the first scream tore across the yard, Fire!
-
-Before I cleared the doorway, a second shout went up. Then a third. By the time my boots hit the cobbles, men were running everywhere and a fourth yell echoed off the ramparts. Black smoke was boiling off the granary roof, and as I watched, another plume erupted down by the stores shed.
-
-Water! I bellowed. Get the cistern open! Buckets, anything that holds water, move!
+(panicked)
+Then the first scream tore across the yard, Fire! Before I cleared the doorway, a second shout went up. Then a third. By the time my boots hit the cobbles, men were running everywhere and a fourth yell echoed off the ramparts. Black smoke was boiling off the granary roof, and as I watched, another plume erupted down by the stores shed. Water! I bellowed. Get the cistern open! Buckets, anything that holds water, move!
 
 Half the remnant sprinted for the cistern, and before they'd even doused the granary, a stack of boiled tent leather caught along the south wall. We nearly had the first blaze beaten down when a supply cart by the east gate went up—flames licking straight up its canvas hood. Then a sixth fire caught right beside the armoury door. Then the fodder heap behind the stables exploded.
 
-The stables were past saving. The roof was a sheet of fire end to end. Horses were screaming trapped inside the stalls, and the men who ran in to cut their halters came stumbling back out blind and choking on smoke.
+(horrified)
+The stables were past saving. The roof was a sheet of fire end to end. Horses were screaming trapped inside the stalls, and the men who ran in to cut their halters came stumbling back out blind and choking on smoke. Seven fires. Seven separate fires, and not one soldier in that yard had seen a single spark strike!
 
-Seven fires. Seven separate fires, and not one soldier in that yard had seen a single spark strike!
+And that was when the shouting started outside the wall. I knew it couldn't be the Praefectus—the column had barely been gone an hour. Not near enough time to track down raiders in the western woods, finish them, and march back. And Alemanni war bands had been smashing forts all up and down the Leemess this season—overrunning stone gates in an hour while half the men were out. Looking at seven fires roaring inside my compound and a crowd yelling outside in the murk, I did what any centurion would do. Archers! I roared, already taking the rampart stairs two at a time. Get me archers on that wall, now!
 
-And that was when the shouting started outside the wall.
-
-I knew it couldn't be the Praefectus—the column had barely been gone an hour. Not near enough time to track down raiders in the western woods, finish them, and march back. And Alemanni war bands had been smashing forts all up and down the Leemess this season—overrunning stone gates in an hour while half the men were out. Looking at seven fires roaring inside my compound and a crowd yelling outside in the murk, I did what any centurion would do.
-
-Archers! I roared, already taking the rampart stairs two at a time. Get me archers on that wall, now!
-
-I reached the parapet as the first volley flew. Through the thick grey smoke rolling low across the ditch, the road before the gate was packed with moving shapes and shouting men. I gave the order again, and a second volley tore straight into the haze.
-
-A horse screamed out in the fog. Then a high, furious voice cut right through the roar—and my stomach dropped through my boots.
+(dread)
+I reached the parapet as the first volley flew. Through the thick grey smoke rolling low across the ditch, the road before the gate was packed with moving shapes and shouting men. I gave the order again, and a second volley tore straight into the haze. A horse screamed out in the fog. Then a high, furious voice cut right through the roar—and my stomach dropped through my boots.
 
 PRAEFECTUS
+(bitter)
 So it ought.
 I'd smelled the smoke—sharp, acrid pitch and burning horsehair—half a mile before Lorch came into sight. I drove the column at a trot, and when the stone walls loomed out of the dawn haze, I saw the smoke was pouring from inside my own fort.
 
-I rode right up toward the gate shouting for the captain to open the leaves. Nothing. Just men screaming inside, and then a storm of Roman arrows came slicing straight out of the smoke!
+(furious)
+I rode right up toward the gate shouting for the captain to open the leaves. Nothing. Just men screaming inside, and then a storm of Roman arrows came slicing straight out of the smoke! The trooper riding two lengths ahead of me took an iron shaft clean through the shoulder and pitched sideways, his horse bolting back through our ranks and knocking two more mounts into chaos.
 
-The trooper riding two lengths ahead of me took an iron shaft clean through the shoulder and pitched sideways, his horse bolting back through our ranks and knocking two more mounts into chaos.
-
-I started bellowing. Hold! I yelled—useless, drowned out in the clatter—as a second volley struck closer, dropping another screaming horse beneath its rider.
-
-I lifted myself up in my saddle, threw both arms wide, and roared at the top of my lungs, CEASE! It's the Praefectus! Hold your arrows—it's the column, it's your own men—
+(desperate)
+I started bellowing. Hold! I yelled—useless, drowned out in the clatter—as a second volley struck closer, dropping another screaming horse beneath its rider. I lifted myself up in my saddle, threw both arms wide, and roared at the top of my lungs, CEASE! It's the Praefectus! Hold your arrows—it's the column, it's your own men—
 
 TARAN
-We were roaring too—roaring with laughter.
+(gleeful)
+<laugh> We were roaring too—roaring with laughter.
 
 PRAEFECTUS
+(exasperated)
 Do they have to interrupt all the time?
 
 NARRATOR
-I'm sorry, sir. I have no control over them.
+(exasperated)
+<sigh> I'm sorry, sir. I have no control over them.
 
 THANA
 We didn't interrupt your little game of pin-the-tail-on-the-donkey that day.
@@ -2481,72 +2436,67 @@ TOVE
 I just sat with my chin on my knees watching the whole stable roof cave in, sending a pillar of sparks straight up into the morning cloud.
 
 TIATA
-I spotted the returning column first, trotting frantically back up the western road. I didn't say anything until the smoke cleared just enough for the first volley of Roman arrows to drop straight onto their heads.
-
-Below us, a second volley tore into the road. Even up on the crest we could hear horses shrieking and officers cursing in the dust as the whole proud column broke apart under its own walls.
+I spotted the returning column first, trotting frantically back up the western road. I didn't say anything until the smoke cleared just enough for the first volley of Roman arrows to drop straight onto their heads. Below us, a second volley tore into the road. Even up on the crest we could hear horses shrieking and officers cursing in the dust as the whole proud column broke apart under its own walls.
 
 THANA
-We didn't do that part!
+<laugh> We didn't do that part!
 
 TIATA
 No. They managed that bit themselves.
 
 TOVE
+(sad)
 It was a bit nasty. I felt a bit sorry for those horses.
 
 NARRATOR
+(flustered)
 All right, off you go... Sorry Toria. Ah, yes, at your leisure.
 
 PRAEFECTUS
-It took a fourth horse thrashing on the road, pinning another trooper, before my voice finally broke through.
-
-When the timber leaves dragged open at last, Draco stood waiting inside, black with soot and soaked from water buckets.
+(exhausted)
+It took a fourth horse thrashing on the road, pinning another trooper, before my voice finally broke through. When the timber leaves dragged open at last, Draco stood waiting inside, black with soot and soaked from water buckets.
 
 DRACO
 I kept my voice as steady as I could. Sir, I said, Seven fires. Nobody saw a one of them start. The stables are gone. The stores and the armoury are half destroyed.
 
 PRAEFECTUS
-I rode straight into a yard choked with yellow smoke. Flames still eating along the stores shed, men dashing back and forth with buckets, the stables nothing left but collapsing beams.
-
-How many dead? I asked him.
+I rode straight into a yard choked with yellow smoke. Flames still eating along the stores shed, men dashing back and forth with buckets, the stables nothing left but collapsing beams. How many dead? I asked him.
 
 DRACO
+(guilty)
 I hadn't had time to check, and said so. I feared more were lost from the arrows than the fires. I gave the order myself, not knowing who was riding up out of the smoke. I hadn't expected them back so soon.
 
 PRAEFECTUS
+(heartbroken)
 I didn't answer him. Couldn't. I turned my horse loose and walked the yard alone. Granary roof gone. Stores ablaze. And through the white-hot ribs of the stables, the blackened, mangled bodies of my horses, their screaming finally dying down into silence.
 
 RUFINUS
-That's where I found you, standing near what was left of the armoury door. Sir, I asked, What are your orders?
-
-You didn't even blink. Just kept staring into the embers.
+That's where I found you, standing near what was left of the armoury door. Sir, I asked, What are your orders? You didn't even blink. Just kept staring into the embers.
 
 LIGARIUS
-I walked up beside them, my face smeared with wet ash, my document case still slung over my shoulder. Enough was enough.
-
-There won't be another report from this desk, Praefectus, I told him. I've seen enough here myself now. I'll write what I witnessed, which is a fort that can no longer hold its own wall, doesn't know its own enemy, and just put arrows into its own returning column. I have the authority to give this order, I said, Lorch is finished as a position. We're wasting our time trying to put these fires out—it's too far gone. I want the fort evacuated by nightfall.
+I walked up beside them, my face smeared with wet ash, my document case still slung over my shoulder. Enough was enough. There won't be another report from this desk, Praefectus, I told him. I've seen enough here myself now. I'll write what I witnessed, which is a fort that can no longer hold its own wall, doesn't know its own enemy, and just put arrows into its own returning column. I have the authority to give this order, I said, Lorch is finished as a position. We're wasting our time trying to put these fires out—it's too far gone. I want the fort evacuated by nightfall.
 
 PRAEFECTUS
+(stunned)
 I turned my head to look at him. He didn't have that authority, but I was at my wit's end. He needed to force a decision out of me. I just gazed up at him and said, You'd have me give up a Roman fort?
 
 LIGARIUS
 Well anyone could see that the fort had already given up on itself, and I said as much. You lost it the moment your own archers couldn't tell friend from foe through the smoke, I said, And besides, there'll be nothing left to hold, even if we do get the fires out.
 
 PRAEFECTUS
-I held his stare for a beat, then looked back at the smoking ruin of the stables. There wasn't anything left to argue over.
-
-Orders, I said. Let the fires burn. Begin packing the carts. Wounded first, then whatever stores we can salvage.
+(defeated)
+<exhale> I held his stare for a beat, then looked back at the smoking ruin of the stables. There wasn't anything left to argue over. Orders, I said. Let the fires burn. Begin packing the carts. Wounded first, then whatever stores we can salvage.
 
 TORIA
-Tacita, did you hear that? He actually said, Let the fires burn.
+(gleeful)
+<chuckle> Tacita, did you hear that? He actually said, Let the fires burn.
 
 NARRATOR
+(pleading)
 Please Toria... please don't ruin the end of the story.
 
 THILDA
-We stayed on that ridge all afternoon, watching the fires eat what was left while Roman soldiers scrambled to load wagons outside the gate.
-
-It was obvious they'd decided they weren't staying.
+We stayed on that ridge all afternoon, watching the fires eat what was left while Roman soldiers scrambled to load wagons outside the gate. It was obvious they'd decided they weren't staying.
 
 TIATA
 So it appeared. They were not wasting any time about it, either.
@@ -2564,26 +2514,26 @@ TIATA
 You were quite right. They gave it up.
 
 TARAN
-Just before sunset, the long, ragged column finally pulled away down the road toward Moguntiacum. I watched until the whole garrison shrank into a thin dark line creeping into the dusk.
-
-I knew he was in there somewhere, riding out of the only place I'd known for three years, and I wondered if he knew I was watching.
+(bitter)
+Just before sunset, the long, ragged column finally pulled away down the road toward Moguntiacum. I watched until the whole garrison shrank into a thin dark line creeping into the dusk. I knew he was in there somewhere, riding out of the only place I'd known for three years, and I wondered if he knew I was watching.
 
 TIATA
 Down in the valley, the roof timbers of the praetorium finally gave way in a shower of sparks.
 I remember commenting then that they'd write it up as something else. Alemanni, most likely—that's what had been eating the frontier all year, and it would be an easier thing for Rome to believe than the truth of what actually happened there. Let them, I said. It doesn't matter what name goes on it. All that matters is that Fort Lorch is gone.
 
 TOVE
+(awed)
 I shook my head, watching the black smoke stain the evening sky. I couldn't believe they just let it burn. Tacita caught my words. What did you say, again?
 
 TACITA
-Let it burn. Let all of Rome burn.
+(cold)
+Let it burn. <short pause> Let all of Rome burn.
 
 NARRATOR
-Right. The story's done, everyone's still breathing—mostly—and before we close the book, here is the Historical Note.
-
-Female gladiators were a genuine feature...
+<exhale> Right. The story's done, everyone's still breathing—mostly—and before we close the book, here is the Historical Note. Female gladiators were a genuine feature...
 
 THANA
+(annoyed)
 Gladiatrices when you're referring to female fighters in plural. Gladiatrix is the singular form.
 
 NARRATOR
@@ -2593,9 +2543,7 @@ THANA
 Well, they got it wrong, didn't they. Who wrote those notes? Show me.
 
 NARRATOR
-Just let me finish, then you can keep them.
-
-So, as I was saying, female <pause> fighters were a genuine feature of the Roman arena, recorded by historians such as Tacitus, Suetonius, and Cassius Dio—
+Just let me finish, then you can keep them. <throat-clearing> So, as I was saying, female <pause> fighters were a genuine feature of the Roman arena, recorded by historians such as Tacitus, Suetonius, and Cassius Dio—
 
 THANA
 Tacitus I'll grant you—anyone who names his own kind after silence has at least half a brain. Pity he never met our Tacita. He might have learned what real silence was. Permanent silence.
@@ -2605,22 +2553,23 @@ NARRATOR
 —and depicted on contemporary stone reliefs. Although...
 
 TORIA
+(playful)
 Relief? It'll be a relief when you get through this nonsense!
 
 NARRATOR
-Okay, okay. Just stop interrupting and it will be quicker.
+<groan> Okay, okay. Just stop interrupting and it will be quicker.
 Now, where was I? Yes, here.
 Although Emperor Septimius Severus officially banned women from combat around two hundred AD—
 
 TORIA
-Banned! Ha! Tell that to Servius's ledger! If Septimius Severus banned us, someone forgot to send the memo to Byzantium. Or maybe the imperial courier stopped to watch the afternoon bouts and lost his purse betting against us.
+<laugh> Banned! Ha! Tell that to Servius's ledger! If Septimius Severus banned us, someone forgot to send the memo to Byzantium. Or maybe the imperial courier stopped to watch the afternoon bouts and lost his purse betting against us.
 
 NARRATOR
-Which is literally the very next sentence, Toria, if you'd let me read it. Private and provincial spectacles continued to stage bouts in defiance of imperial decree.
-
-Now, if I may—the fort at Lorch was a real Roman fortress. It sat at a point...
+(exasperated)
+Which is literally the very next sentence, Toria, if you'd let me read it. Private and provincial spectacles continued to stage bouts in defiance of imperial decree. Now, if I may—the fort at Lorch was a real Roman fortress. It sat at a point...
 
 TARAN
+(gleeful)
 I like that! It WAS a real Roman fortress... not anymore, it's not.
 
 NARRATOR
@@ -2634,13 +2583,13 @@ THANA
 Until we came up behind the hamstring. Put that in your note.
 
 NARRATOR
-It's already the subtitle of the book, Thana. Please.
+(exasperated)
+<sigh> It's already the subtitle of the book, Thana. Please.
 
-... the bend where the Upper Germanic Leemess turned sharply east to meet the Raetian Leemess on its way to the Danube. Genu is the Latin word for knee.
-
-The site lies beneath the present-day town of Lorch, which has prevented the same kind of full excavation carried out at other forts along the frontier, such as Zugmantel. The only part of the fort still visible above ground is a single tower base at the west gate.
+... the bend where the Upper Germanic Leemess turned sharply east to meet the Raetian Leemess on its way to the Danube. Genu is the Latin word for knee. The site lies beneath the present-day town of Lorch, which has prevented the same kind of full excavation carried out at other forts along the frontier, such as Zugmantel. The only part of the fort still visible above ground is a single tower base at the west gate.
 
 TIGRATAVA
+(surprised)
 Wait. Only a tower base at the west gate? The rest of it is gone?
 
 TARAN
@@ -2653,13 +2602,14 @@ NARRATOR
 They didn't rebuild it because—if you'll let me finish—the last significant excavation was carried out in the nineteen-eighties, and...
 
 TORIA
+(confused)
 The nineteen-eighties? What kind of calendar is that?
 
 NARRATOR
 ... and found the remains preserved under about one point five metres of hillside silt and more recent construction.
 
 THANA
-Silt? Five feet of silt? Don't give the hillside credit for our work. At least half of that layer is charcoal, horse manure, and Roman dignity.
+<scoff> Silt? Five feet of silt? Don't give the hillside credit for our work. At least half of that layer is charcoal, horse manure, and Roman dignity.
 
 TIATA
 Let him speak. Though if they built a town straight on top of that fort, the people living there ought to sleep well knowing we helped clear the idiots out.
@@ -2668,75 +2618,77 @@ NARRATOR
 Thank you, Tiata. Now—Lorch was located at the point where two distinct border construction styles met. Upper Germania fortified its line with an earthen rampart and split-oak palisade, while Raetia constructed a continuous wall of plastered limestone, remembered in folklore as the Teufelsmauer—
 
 TOVE
+(delighted)
 The Devil's Wall! And that ugly white snake ran right into the woods until someone gave up and started hammering oak logs instead. Did they ever figure out what happened to Caracalla's bronze statue at Dalkingen? <chuckle>
 
 NARRATOR
 I have no idea what happened to Caracalla's bronze feet, Tove, and it is not in the Historical Note! Now please—The wider collapse of the frontier referenced in this book is also historical, known as the Leemess-fahl. Further details are provided in the Historical Note at the end of the sequel to this book.
 
 TORIA
+(angry)
 Wait—Leemess-fahl? They named an entire frontier collapse after a wall falling over? We pushed it!
 
 THANA
+(excited)
 Shut up, Toria. What was that last bit? A sequel? We're doing another one?
 
 TARAN
+(eager)
 Does the Praefectus show up in Moguntiacum? Because I still owe him a proper farewell.
 
 NARRATOR
-OUT! All eight of you, out of the room! Go sharpen a falx, go shoot a pine cone, go haunt a sentry, I don't care—just get out so I can finish two paragraphs without eight armed women rewriting history over my shoulder!
-
-Go on! Out! And if you behave yourselves outside the door for sixty seconds, you can each come back in at the end and do your own Character Profile!
+(furious)
+OUT! All eight of you, out of the room! Go sharpen a falx, go shoot a pine cone, go haunt a sentry, I don't care—just get out so I can finish two paragraphs without eight armed women rewriting history over my shoulder! Go on! Out! And if you behave yourselves outside the door for sixty seconds, you can each come back in at the end and do your own Character Profile!
 
 TORIA
+(delighted)
 Wait—our own profiles? Without you making stuff up about us?
 
 NARRATOR
 Every last word of it, yours. Now leave!
 
-Thank you.
-
-To repeat cleanly, without commentary,
+<exhale> Thank you. To repeat cleanly, without commentary,
 
 Female gladiators were a genuine feature of the Roman arena, recorded by historians such as Tacita, Thana, and ...
 
-I give up.
-
-I can't do it. They're too hard to manage.
+(defeated)
+<sigh> I give up. I can't do it. They're too hard to manage.
 
 TORIA
+(cheeky)
 Can we come back in now?
 
 NARRATOR
+(defeated)
 Do whatever you like, I'm going.
 
 TORIA
+(excited)
 Good! My turn first!
 
 THANA
-Step aside, Iberian. I was first onto the sand at the Kynegion, I'm first on the page.
-
-My name is Thana—and don't flatten the opening breath like a Roman clerk. Greek. It means death. Simple enough even for Toria to remember.
+(smug)
+Step aside, Iberian. I was first onto the sand at the Kynegion, I'm first on the page. My name is Thana—and don't flatten the opening breath like a Roman clerk. Greek. It means death. Simple enough even for Toria to remember.
 
 TORIA
+(indignant)
 Hey!
 
 THANA
 I was fourteen when pirates slipped ashore at night on the Greek coast—a dozen men grabbing whatever breathed from a town everyone thought was too small to notice. My family had standing, not gold, which didn't buy me off the auction block. The man who bought me took one look and told his overseer I'd outlast fighters twice my size because I wouldn't make the mistake of fighting fair. Eleven death matches later, eleven larger women were buried under the sand.
 
-Now—let's clear up one piece of nonsense in the notes before anyone repeats it. I am not a mathematician. Calling me some earnest little student with a passion for arithmetica makes me sound like I should be counting grain sacks next to Priscus at Moguntiacum. Arithmetic is the slow, clumsy ladder other people have to climb to arrive at the answer I already knew before they picked up a stylus. To me, everything either is or isn't—alive or dead, open or closed—and I already know which before the blade leaves the scabbard. That's not scholar's ink. That's calculation.
-
-I fight with a xiphos up close, carry a xiphidion tucked out of sight for when someone thinks they've trapped my sword arm.
+(annoyed)
+Now—let's clear up one piece of nonsense in the notes before anyone repeats it. I am not a mathematician. Calling me some earnest little student with a passion for arithmetica makes me sound like I should be counting grain sacks next to Priscus at Moguntiacum. Arithmetic is the slow, clumsy ladder other people have to climb to arrive at the answer I already knew before they picked up a stylus. To me, everything either is or isn't—alive or dead, open or closed—and I already know which before the blade leaves the scabbard. That's not scholar's ink. That's calculation. I fight with a xiphos up close, carry a xiphidion tucked out of sight for when someone thinks they've trapped my sword arm.
 
 TORIA
-Done polishing your own halo? Move over.
-
-Toria—roll the R, don't mumble it. Iberian. Means conqueror. And yes, I was supposed to kill the Greek on the sand before Tacita let the lion out—and no, she didn't stand a chance.
+Done polishing your own halo? Move over. Toria—roll the R, don't mumble it. Iberian. Means conqueror. And yes, I was supposed to kill the Greek on the sand before Tacita let the lion out—and no, she didn't stand a chance.
 
 THANA
 Keep telling yourself that, Iberian.
 
 TORIA
-I was under Servius's boot longer than any of them. Taken when I was small, back when Roman soldiers decided my hillside village in Hispania needed quieting. All I remember is smoke that didn't belong there, and my mother's voice stopping dead in the middle of a word. They kept me alive because I was young, fast, and worth coin in a sand pit. That's how you learn to hit first and hit mean.
+(sad)
+I was under Servius's boot longer than any of them. Taken when I was small, back when Roman soldiers decided my hillside village in Hispania needed quieting. All I remember is smoke that didn't belong there, and my mother's voice stopping dead in the middle of a word. <short pause> They kept me alive because I was young, fast, and worth coin in a sand pit. That's how you learn to hit first and hit mean.
 
 The notes say my outgoing, fun-loving nature was severely curtailed in Byzantium—which is a polite way of saying Servius beat the softness out of me until all that stayed on top was fire, quick eyes, and fast hands. They also say I'm prone to putting myself in harm's way—
 
@@ -2744,38 +2696,41 @@ THANA
 Look at your right forearm, Toria. Still wrapped in linen from that eastern patrol.
 
 TORIA
+(defensive)
 It was only a scratch! Wait till the sequel—my arm will be healed before we cross the first ridge.
 
 TOVE
+(warm)
 Don't be too sure, my dear. I'll be keeping an eye on that wound.
 <pause>
 Your turn, Tacita. Come on, darling.
 
 TACITA
-Tacita. Roman. Silent. Secret.
-
-Three years at the Kynegion. My father sold me to pay a debt.
+(flat)
+Tacita. Roman. Silent. Secret. Three years at the Kynegion. My father sold me to pay a debt.
 <pause>
 Gladius. Plumbatae.
 
 THANA
+(stunned)
 …That's it?
 
 TORIA
+(exasperated)
 Wait—you didn't even mention the lion! Or cutting Marcellus loose! Or telling all of Rome to burn!
 
 TIATA
+(amused)
 Leave her be. She gave you five sentences; that's practically a speech.
 
 THILDA
 I'll vouch for the plumbatae, though. Dropping Marcellus's charger mid-leap without anyone seeing your wrist move? Cleanest throw I've ever witnessed.
 
 TIGRATAVA
-My turn, then. Tigratavā. Sarmatian. It means with the strength of an arrow.
-
-I am Roxolani. My father led forty riders as Roman auxiliary cavalry for eleven years—paid in grain while holding Rome's border. When a Roman patrol slaughtered a northern village for sport, the governor needed someone to hang for it, so he disarmed my father and his forty men and killed them in the compound. I was moving the herds east. I came back to black ash and forty unburied dead. The other clans made peace and took Roman silver; I took my father's gorytos, mounted my bay mare, and rode west alone.
+My turn, then. Tigratavā. Sarmatian. It means with the strength of an arrow. I am Roxolani. My father led forty riders as Roman auxiliary cavalry for eleven years—paid in grain while holding Rome's border. When a Roman patrol slaughtered a northern village for sport, the governor needed someone to hang for it, so he disarmed my father and his forty men and killed them in the compound. I was moving the herds east. I came back to black ash and forty unburied dead. The other clans made peace and took Roman silver; I took my father's gorytos, mounted my bay mare, and rode west alone.
 
 TOVE
+(teasing)
 And sat on a dead spruce tree for a full hour staring at my roast pig.
 
 TIGRATAVA
@@ -2788,29 +2743,27 @@ TIGRATAVA
 Only to women who step on dry willow twigs beside Roman galleys.
 
 TIATA
-Enough, you two. I am Tiata. Dacian. Daughter of the strong.
-
-The Character Index says I am a larger-than-life mystery because I haven't cared to spill my childhood across a campfire. Good. My past belongs to me. I'll share it when I feel like it; what Rome did to my province is written plain enough across every surveyor's boundary stone between the Danube and the mountains. A hundred and thirty years of carving up Dacian earth—and I've made it my business to ensure the men holding the measuring chains don't walk back out.
+Enough, you two. I am Tiata. Dacian. Daughter of the strong. The Character Index says I am a larger-than-life mystery because I haven't cared to spill my childhood across a campfire. Good. My past belongs to me. I'll share it when I feel like it; what Rome did to my province is written plain enough across every surveyor's boundary stone between the Danube and the mountains. A hundred and thirty years of carving up Dacian earth—and I've made it my business to ensure the men holding the measuring chains don't walk back out.
 
 THANA
+(teasing)
 You make yourself sound very noble. Don't forget to tell them how you like bossing seven other killers around while calling it listening.
 
 TIATA
-I listen because Tigratavā reads ground better than I do, Thana sees how a fight ends, and Tove knows when a camp needs moving before the rest of us feel the itch. Calling it command doesn't make it wiser. When the talking stops...
-Thank you.
+I listen because Tigratavā reads ground better than I do, Thana sees how a fight ends, and Tove knows when a camp needs moving before the rest of us feel the itch. Calling it command doesn't make it wiser. When the talking stops... Thank you.
 
 I carry a two-handed falx—built to hook a Roman shield rim and take the arm behind it—and that's it.
 
 TOVE
+(cheerful)
 My turn! Tove. Scandinavian. And ... wait for it—it means beautiful thunder.
 
 TARAN
+(indignant)
 Hold on. Beautiful thunder?
 
 TOVE
-Don't look jealous, little red cloud, there's room in the sky for two storms!
-
-I'm Rugii, from a cold northern coast where Rome never bothered freezing its toes. Gothic raiders swept through and took me, then traded me down to Hasdingi Vandals who were busy trading loyalty for Roman grain. They looked at a big northern girl who smiled and shared the porridge and thought I was harmless—until I waited for a careless watch, broke two skulls, took my axe, and walked into the forest.
+<laugh> Don't look jealous, little red cloud, there's room in the sky for two storms! I'm Rugii, from a cold northern coast where Rome never bothered freezing its toes. Gothic raiders swept through and took me, then traded me down to Hasdingi Vandals who were busy trading loyalty for Roman grain. They looked at a big northern girl who smiled and shared the porridge and thought I was harmless—until I waited for a careless watch, broke two skulls, took my axe, and walked into the forest.
 
 THANA
 And tried to feed half a wild boar to five strangers who came creeping out of her trees.
@@ -2819,34 +2772,35 @@ TOVE
 Waste not, want not! Besides, smiling doesn't mean you've gone soft—just ask Marcellus how warm my wool dress was. Revenge alone won't patch up what's broken inside you, so you might as well laugh, tend your friends' wounds, and swing a very heavy axe when the time comes.
 
 THILDA
-Thilda. Germanic—means strength in battle.
-
-I come from people who held poor, cold forest ground in Upper Germania—first fighting under arrogant, loud-mouthed commanders who didn't know a bog from a ridge, and later fighting alone against both Rome crawling north and raiding tribes pouring south. I've buried more of my own than I care to count. You learn to read every fold in the earth when there's nobody left to guard your back.
+Thilda. Germanic—means strength in battle. I come from people who held poor, cold forest ground in Upper Germania—first fighting under arrogant, loud-mouthed commanders who didn't know a bog from a ridge, and later fighting alone against both Rome crawling north and raiding tribes pouring south. I've buried more of my own than I care to count. You learn to read every fold in the earth when there's nobody left to guard your back.
 
 In a fight, I don't chase people down the road like Toria. I plant my tower shield in the dirt, hold the line so nothing breaks through it, and put a framea through whatever runs onto the wood. Up close, I draw my spatha. Simple, solid, still standing.
 
 TORIA
+(defensive)
 Don't chase people down the road—somebody has to catch the ones who run!
 
 THILDA
 Only because you ran right past my shield before I finished setting my feet.
 
 TARAN
-Right—last one, and the one who didn't even get to kill anyone until chapter twenty-one.
-
-Taran. Caledonian. Meaning thunder. Plain thunder. No beautiful tacked onto the front of it.
+(cheeky)
+Right—last one, and the one who didn't even get to kill anyone until chapter twenty-one. Taran. Caledonian. Meaning thunder. Plain thunder. No beautiful tacked onto the front of it.
 
 TOVE
 Still thunder, though!
 
 TARAN
+(bitter)
 Three years at Fort Lorch. Taken from the northern glens as a trophy for the Praefectus to parade in front of his dinner guests—kept by the door like a hound that had learned to heel, handed a wooden practice stick whenever some Raetian officer wanted to feel thrilled. He thought three years in a stone room had broken my teeth. He forgot that patience just sharpens the bite.
 
 The night that trembling boy stumbled in talking about seven women and four dead Romans on the western road, I didn't hesitate. Took his daggers, took my own yew bow straight off his armoury wall, dropped twenty feet off his rampart, and walked into the dark.
 
+(proud)
 The notes call me a contradiction—patient enough to hold a bow steady for hours on a ridge, and crazy enough to drop screaming out of an oak tree straight onto five armoured men with twin daggers flying. And I've still got my tuagh hanging at my belt—never got to swing it at Lorch, either.
 
 TORIA
+(eager)
 Don't worry. We've got a whole sequel ahead of us, and you heard the Narrator—the frontier's falling down.
 
 THANA
