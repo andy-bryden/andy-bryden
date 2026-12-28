@@ -28,6 +28,31 @@ p{margin:10px 0}
 .scene-break{text-align:center;color:var(--rust);margin:30px 0}
 @media (max-width:560px){.container{padding:18px}}
 @media print{body{box-shadow:none}.title-page{break-after:page}}
+
+/* Audio playlist */
+.playlist {
+  max-width: 420px;
+  margin: 0 auto 10px auto;
+}
+
+.playlist audio {
+  display: block;
+  width: 100%;
+}
+
+.track-select {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  font-family: 'Inconsolata', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--faded);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
 </style>
 </head>
 <body>
@@ -40,7 +65,13 @@ p{margin:10px 0}
 <hr class="short">
 <p class="author">Attempted by the Narrator of “Cent’s Insensibility.”</p>
 </div></header>
+
+<div class="playlist">
+ <audio controls preload="none" src="audio/pride-and-praefectus.mp3"></audio>
+</div>
+
 <main>
+<br>
 <p>You'd think, after the afternoon I'd had on Book One, I would have politely asked my agent to pass Book Two to someone younger, braver, or preferably deaf.</p>
 <p>I didn't, of course. Four books is four books, mortgage payments don't care about Bronze Age spears, and by the time I'd slept on it — and had a stiff whisky — I'd nearly talked myself into believing the whole thing had been a bizarre, collective hallucination brought on by bad coffee and too much third-century Latin. My agent certainly sounded thrilled when I didn't ask for hazard pay, though he did mention the studio had billed the production for "minor acoustic panel repairs."</p>
 <p>When I walked back into the booth that morning, it had been put back in order — mostly. Aside from the jagged, splintered notch still staring out of the slatted oak diffuser panel on the back wall where Taran's arrow had struck, the room was bright, tidy, and properly quiet. Behind the glass, my engineer gave me a cautious, solemn little nod over his tea mug, as if we were both boarding a boat we knew had a leak.</p>

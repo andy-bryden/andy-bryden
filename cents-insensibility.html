@@ -28,6 +28,31 @@ p{margin:10px 0}
 .scene-break{text-align:center;color:var(--rust);margin:30px 0}
 @media (max-width:560px){.container{padding:18px}}
 @media print{body{box-shadow:none}.title-page{break-after:page}}
+
+/* Audio playlist */
+.playlist {
+  max-width: 420px;
+  margin: 0 auto 10px auto;
+}
+
+.playlist audio {
+  display: block;
+  width: 100%;
+}
+
+.track-select {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  font-family: 'Inconsolata', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--faded);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
 </style>
 </head>
 <body>
@@ -40,7 +65,13 @@ p{margin:10px 0}
 <hr class="short">
 <p class="author">Attempted by a Scotsman.</p>
 </div></header>
+
+<div class="playlist">
+ <audio controls preload="none" src="audio/cents-insensibility.mp3"></audio>
+</div>
+
 <main>
+<br>
 <p>When you've been in the voice-over game as long as I have, you learn not to look a proper story in the mouth. A fair stretch of my working life has gone on corporate training films, railway announcements, and the sort of technical brochures that make a grown man stare thoughtfully at the kettle. You pay the bills, you keep the timbre smooth, and you wait for something with a bit of teeth.</p>
 <p>So when my agent rang about a four-book series of historical thrillers, I didn't hesitate. Four books is a grand bit of steady work — enough to take the edge off a Scottish winter, for a start. They were fiction, set along the Roman frontier in the third century: dark forests, miserable weather, crumbling watchtowers, and a small band of decidedly capable women making life thoroughly awkward for the empire. As a Scot, I found myself quietly cheering for the general sentiment before I'd even finished the synopsis.</p>
 <p>I did my homework properly, as you do. Read through the opening manuscript, marked up the tricky bits, and spent a slightly cross-eyed Sunday afternoon working through the author's pronunciation guide. Greek, Latin, Dacian, Sarmatian, Old Norse, Germanic — the lot. Whoever put the cast together certainly didn't believe in keeping things simple for the poor sod in the booth. There was even a Caledonian name tucked in near the middle, which felt like a small kindness, though I still double-checked the stress on it out of habit.</p>

@@ -28,6 +28,31 @@ p{margin:10px 0}
 .scene-break{text-align:center;color:var(--rust);margin:30px 0}
 @media (max-width:560px){.container{padding:18px}}
 @media print{body{box-shadow:none}.title-page{break-after:page}}
+
+ /* Audio playlist */
+.playlist {
+  max-width: 420px;
+  margin: 0 auto 10px auto;
+}
+
+.playlist audio {
+  display: block;
+  width: 100%;
+}
+
+.track-select {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  font-family: 'Inconsolata', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--faded);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+}
 </style>
 </head>
 <body>
@@ -39,7 +64,13 @@ p{margin:10px 0}
 <hr class="short">
 <p class="author">Attempted by the same Scotsman.</p>
 </div></header>
+
+<div class="playlist">
+ <audio controls preload="none" src="audio/rime-and-perishment.mp3"></audio>
+</div>
+
 <main>
+<br>
 <p>After I'd walked out of Book Two leaving eight heavily armed women to finish my Historical Note while I went looking for a pint, someone at the agency might have had the decency to send me a fruit basket. Or a bodyguard. Instead, they sent the manuscript for Book Three and a polite note reminding me I'd signed a four-book contract.</p>
 <p>Still, I expected the studio to be empty at nine in the morning. I was wrong.</p>
 <p>The moment I pushed open the soundproof door, I stopped dead on the beige carpet. The booth was bright, warm, and already thoroughly occupied. All eight of them were lounging across my brown leather sofas and propped against my oak standing desk as though they'd camped there overnight — bronze cuirasses, fur mantles, curved steel, and bows scattered across every cushion. Behind the thick control-room glass, my engineer sat waiting behind his console with a fresh mug of tea and the resigned expression of a lighthouse keeper watching a storm roll in. Only one small relic remained from our previous encounters: still jammed tightly into the splintered arrow-notch on the central oak panel at the rear wall sat the crumpled wad of paper Thana had stuffed there on her way out. Nobody had dared pull it out, apparently, in case the wall held a grudge.</p>
