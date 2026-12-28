@@ -296,7 +296,7 @@ BASSUS
 Sarmatians, sir? That's what I said on the road.
 
 RAETICUS
-I know it's what you'd think, Bassus, but no. The nearest Sarmatians are on the Danube, hundreds of miles east of here. It isn't them. <pause> How far apart were the shots from the south and the shot from the north?
+I know it's what you'd think, Bassus, but no. The nearest Sarmatians are on the Danube, hundreds of miles east of here. It isn't them. <pause> Senecio, how far apart were the shots from the south and the shot from the north?
 
 SENECIO
 It was about a hundred and fifty paces from the south trees to where we stood, sir, perhaps two hundred. And the north shot came only a few heartbeats after the second one from the south.
@@ -365,7 +365,7 @@ THILDA
 There's a cut east of here that saves what the road loses going round the ridge. It's rough going if you don't know it.
 
 TIATA
-You stayed with the column the whole way.
+Tigratavā, you stayed with the column the whole way.
 
 TIGRATAVA
 Yes, I stuck to the trees alongside the road. My mare is bred for open ground, not trees, but she never faltered. I gave them a few more arrows. One went through a waterskin — missed the man's leg by a hair's breadth. I put one into the ground just where the lead horse was about to put his forefoot. That one had several horses stumbling over each other.
@@ -410,7 +410,7 @@ THANA
 Tigratavā and I'll go southeast.
 
 TIATA
-Tacita and I take southwest. That leaves north for you two. Back here before sundown, whether you've found anything or not. That way we've still got light to make camp, wherever we end up.
+Tacita and I take southwest. Tove and Toria, that leaves north for you two. Back here before sundown, whether you've found anything or not. That way we've still got light to make camp, wherever we end up.
 
 NARRATOR
 They each took their chosen bearings, and the four groups were soon out of sight of each other.
@@ -488,7 +488,7 @@ SENECIO
 Nothing came at us, sir. Not an arrow, not a man, the whole day. We found this, though. In the road, at the stream crossing. This is the arrow I told you about yesterday, that almost tripped my horse.
 
 NARRATOR
-Raeticus took it into the lamplight spilling from the doorway behind him. A heavy shaft, a three-bladed head, the same as the one he'd turned over on this table the previous night.
+Raeticus took it into the lamplight spilling from the doorway behind him. A heavy shaft, a three-bladed head, the same as the one he'd turned over on this table the night before.
 
 RAETICUS
 Buried how deep?
@@ -527,7 +527,7 @@ SENECIO
 No, sir.
 
 RAETICUS
-Was there anything else there. Tracks, gear, anything that told you more than the fire did.
+Was there anything else there? Tracks, gear, anything that told you more than the fire did?
 
 SENECIO
 Nothing Bassus could make certain of, sir. Ground too dry, and we didn't have the light to spend on it.
@@ -753,7 +753,7 @@ TIATA
 How far?
 
 TIGRATAVA
-A mile and a half. Flat, cleared valley floor. A horse ridden hard could cover it five minutes.
+A mile and a half. Flat, cleared valley floor. A horse ridden hard could cover it in five minutes.
 
 TIATA
 A five-minute ride. That's close.
@@ -1057,6 +1057,7 @@ OPTIO VETTIUS
 Hey! What's that on the horizon? That's fire! Terentius! Flavus! Do you two think you're at the circus? That must have been burning for several minutes now!
 
 NARRATOR
+Optio Vettius had spun round in the dust, his arm thrust out, pointing wildly towards the north.
 Terentius gripped the railing, glancing from the burning horizon down to the optio.
 
 TERENTIUS
@@ -1505,7 +1506,13 @@ NARRATOR
 Tiata crouched beside Tigratavā.
 
 TIATA
-Fools don't matter. Look at the road behind them.
+Fools don't matter.
+
+NARRATOR 
+She looked south towards the empty valley.
+
+TIATA 
+Look at the road behind them.
 
 TIGRATAVA
 If the Ala is up there, Aalen's stripped. Nothing left down there but gate sentries, grooms, and whoever's too sick to ride.
@@ -1792,7 +1799,7 @@ NARRATOR
 He turned to face Marcius.
 
 RAETICUS
-It's a lot smaller than an Alamanni war-band, but not so small that we won't find them.
+It's a lot smaller than an Alemanni war-band, but not so small that we won't find them.
 
 NARRATOR
 Raeticus turned and carried the iron head across the flagstones into the central hall of the principia, with Marcius a few paces behind. He walked past the administrative offices directly to the regimental shrine at the rear of the basilica.
@@ -2055,7 +2062,7 @@ Down! Slide!
 NARRATOR
 They threw themselves down the steep clay terrace. Stones and dislodged gravel rained into the riverbed as they hit the shallows with a heavy splash.
 
-Tiata paused momentarily, glancing back as the sound of raised voices rounded the corner of the fort. Torchlight spilled across the ditch, catching the blade of her falx, before she turned and followed the others down the bank.
+Tiata paused momentarily, glancing back as the sound of raised voices rounded the corner of the fort. Torchlight spilled across the ditch, catching the blade of her falx, before she turned and followed the others down the bank. 
 
 NARRATOR
 20 — Nefas
@@ -2249,7 +2256,7 @@ FLACCUS
 There was a report two days ago from the merchants' post at Günzburg. A trader coming through from Moguntiacum said the watch-station at Fort Lorch had burnt. We had nothing from the Germanic command, so I put it down to rumour.
 
 CALPURNIUS
-Lorch belongs to Upper Germany.
+Lorch belongs to Upper Germania.
 
 FLACCUS
 It belongs to the frontier. And it sits thirty miles west of Dalkingen. If Lorch is gone, the knee is open. If the knee is open, whoever came through it may not have hit Dalkingen from the north.
@@ -2410,7 +2417,7 @@ Command of an auxiliary cavalry regiment lay outside a legionary tribune's autho
 
 Three of Valerius's troopers rode south along the paved highway to Castra Regina at first light. The dispatch to Legatus Flaccus laid out the facts - Praefectus Raeticus lay incapacitated by blood-poison; Decurion Senecio stood in as temporary commander of the Ala; Valerius remained at Aalen to oversee the inquiry and await the governor's appointments or the arrival of the legionary cohorts.
 
-Valerius and Senecio turned their combined authority towards the unraveling of the garrison. They summoned Decurion Marcius to the record room to lay bare the mechanics of every engagement, paring away rumours of omens and forest spectres.
+Valerius and Senecio turned their combined authority towards the unravelling of the garrison. They summoned Decurion Marcius to the record room to lay bare the mechanics of every engagement, paring away rumours of omens and forest spectres.
 
 Senecio reviewed the western road. He described an enemy who paced an armed cavalry column from absolute concealment, planting heavy shafts into harness buckles, saddle horns, and water skins with cold, exacting precision. They had spared the troopers' lives purely to seed panic, leaving an intact, abandoned fort behind them and a hearth built for a mere handful of riders.
 
@@ -2436,7 +2443,7 @@ Valerius had refused to set the shameful truth to wax. To report that two runawa
 NARRATOR
 24 — Rome
 
-Vettius worked through the morning intake in the Tabularium. With early winter rains keeping the Tiber high, grain barges from Ostia were held up downriver, and Magistrate Caecilius was already at his elbow demanding harbor manifests before the urban prefect called for them.
+Vettius worked through the morning intake in the Tabularium. With early winter rains keeping the Tiber high, grain barges from Ostia were held up downriver, and Magistrate Caecilius was already at his elbow demanding harbour manifests before the urban prefect called for them.
 
 The courier from Moguntiacum arrived before the fourth hour, his leather dispatch satchel water-stained from the road. The packet from Germania Superior carried the green wax of the provincial governor.
 
@@ -2462,7 +2469,7 @@ NARRATOR
 Caecilius dropped the sheet back onto the table.
 
 CAECILIUS
-He abandoned permanent stone defenses because timber sheds caught fire. A brazier overturns in the straw, the stables burn, and the commander panics in the smoke. He flees thirty leagues to the Rhine, and leaves the enemy unnamed to excuse his cowardice.
+He abandoned permanent stone defences because timber sheds caught fire. A brazier overturns in the straw, the stables burn, and the commander panics in the smoke. He flees thirty leagues to the Rhine, and leaves the enemy unnamed to excuse his cowardice.
 
 VETTIUS
 The governor forwarded it as an urgent loss.
@@ -2728,7 +2735,7 @@ VETTIUS
 Lorch was reported as an internal fire.
 
 CAECILIUS
-That was our assumption. Now Raetia reports an assault on an imperial shrine, eight dead soldiers, and a general muster of the largest cavalry unit on the Danube border. Barbarians are crossing the boundary at will. They strike Lorch, and then they strike Dalkingen. <pause> This is an organized offensive across two commands. The frontier wall is breached.
+That was our assumption. Now Raetia reports an assault on an imperial shrine, eight dead soldiers, and a general muster of the largest cavalry unit on the Danube border. Barbarians are crossing the boundary at will. They strike Lorch, and then they strike Dalkingen. <pause> This is an organised offensive across two commands. The frontier wall is breached.
 
 VETTIUS
 Legatus Flaccus reports the raiders repelled. He states the border stands secure.
@@ -3132,7 +3139,7 @@ Shortly after, they skirted Schirenhof, looking much the same as Böbingen.
 
 Beyond Schirenhof, the road dropped towards the dark valley where Lorch lay empty, the way open into the deep forests of Upper Germania.
 
-Tove looked back towards line of Raetian forts, shaking her head.
+Tove looked back towards the line of Raetian forts, shaking her head.
 
 TOVE
 <chuckle> Foolish lads. They outdo themselves. At this rate they'll have the whole empire down around their ears.
@@ -3205,7 +3212,7 @@ And the Ala? A thousand heavy horse?
 
 VALERIUS
 (panicked)
-Paralyzed. Senecio keeps the squadrons behind the stone ramparts because the mounts are butchered the moment they enter the trees. Buch bars its gates at midday. Böbingen and Schirenhof keep their gates shut and abandon the road. The outposts are cut off and bleeding every morning. I rode south to deliver the true scale of the disaster before the enemy surrounds Aalen.
+Paralysed. Senecio keeps the squadrons behind the stone ramparts because the mounts are butchered the moment they enter the trees. Buch bars its gates at midday. Böbingen and Schirenhof keep their gates shut and abandon the road. The outposts are cut off and bleeding every morning. I rode south to deliver the true scale of the disaster before the enemy surrounds Aalen.
 
 NARRATOR
 The room fell into heavy quiet. Flaccus studied the young officer. Valerius stood swaying on his heels, his chest heaving, his fingers digging into his palms. Dread filled the tribune's face.
@@ -3231,7 +3238,7 @@ Valerius bowed his head, offered a quiet salute, and walked out into the corrido
 Flaccus turned to Calpurnius, his expression severe.
 
 FLACCUS
-Raetia faces an organized barbarian invasion. The Alemanni are systematically destroying our auxiliary outposts and crippling our cavalry.
+Raetia faces an organised barbarian invasion. The Alemanni are systematically destroying our auxiliary outposts and crippling our cavalry.
 
 CALPURNIUS
 Shall I assemble the cohorts?
@@ -3266,7 +3273,7 @@ A permanent stone fort destroyed. The Rhine command has pulled back to the river
 NARRATOR
 Seven days later, a second courier reached the intake desk from the north. The rider wore the badges of Legio III Italica, his cloak caked in white road dust from the Alpine passes. He delivered the general alarm from Legatus Flaccus at Castra Regina.
 
-Vettius spread the papyrus before Caecilius. The Raetian report confirmed the expanding crisis. Flaccus reported that the Alemanni had breached the frontier defenses and were hunting inside the province. The thousand cavalry of the Ala II Flavia remained confined behind the stone walls of Aalen. Patrols were butchered in rocky gorges. The auxiliary outposts at Buch, Böbingen, and Schirenhof kept their gates barred at midday, cut off from the main road. Flaccus had ordered two cohorts of the Third Legion under arms and requested immediate imperial mobilization along the Danube.
+Vettius spread the papyrus before Caecilius. The Raetian report confirmed the expanding crisis. Flaccus reported that the Alemanni had breached the frontier defences and were hunting inside the province. The thousand cavalry of the Ala II Flavia remained confined behind the stone walls of Aalen. Patrols were butchered in rocky gorges. The auxiliary outposts at Buch, Böbingen, and Schirenhof kept their gates barred at midday, cut off from the main road. Flaccus had ordered two cohorts of the Third Legion under arms and requested immediate imperial mobilisation along the Danube.
 
 The reality stood visible across the maps. Two separate commanders, divided by provincial boundaries and administrative rivalries, described the same coordinated collapse. Germania Superior reported its frontier anchor burned and evacuated. Raetia reported its elite cavalry crippled and its outposts surrounded.
 
@@ -3286,7 +3293,7 @@ A blast from an aurochs horn echoed from the eastern timber. Shouts carried acro
 
 The auxiliary watchtower came alive with frantic movement. Two Roman sentries scrambled to the timber railing, loosing arrows into the advancing crowd. Three raiders took shafts in the chest and tumbled into the ditch, their blood staining the trampled snow. The charge kept moving over the fallen bodies. Warriors threw heavy scaling hooks over the split oak, while half a dozen men attacked the wooden palisade with felling axes, wood chips flying across the clay rampart.
 
-The sentries on the platform threw javelins into the crush below, killing two more axemen, but the defense was hurried and chaotic. Pitch brands arced through the freezing air, landing on the dry shingles of the tower roof. Flames caught immediately, fed by the resinous spruce timbers. Below the catwalk, the oak stakes gave way under the repeated blows, splintering inward with a loud snap.
+The sentries on the platform threw javelins into the crush below, killing two more axemen, but the defence was hurried and chaotic. Pitch brands arced through the freezing air, landing on the dry shingles of the tower roof. Flames caught immediately, fed by the resinous spruce timbers. Below the catwalk, the oak stakes gave way under the repeated blows, splintering inward with a loud snap.
 
 Alemanni swarmed through the breach, howling and hacking at the tower supports. The garrison inside the lower gatehouse tried to form a shield wall, but the mass of warriors overwhelmed the threshold. Iron blades rose and fell in a brutal clash. Auxiliaries died against the stone footings while their roof collapsed in a shower of burning thatch. The survivors fled south toward the main fort at Murrhardt, running on foot through the snow. The raiders plundered the storehouse, hauling out cured hams, bronze kettles, and bundles of cohort blankets, cheering around the blazing ruins while twelve of their own men lay dead in the ditch.
 
@@ -3324,7 +3331,7 @@ Ten days later, as the rain fell in torrents across the valley, a second courier
 
 The dispatch carried the joint seal of the Senate and the Urban Prefecture, enclosing the report from Castra Regina.
 
-Mamaea spread the sheet before the imperial council. The news was grave. An Alemannic war-band had destroyed the gate at Dalkingen, killed the auxiliary detachment, and battered down the bronze monument of Caracalla. The Ala at Aalen had marched in full strength, finding only smoldering ruins.
+Mamaea spread the sheet before the imperial council. The news was grave. An Alemannic war-band had destroyed the gate at Dalkingen, killed the auxiliary detachment, and battered down the bronze monument of Caracalla. The Ala at Aalen had marched in full strength, finding only smouldering ruins.
 
 Alexander gripped the arms of his ivory chair, his voice rising in panic.
 
@@ -3340,7 +3347,7 @@ MAMAEA
 We buy peace when it suits our treasury. Raetia has eight hundred legionaries at Castra Regina and a thousand heavy horse at Aalen. They can patrol their own woods. Our legions stay here until the eastern borders are secure.
 
 NARRATOR
-The army stationed around Antioch held thousands of veterans from the Rhine and Danube legions, transferred east two years earlier for the Persian war. They lived in waterlogged tents, their boots caked in thick clay and their armor rusting in the damp air.
+The army stationed around Antioch held thousands of veterans from the Rhine and Danube legions, transferred east two years earlier for the Persian war. They lived in waterlogged tents, their boots caked in thick clay and their armour rusting in the damp air.
 
 A third packet of dispatches arrived ten days after the second, carried by an imperial relay that had ridden hard from Brundisium.
 
@@ -3354,7 +3361,7 @@ The anger turned to mutiny.
 
 Hundreds of armed legionaries marched through the rain to the palace gates, banging their spathas against their bronze shield bosses. Centurions who attempted to restore order were shoved aside in the red mud. The shouts of the soldiers echoed across the Orontes island, demanding an urgent march to the West and threatening to proclaim a new emperor if their homes were abandoned to the tribes.
 
-Inside the great hall, the clamor of the soldiers shook the palace guards.
+Inside the great hall, the clamour of the soldiers shook the palace guards.
 
 Alexander collapsed onto a cushioned couch, sobbing openly into his hands, completely overwhelmed by the roaring crowd outside the walls.
 
@@ -3471,8 +3478,8 @@ The Limes Gate at Dalkingen is the only monument of its kind discovered along th
 
 Moguntiacum (modern Mainz) was the provincial capital of Germania Superior and long-term base of Legio XXII Primigenia. Its legionary fortress, established under Augustus, remained in military use into the fourth century. Although the official provincial capital of Raetia was Augusta Vindelicum, the effective seat of military command lay at Castra Regina (modern Regensburg). Built in 179 AD as the base of Legio III Italica — the only legion stationed in the province — the fortress served as the headquarters of the governor, who held both military and civil authority. Its northern portal, the Porta Praetoria, remains partially preserved in the old town — surviving alongside Trier's Porta Nigra as one of the few standing Roman stone gate structures in Germany.
 
-The wider collapse of the frontier depicted across this book is historical, known as the Limesfall. The fort and palisade at Murrhardt sat along the Outer Limes of Upper Germania, where an earthen rampart, a split-oak palisade, and timber watchtowers guarded the frontier line. Although the permanent abandonment of the trans-Rhenish frontier territory (the Agri Decumates) culminated around 259–260 AD, massive Alemannic incursions began in earnest in 233 AD, burning and destroying outposts, watchtowers, and supply routes across Raetia and Upper Germany.
+The wider collapse of the frontier depicted across this book is historical, known as the Limesfall. The fort and palisade at Murrhardt sat along the Outer Limes of Upper Germania, where an earthen rampart, a split-oak palisade, and timber watchtowers guarded the frontier line. Although the permanent abandonment of the trans-Rhenish frontier territory (the Agri Decumates) culminated around 259–260 AD, massive Alemannic incursions began in earnest in 233 AD, burning and destroying outposts, watchtowers, and supply routes across Raetia and Upper Germania.
 
-That unrest did not stay contained to the frontier. Emperor Severus Alexander’s war against the Sassanid king Ardashir I had kept him, his mother Julia Mamaea, and much of the Rhine and Danube legions stationed in the East since 231 AD. That Persian campaign had wound down without a decisive victory by late 233 AD, against the backdrop of alarming dispatches arriving from the northern governors. In 234 AD, the crisis compelled the imperial court to abandon Syria and march north to establish field headquarters at Moguntiacum to confront the Germanic threat. The logistical unraveling of this expedition and the final collapse of the Severan dynasty are detailed in the Historical Note of the sequel to this book.
+That unrest did not stay contained to the frontier. Emperor Severus Alexander’s war against the Sassanid king Ardashir I had kept him, his mother Julia Mamaea, and much of the Rhine and Danube legions stationed in the East since 231 AD. That Persian campaign had wound down without a decisive victory by late 233 AD, against the backdrop of alarming dispatches arriving from the northern governors. In 234 AD, the crisis compelled the imperial court to abandon Syria and march north to establish field headquarters at Moguntiacum to confront the Germanic threat. The logistical unravelling of this expedition and the final collapse of the Severan dynasty are detailed in the Historical Note of the sequel to this book.
 
 Today, the Upper Germanic-Raetian frontier is preserved as part of the UNESCO World Heritage "Frontiers of the Roman Empire".

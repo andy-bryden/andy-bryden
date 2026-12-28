@@ -1,6 +1,6 @@
 NARRATOR
 Erysichthon
-Rome devouved by its emperor
+Rome devoured by its emperor
 
 Yet when the force of that plague had consumed all his substance,
 and no fresh fuel remained for his grievous malady,
@@ -16,7 +16,7 @@ He had served twenty-two years with Cohors I Alpinorum equitata, an auxiliary re
 It was routine work, and Vettulenus preferred routine. He kept thirty horses on the lines, eight civilian carters under contract, and a blacksmith who could shoe a four-mule team in the time it took a driver to drink a cup of posca.
 The trouble that evening was not the horses, but the river.
 A late spring flood had brought heavy drift-timber down out of the Danube bend, forcing the freight barges to tie up along the Matrica stone quay until the current slacked. By the second hour after dark, thirty bargees, carters, and river pilots were crowded into the mansio. With the low stone taproom packed to suffocation, the crowd had spilled out into the courtyard, drinking sour local wine around an iron brazier set on the gravel under the open night sky.
-Vettulenus had set his own table outside under the covered timber portico, working by the light of an olive-oil lamp where he could catch the river breeze and keep an eye on both the horse-lines and the rowdy crowd. Beside him stood Aulus, a young decurion from the fort up the hill, whose squad had the gate watch. Aulus nodded toward the center of the courtyard where four rivermen from Carnuntum sat on upturned wine casks around the glowing coals.
+Vettulenus had set his own table outside under the covered timber portico, working by the light of an olive-oil lamp where he could catch the river breeze and keep an eye on both the horse-lines and the rowdy crowd. Beside him stood Aulus, a young decurion from the fort up the hill, whose squad had the gate watch. Aulus nodded toward the centre of the courtyard where four rivermen from Carnuntum sat on upturned wine casks around the glowing coals.
 
 AULUS
 They're talking about the deserters again.
@@ -75,7 +75,7 @@ NARRATOR
 Before the bargee could answer, a frantic, irregular clatter shattered the damp air.
 It was the sound of iron shoes hammering at a dead gallop on the paved limestone highway, coming fast from the north.
 The hoofbeats did not slow for the road bend. They struck the courtyard gravel in a skidding spray of flint, accompanied by the violent, whistling gasp of a blown mount driven past its heart.
-Vettulenus reached the center of the apron just as the horse broke into the circle of firelight. The beast was a bay gelding, its coat dark with sweat, foam slinging in thick white ropes from its bit. It stumbled twice on the loose stones, its forelegs trembling, and stopped before the stable trough with its head hanging to the dirt, blowing dark, bloody froth from its nostrils.
+Vettulenus reached the centre of the apron just as the horse broke into the circle of firelight. The beast was a bay gelding, its coat dark with sweat, foam slinging in thick white ropes from its bit. It stumbled twice on the loose stones, its forelegs trembling, and stopped before the stable trough with its head hanging to the dirt, blowing dark, bloody froth from its nostrils.
 The rider slid off the saddle sideways, his knees giving out as his boots hit the ground.
 Aulus caught him by the arm before he hit the gravel.
 The man wore the heavy wool cape and brass chest-badge of the cursus velox. His face was caked with white road dust, his eyes bloodshot, his lips split by thirty miles of river wind. Across his ribs hung the boiled-leather dispatch cylinder, its cap bearing the imperial seal from Moguntiacum.
@@ -89,11 +89,11 @@ A hostler brought a wooden bucket, and the courier plunged his face into it, com
 Vettulenus took the dispatch cylinder, checking the wax. It was broken.
 
 VETTULENUS
-This was opened at Aquincum. How did you even clear the Concubia? Legate Marcianus's pickets have been turning riders from Superior back at lance-point for weeks.
+This was opened at Aquincum. How did you even clear the Concubia? Legatus Marcianus's pickets have been turning riders from Superior back at lance-point for weeks.
 
 COURIER
 (strained, breathless)
-There isn't a blockade left worth holding. When the Rhine packet hit the boundary post, the centurion read the seal and rode straight back to Aquincum. Legate Marcianus broke it at midday. Orders to change mounts at every mansio and run night and day down the highway.
+There isn't a blockade left worth holding. When the Rhine packet hit the boundary post, the centurion read the seal and rode straight back to Aquincum. Legatus Marcianus broke it at midday. Orders to change mounts at every mansio and run night and day down the highway.
 
 VETTULENUS
 What has happened? Have the Alemanni crossed the Rhine?
@@ -232,7 +232,7 @@ Which leaves the legate at Aquincum screaming at his own shadow. Alexander is de
 NARRATOR
 Tiata walked back toward the fire, her eyes taking in the other seven gathered in the shadows of the ravine.
 When Thana, Toria and Tacita had cut their way out of Byzantium, it had been sheer survival--killing the men who barred the gates, putting distance between themselves and the arena sand. Along the Danube they had built their strength and found their teeth, turning on the patrols that hunted them. But from Upper Germania through Raetia, and down the long gorge of Noricum, the purpose had deepened.
-They had broken the Limesknie at Lorch, leaving its stone fort an empty shell, and a gaping hole in the limes for the northern tribes to flood into Upper Germania. In Raetia they had felled an imperial bronze monument, lured a thousand heavy cavalry into a blind chase, and burned the winter stores until the elite wing of the Raetian border was paralyzed behind stone. In Noricum, they had reduced twenty years of customs rolls to ash at Boiodurum and Namare, and at the Concubia boundary stone they had set two Pannonian governors against each other over burned grain vouchers and chained river booms.
+They had broken the Limesknie at Lorch, leaving its stone fort an empty shell, and a gaping hole in the limes for the northern tribes to flood into Upper Germania. In Raetia they had felled an imperial bronze monument, lured a thousand heavy cavalry into a blind chase, and burned the winter stores until the elite wing of the Raetian border was paralysed behind stone. In Noricum, they had reduced twenty years of customs rolls to ash at Boiodurum and Namare, and at the Concubia boundary stone they had set two Pannonian governors against each other over burned grain vouchers and chained river booms.
 Four provinces unsettled in turn. Each one shaken, suspicious, and locking its gates against its own neighbors.
 And now Pannonia Inferior sat open before them.
 
@@ -400,7 +400,7 @@ The Limesgruppe. Fifty deserters with steppe bows, striking faster than our disp
 
 VALENS
 (snapping)
-Call them what you like. Renegades, auxiliary mutineers, or deserting cavalry. Whatever they are, they have paralyzed the Danube highway from Aquincum all the way around the bend to the Moesian border, and they are still inside this province. The river transports refuse to move without naval escort, Moesia will not send a bushel upriver while its own border is braced, and our fleet doesn't have the crews to guard sixty leagues of water. If we attempt to gather six hundred thousand modii along that road under these conditions, we will have a dozen minor mutinies on our hands before the first wagon reaches Sirmium.
+Call them what you like. Renegades, auxiliary mutineers, or deserting cavalry. Whatever they are, they have paralysed the Danube highway from Aquincum all the way around the bend to the Moesian border, and they are still inside this province. The river transports refuse to move without naval escort, Moesia will not send a bushel upriver while its own border is braced, and our fleet doesn't have the crews to guard sixty leagues of water. If we attempt to gather six hundred thousand modii along that road under these conditions, we will have a dozen minor mutinies on our hands before the first wagon reaches Sirmium.
 
 MARCIANUS
 And if we do not gather it, we will have forty thousand starving Rhine legionaries arriving at our borders under an emperor who rose from the ranks by killing his officers.
@@ -452,7 +452,7 @@ See that it is no more than three, Tribune. The Empire is coming south, and it w
 NARRATOR
 4 -- The Road to Sirmium
 The interior highway ran dry and white under the late-summer heat, cutting through the rolling oak foothills of Alma Mons before straightening out across the broad plain of the Sava.
-Senior Tribune Marcus Aurelius Lucianus rode at the head of the column, the dust of sixteen days on the road clinging to the bronze fittings of his harness. Behind him marched six centuries of Legio II Adiutrix, their shields cased in greased leather, their helmets slung from neck-straps to spare their temples in the midday glare. In the center of the column rumbled thirty empty four-wheeled freight wagons, their ash frames creaking in the ruts, flanked by forty pack-mules and two turmae of legionary cavalry. Bringing up the rear was the wagon of the legionary fabri, heavy with iron sledges, timber-jacks, and stonecutters' chisels.
+Senior Tribune Marcus Aurelius Lucianus rode at the head of the column, the dust of sixteen days on the road clinging to the bronze fittings of his harness. Behind him marched six centuries of Legio II Adiutrix, their shields cased in greased leather, their helmets slung from neck-straps to spare their temples in the midday glare. In the centre of the column rumbled thirty empty four-wheeled freight wagons, their ash frames creaking in the ruts, flanked by forty pack-mules and two turmae of legionary cavalry. Bringing up the rear was the wagon of the legionary fabri, heavy with iron sledges, timber-jacks, and stonecutters' chisels.
 From the southern gate of Aquincum to the Sava valley was two hundred and thirty miles of paved military road. Lucianus had conducted the march under full tactical discipline, throwing cavalry screens through every river gully, securing the bridgeheads at Sopianae and Mursa, and posting night pickets as if an enemy host lay in the next draw.
 He had found nothing.
 At Gorsium, the road post was quiet. At Sopianae, the market was full of garlic and river carp, and the municipal silos held their ordinary reserves. Crossing the Drava at Mursa, where the river marshes stretched for leagues through dense reed beds, his scouts had flushed out wild boar and herons, but not a single armed rider had crossed the line of march.
@@ -508,7 +508,7 @@ DUOVIR PRISCUS
 Tribune Lucianus. The council welcomes the Second Legion. Though if Legatus Marcianus intended to clear the river reaches of brigands, we might have expected naval galleys from the fleet rather than six hundred heavy infantry to billet in our markets.
 
 NARRATOR
-Lucianus stepped to the center of the flagstones, his spurs clinking softly.
+Lucianus stepped to the centre of the flagstones, his spurs clinking softly.
 
 LUCIANUS
 I have not come to police your river, duovir. I have come to secure the imperial annona under consular mandate.
@@ -596,7 +596,7 @@ You think the entire report was invented?
 
 LUCIANUS
 (dry, professional)
-Consider the ground, Gavius. A lone freight cart is ambushed outside the gate back in midsummer, and the post-house burns. A common enough raid by local river bandits. The city council, terrified of wartime requisitions while the succession was unsettled, seized on the incident. They spread rumors of 'fifty deserters with steppe bows' to justify locking their gates, holding back bulk grain, and stashing their harvest in private cellars until prices rose. Aquincum panicked because the river dispatches stopped coming through. They swallowed the council's excuses, assumed the frontier was collapsing, and sent six centuries of heavy infantry on a wild goose chase. I have marched two hundred and thirty miles through this province without seeing a hostile track. The interior is quiet. The danger does not exist.
+Consider the ground, Gavius. A lone freight cart is ambushed outside the gate back in midsummer, and the post-house burns. A common enough raid by local river bandits. The city council, terrified of wartime requisitions while the succession was unsettled, seized on the incident. They spread rumours of 'fifty deserters with steppe bows' to justify locking their gates, holding back bulk grain, and stashing their harvest in private cellars until prices rose. Aquincum panicked because the river dispatches stopped coming through. They swallowed the council's excuses, assumed the frontier was collapsing, and sent six centuries of heavy infantry on a wild goose chase. I have marched two hundred and thirty miles through this province without seeing a hostile track. The interior is quiet. The danger does not exist.
 
 GAVIUS
 How do we clear the estates?
@@ -609,7 +609,7 @@ No infantry escort?
 
 LUCIANUS
 (mildly surprised)
-Why march heavy infantry in armor through the heat across estate roads? The landowners have seen our standards, and they know what will happen to them if the bins are empty when winter comes. They will open their granaries the moment Sabinus presents my warrants. Thirty cavalrymen to a column are more than enough to keep the carters moving.
+Why march heavy infantry in armour through the heat across estate roads? The landowners have seen our standards, and they know what will happen to them if the bins are empty when winter comes. They will open their granaries the moment Sabinus presents my warrants. Thirty cavalrymen to a column are more than enough to keep the carters moving.
 
 NARRATOR
 He looked up at the triumphal arch, where a mason was already using a coarse rasp to smooth the raw stone panel, preparing the flat limestone surface to receive the name of the Thracian emperor.
@@ -637,7 +637,7 @@ THANA
 Not taking it back to Aquincum. Look which way they're facing.
 
 TIATA
-Maximinus means to bring the Rhine army east once he's done in Germany. Sirmium has the stone horrea.
+Maximinus means to bring the Rhine army east once he's done in Germania. Sirmium has the stone horrea.
 
 TORIA
 Someone's filling the pantry ahead of winter. And not a foot soldier in sight.
@@ -881,7 +881,7 @@ The horse scrambled frantically back onto three legs, blowing hard through flare
 The trooper rolled onto his knees, his face bruised and grey with dust, wrenching his spatha out of the scabbard. He whipped around toward the willow brake, then the southern ditch, then up toward the oak slope--breathing in sharp, ragged gasps, sword held out in front of him.
 Nothing moved along the creek. A jay scolded somewhere far up the ridge, and water trickled softly over the ford stones.
 He backed slowly toward his trembling horse, eyes wide as he stared at the short, lead-weighted Roman dart buried in the beast's shoulder. Catching the trailing rein in his sword hand, he reached out, gripped the wooden shaft behind the lead collar, and wrenched it free. The bay screamed as the barbs tore loose, lunging sideways out of his grip and hobbling down into the creek willows on three legs.
-Standing alone on the empty highway in broad daylight, he turned the bloodied Roman dart over in his fingers, backing slowly west down the center of the road while his eyes flicked from the willow brake to the oak slope above.
+Standing alone on the empty highway in broad daylight, he turned the bloodied Roman dart over in his fingers, backing slowly west down the centre of the road while his eyes flicked from the willow brake to the oak slope above.
 Tacita emerged from the willows a few moments later and swung back into her saddle.
 * * *
 They circled back a mile and a half along the wooded crest until they reached a flat spur of limestone jutting above the eastern suburbs of Sirmium, half hidden behind thick wild hazel.
@@ -1024,7 +1024,7 @@ Tell the Tribune.
 
 SENTRY
 (nervous, tight)
-Third watch, sir. Just past midnight. I was pacing east from the center brazier. I heard a sharp crack under the planks--like wet rope popping--then a dull wooden thump against the fender.
+Third watch, sir. Just past midnight. I was pacing east from the centre brazier. I heard a sharp crack under the planks--like wet rope popping--then a dull wooden thump against the fender.
 
 LUCIANUS
 And you looked over.
@@ -1193,7 +1193,7 @@ Lucianus stared at the three iron points for a long moment, then reached out, pi
 
 LUCIANUS
 (flat, cold, decisive)
-We don't wait for morning. And we don't guess. We work the three points. <pause> Take two men from your turma down to the armamentarium now. Wake the custos armorum. Break the wax on the ledger boxes. I want an immediate physical count of every crate of plumbatae that came down from Aquincum on the transport wagons. Cross-check it against the cohort issue logs. If a single dart has left the racks without an optio's mark, bring me the armorer's name on a tablet.
+We don't wait for morning. And we don't guess. We work the three points. <pause> Sabinus, take two men from your turma down to the armamentarium now. Wake the custos armorum. Break the wax on the ledger boxes. I want an immediate physical count of every crate of plumbatae that came down from Aquincum on the transport wagons. Cross-check it against the cohort issue logs. If a single dart has left the racks without an optio's mark, bring me the armourer's name on a tablet.
 
 SABINUS
 And if the crates match?
@@ -1236,8 +1236,8 @@ Understood, Tribune.
 NARRATOR
 * * *
 By the third watch, the basilica of Sirmium had become a cold machine turning over its own parts.
-In the armory across the forum, the custos armorum stood in his wool tunic with shaking hands, holding an oil lamp over stacked pine crates while Sabinus's troopers tore lids off with iron pry-bars. The records were an administrative disaster. Three crates of plumbatae unloaded from the river barges at Aquincum two months earlier were logged with conflicting tallies: one tablet marked twelve bundles "spoiled by bilge water," another showed six bundles "transferred to auxiliary storage" at Vetus Salina, and the local issue roll had two blank lines where an auxiliary decurion had scribbled an illegible initial.
-Sabinus brought the armory clerk into the council room by the collar of his neck. The man dropped to his knees on the flagstones, weeping and swearing by the genius of the Emperor that he had never stolen an iron head, stammering that two bundles had been given to Severinus's urban cohort a week ago to replenish wall stores.
+In the armoury across the forum, the custos armorum stood in his wool tunic with shaking hands, holding an oil lamp over stacked pine crates while Sabinus's troopers tore lids off with iron pry-bars. The records were an administrative disaster. Three crates of plumbatae unloaded from the river barges at Aquincum two months earlier were logged with conflicting tallies: one tablet marked twelve bundles "spoiled by bilge water," another showed six bundles "transferred to auxiliary storage" at Vetus Salina, and the local issue roll had two blank lines where an auxiliary decurion had scribbled an illegible initial.
+Sabinus brought the armoury clerk into the council room by the collar of his neck. The man dropped to his knees on the flagstones, weeping and swearing by the genius of the Emperor that he had never stolen an iron head, stammering that two bundles had been given to Severinus's urban cohort a week ago to replenish wall stores.
 In the dark vaulted cellar beneath the hall, the rhythmic, wet crack of the vine-staff echoed up through the floor tiles.
 Sertorius had the three river sentries stripped to their loincloths, tied wrist-to-ankle across oak salt-benches. The men had nothing real to give; they had stood on a stone wall twenty-five feet above dark water while eight women slipped beneath the timbers like shadows. But under the third rotation of the wood, when skin split and bone bruised, the youngest soldier broke. Spitting blood onto the stone, he screamed that he had seen an auxiliary corporal talking to a municipal boatman near the eastern water-arch before the gates closed, and that the boatman had pointed toward the middle mooring berth.
 Sertorius acted immediately. A squad of legionaries descended on the dockside taverns, dragging four civilian river pilots from their straw pallets in their shirts. The remaining boatmen, terrified that the Second Legion was rounding up rivermen for execution, scattered into the dark alleys of the lower town, abandoning their skiffs and hiding in the cellars of the potteries.
@@ -1246,11 +1246,11 @@ Priscus wore a dark travelling cloak over his tunic, his grey hair uncombed, his
 
 DUOVIR PRISCUS
 (trembling with suppressed rage)
-This is an outrage against the dignity of a Roman colonia, Tribune. You surround an equestrian's home with armed soldiers in the middle of the night. You terrorize my household slaves. You seize private family registers as though I were a common provincial criminal.
+This is an outrage against the dignity of a Roman colonia, Tribune. You surround an equestrian's home with armed soldiers in the middle of the night. You terrorise my household slaves. You seize private family registers as though I were a common provincial criminal.
 
 LUCIANUS
 (flat, unmoved)
-An imperial courier lies in the hospital with a Roman dart in his shoulder, Priscus. Three grain barges sit split on a gravel shoal because someone untied the hawsers without touching a guard. And my armory clerk swears your urban auxiliaries drew crates of plumbatae that do not appear on the municipal rolls. <pause> You sat in that chair this morning and told me your carters wouldn't roll because the road wasn't safe. You knew my wagons were ditched before my rider cleared the gate. You have held back sixty thousand modii of wheat behind legal excuses while the Rhine army starves.
+An imperial courier lies in the hospital with a Roman dart in his shoulder, Priscus. Three grain barges sit split on a gravel shoal because someone untied the hawsers without touching a guard. And my armoury clerk swears your urban auxiliaries drew crates of plumbatae that do not appear on the municipal rolls. <pause> You sat in that chair this morning and told me your carters wouldn't roll because the road wasn't safe. You knew my wagons were ditched before my rider cleared the gate. You have held back sixty thousand modii of wheat behind legal excuses while the Rhine army starves.
 
 DUOVIR PRISCUS
 (spitting, bitter)
@@ -1276,9 +1276,9 @@ NARRATOR
 Lucianus stood by the table, staring down at the mountain of wax and parchment.
 His hands were black with ink and lamp soot. His temple throbbed with a dull, vicious ache. He had worked through the entire night with ruthless, unsparing determination, turning over every stone inside Sirmium's walls.
 And he had achieved complete disaster.
-Outside in the yard, Severinus's urban auxiliaries were standing on the western ramparts under legionary guard, glaring down at the regular soldiers with open, mutinous hatred. Down on the wharves, every civilian pilot had vanished into hiding, leaving fifty river barges unmanned. Out on the estates, Priscus's bailiffs, hearing rumors that the Second Legion had seized the council and broken the villa doors, had bolted the granaries, hidden the keys, and fled into the Sava marshes.
+Outside in the yard, Severinus's urban auxiliaries were standing on the western ramparts under legionary guard, glaring down at the regular soldiers with open, mutinous hatred. Down on the wharves, every civilian pilot had vanished into hiding, leaving fifty river barges unmanned. Out on the estates, Priscus's bailiffs, hearing rumours that the Second Legion had seized the council and broken the villa doors, had bolted the granaries, hidden the keys, and fled into the Sava marshes.
 Not a single wagon would roll at sunrise without an armed century standing over the oxen.
-Sabinus came into the room, his armor clinking in the cold dawn air.
+Sabinus came into the room, his armour clinking in the cold dawn air.
 
 SABINUS
 (drawn, weary)
@@ -1317,7 +1317,7 @@ The municipal contractors buy that grain on contract from the Antonii estates. T
 
 NARRATOR
 * * *
-Gavius walked down the armorer's lane behind the basilica. The workshop doors were oak-planked and secured with heavy iron drop-bars from the inside.
+Gavius walked down the armourer's lane behind the basilica. The workshop doors were oak-planked and secured with heavy iron drop-bars from the inside.
 At the forge of the cutler, Bito sat on the stone mounting block beside his shop, sharpening a hoof-knife with an oil-whetstone. Four broken wagon axles from the transport park lay across the dirt lane outside his bench, waiting for iron banding. Gavius stopped beside the cold anvil.
 
 GAVIUS
@@ -1335,7 +1335,7 @@ Charcoal burns down in three days if it sits in the damp, Centurion. The drivers
 NARRATOR
 * * *
 In the magistrates' council room behind the basilica, the air was hot and stagnant. The window shutters were pushed half-closed against the glare, and the long cedar table was covered with stacks of parchment: municipal tax rolls, municipal lease contracts, and temple endowments.
-Lucianus sat at the center of the board, his scale armor unbuckled at the shoulders. Across from him on the oak bench sat Marcus Antonius Priscus and Lucius Cornelius Macer, flanked by two armed legionaries.
+Lucianus sat at the centre of the board, his scale armour unbuckled at the shoulders. Across from him on the oak bench sat Marcus Antonius Priscus and Lucius Cornelius Macer, flanked by two armed legionaries.
 Lucianus had three separate lists laid out before him, marked in red ink.
 
 LUCIANUS
@@ -1349,7 +1349,7 @@ LUCIANUS
 The Emperor's acclamation bonus is not a civil seizure. Maximinus doubled the military pay when the Rhine legions declared him Augustus. That money must be in Sirmium when the army arrives. If the imperial treasury arrives here to find copper pennies, do you think the Emperor will debate the Flavian statutes?
 
 DUOVIR PRISCUS
-The law establishes the authority of the empire, Tribune. If you set the law aside to seize temple gold, you become an armed garrison plundering an allied provincial city. The moment you take the silver by force, the town council ceases to function, the tax records lose their validity, and no estate holder in this valley will recognize an imperial debt warrant.
+The law establishes the authority of the empire, Tribune. If you set the law aside to seize temple gold, you become an armed garrison plundering an allied provincial city. The moment you take the silver by force, the town council ceases to function, the tax records lose their validity, and no estate holder in this valley will recognise an imperial debt warrant.
 
 NARRATOR
 Gavius stepped into the room, letting the door curtain drop behind him.
@@ -1379,7 +1379,7 @@ The blacksmiths have drawn their fires because the charcoal wagons were turned b
 
 NARRATOR
 Lucianus stared at the map.
-The regulations of the military administration were clear. Section nine of the provincial service code: When supply quotas are obstructed by local authorities, the commanding officer shall assume direct control of all municipal assets and enforce distribution under military law. The manuals assumed an obstinate town and an obedient garrison; they assumed that force applied to the center produced compliance at the perimeter.
+The regulations of the military administration were clear. Section nine of the provincial service code: When supply quotas are obstructed by local authorities, the commanding officer shall assume direct control of all municipal assets and enforce distribution under military law. The manuals assumed an obstinate town and an obedient garrison; they assumed that force applied to the centre produced compliance at the perimeter.
 Instead, every order issued to secure the city's resources had cut another artery of supply. The grain was in the barns, but the wagons had no charcoal for their tires; the silver was in the temple, but taking it dissolved the civil administration needed to collect the harvest; the horses were in the province, but pursuing them required the very cavalry tied down guarding the grain.
 
 LUCIANUS
@@ -1413,7 +1413,7 @@ Six legionaries of the third century were posted along the walkway, their red sh
 The eastern highway ran straight across the gravel terrace toward the low scrub of the horizon. The heat haze distorted the distance, turning the willow bottoms along the creek into trembling grey lines. Down on the gravel bar half a mile out, the two remaining grain barges lay wedged against the oak snags, their cracked ribs throwing thin shadows across the water. The channel remained blocked; forty yards of brown current boiled white around the oak hulls, sending muddy foam into the shallows.
 Gavius leaned on the stone coping.
 Sabinus and the second century had marched east at dawn to find the missing cavalry turma and the fifteen wagons scattered across the flats. No dust plume showed along the road. No dispatch rider had come through the gate from the east since the courier limped in on foot the previous afternoon.
-Gavius checked the disposition of the force inside the walls. One century turning wet grain in the horrea; one century split between the city gates, the treasury, and the forum guard; one century working with axes and ropes on the river snags to clear the fairway. Four centuries and thirty cavalrymen were out beyond the walls, scattered across thirty miles of open country, while the town inside the ramparts sat sullen, cold, and paralyzed.
+Gavius checked the disposition of the force inside the walls. One century turning wet grain in the horrea; one century split between the city gates, the treasury, and the forum guard; one century working with axes and ropes on the river snags to clear the fairway. Four centuries and thirty cavalrymen were out beyond the walls, scattered across thirty miles of open country, while the town inside the ramparts sat sullen, cold, and paralysed.
 
 
 NARRATOR
@@ -1427,13 +1427,13 @@ VALENS
 Read the tally line again.
 
 MARCIANUS
-Sixteen days on the interior road without sighting a single hostile track. The burned post-house outside Sirmium is old midsummer ash, overgrown with weeds. The municipal council yielded under martial warrant, and the fabri are already chiseling Alexander's titles off the forum arch. Lucianus writes that two cavalry turmae and thirty freight wagons rolled onto the Sava estates at dawn--yesterday morning, by the courier's ride.
+Sixteen days on the interior road without sighting a single hostile track. The burned post-house outside Sirmium is old midsummer ash, overgrown with weeds. The municipal council yielded under martial warrant, and the fabri are already chiselling Alexander's titles off the forum arch. Lucianus writes that two cavalry turmae and thirty freight wagons rolled onto the Sava estates at dawn--yesterday morning, by the courier's ride.
 
 PETRONIUS
 No sign of the Limesgruppe?
 
 MARCIANUS
-None. Just as Lucianus suspected before he marched. River rumors inflated by cowardly pilots and hoarding magistrates. Now that six centuries of the Second Legion are standing in their forum, the grain will move.
+None. Just as Lucianus suspected before he marched. River rumours inflated by cowardly pilots and hoarding magistrates. Now that six centuries of the Second Legion are standing in their forum, the grain will move.
 
 NARRATOR
 Before Valens could reply, heavy iron-shod hooves clattered across the outer courtyard flags--not the ragged scramble of a lone cursus courier, but the measured, disciplined halt of twenty mounted men.
@@ -1539,7 +1539,7 @@ NARRATOR
 Marcianus did not answer. His eyes raced down the tight, furious lines of Lucianus's handwriting.
 Sabinus's western grain column ambushed the very day after arrival--Sarmatian trilobate heads and northern broadheads out of the scrub, two wagons ditched. An urgent dispatch rider crippled three miles east of the city by a Roman plumbata out of legionary stores. Three flat-bottomed grain barges cut loose at midnight beneath guarded stone walls without touching a sentry, smashed broadside across the eastern shoal--two thousand two hundred modii soured, channel blocked, civilian boatmen fled into hiding.
 Marcianus swallowed hard and read on.
-The fourth and fifth centuries vanished into silence out east alongside the second turma and fifteen freight wagons; Sabinus marched out at dawn with the second century to bring them home, leaving three centuries to hold a paralyzed city. The duoviri Priscus and Macer detained in the basilica under armed guard; their estate bailiffs bolted the granaries and drove six hundred breeding horses south across the Sava into the Drina marshes. The smiths without charcoal, the bakers mutinous, the Temple of Jupiter still barred under municipal statutes, and not a single saddle mount left inside the walls.
+The fourth and fifth centuries vanished into silence out east alongside the second turma and fifteen freight wagons; Sabinus marched out at dawn with the second century to bring them home, leaving three centuries to hold a paralysed city. The duoviri Priscus and Macer detained in the basilica under armed guard; their estate bailiffs bolted the granaries and drove six hundred breeding horses south across the Sava into the Drina marshes. The smiths without charcoal, the bakers mutinous, the Temple of Jupiter still barred under municipal statutes, and not a single saddle mount left inside the walls.
 At the bottom of the sheet stood the final tally, underlined twice in black ink: Barely eleven thousand modii inside the horrea, a third of it soaked river wheat turning sour.
 The hall went dead silent except for the steady drum of autumn rain on the tiles outside.
 
@@ -1585,11 +1585,11 @@ Send a fresh rider after them. Your fastest courier from the stables, changing m
 
 VALENS
 (bitter, sharp)
-<laugh> Turned? Look at the dates, Prefect! Lucianus's first letter was sent the very morning of the first attack! By the time Celsus ever set foot in this room, the barges were already wrecked on the shoal, two centuries were missing, and Sirmium was already paralyzed! Even if your fastest rider breaks three horses chasing them south, Celsus will ride through Sirmium's gate before your courier clears Mursa!
+<laugh> Turned? Look at the dates, Prefect! Lucianus's first letter was sent the very morning of the first attack! By the time Celsus ever set foot in this room, the barges were already wrecked on the shoal, two centuries were missing, and Sirmium was already paralysed! Even if your fastest rider breaks three horses chasing them south, Celsus will ride through Sirmium's gate before your courier clears Mursa!
 
 NARRATOR
 Marcianus stared at the sheepskin map, at the red ink line stretching from Aquincum to the Sava--and beyond it, to the western highway where forty thousand Rhine veterans were already turning their columns down the Amber Road.
-Within forty-eight hours, Maximinus's own billeting officers were going to ride into a paralyzed, starving city where half of Legio II Adiutrix was lost in the east, the horrea stood nearly bare, and the local council sat locked in a basilica.
+Within forty-eight hours, Maximinus's own billeting officers were going to ride into a paralysed, starving city where half of Legio II Adiutrix was lost in the east, the horrea stood nearly bare, and the local council sat locked in a basilica.
 And they would look at the travel warrant in their leather case, signed by Flavius Marcianus four days ago, swearing that Pannonia Inferior stood well in hand.
 
 MARCIANUS
@@ -1644,7 +1644,7 @@ The rain pattered steadily through the oaks outside until the coals sank to a du
 By the first grey light of morning, the rain had eased to a raw, biting mist clinging to the valley floor. Over hot broth and cold pork, the talk picked right back up where it had left off.
 
 THANA
-They'll have been up half the night turning the garrison ledgers inside out. If they marched with Maximinus after they cut Alexander's throat, they won't be smiling and apologizing like provincial clerks. They'll want to know where the wheat is, where the horses went, and why half a legion is sitting behind stone.
+They'll have been up half the night turning the garrison ledgers inside out. If they marched with Maximinus after they cut Alexander's throat, they won't be smiling and apologising like provincial clerks. They'll want to know where the wheat is, where the horses went, and why half a legion is sitting behind stone.
 
 TORIA
 They haven't seen a single hostile track on the road for days. Think they even believe the garrison about the barges and the wagons?
@@ -1668,7 +1668,7 @@ NARRATOR
 Tacita nodded once.
 * * *
 They entered through the Porta Occidentalis shortly after the second hour, tucked between a creaking woodcutter's mule-cart and three peasant women carrying wicker hampers of wet cabbages toward the lower market. They wore coarse, mud-hemmed provincial wool tunics beneath heavy undyed pallae pulled low over their hair, with small wicker baskets of wild greens and damp roots slung over their arms, their leather shoes caked in grey clay to the ankles.
-Half a dozen of the urban auxiliaries huddled under the stone arch with spears leaning against their shoulders, while two legionaries of Legio II Adiutrix stood four paces behind them under the rain-gutter, watching every carter and basket with hard, jumpy eyes. An old farmer leading an empty ox-cart dropped his wooden yoke-pin on the cobbles, and both legionaries whipped round with hands on their sword-hilts before realizing it was only wood hitting stone. Neither the auxiliaries nor the legionaries spoke a word to each other.
+Half a dozen of the urban auxiliaries huddled under the stone arch with spears leaning against their shoulders, while two legionaries of Legio II Adiutrix stood four paces behind them under the rain-gutter, watching every carter and basket with hard, jumpy eyes. An old farmer leading an empty ox-cart dropped his wooden yoke-pin on the cobbles, and both legionaries whipped round with hands on their sword-hilts before realising it was only wood hitting stone. Neither the auxiliaries nor the legionaries spoke a word to each other.
 Once inside the walls, Thana and Tacita skirted the lower stalls and walked up the paved colonnade into the forum.
 The city felt wound tight enough to snap.
 Above the northern steps, wet ropes hung sagging from the timber scaffolding around the triumphal arch, where white limestone dust had washed down in milky streaks across Maximinus's freshly cut titles. Along the western portico, the blacksmiths' lane stood shuttered and dead, not a hammer ringing on an anvil. Opposite the curia, a silent queue of townsmen and shrouded women stood in the drizzle outside a municipal bread stall while four armed legionaries stood elbow-to-elbow behind the baker, watching the crowd with shields unslung.
@@ -1940,7 +1940,7 @@ They broke camp cleanly, scattering the cold charcoal beneath wet leaves and dea
 To reach the fordable gravel bars west of Sirmium, they had to skirt the edge of the cleared apron outside the Porta Occidentalis.
 They mounted in a sunken lane choked with wild plum and briars, then cut across a wet fallow field into a wide belt of bare riverside willows roughly two hundred and fifty paces out from the western perimeter ditch.
 Through the grey tangle of branches, the city's western wall stood clear across the wet turf.
-Outside the ditch, the sprawling tent lines ended fifty paces short of the road, leaving an open approach where a score of ox-carts stood queued in the mud waiting to clear the turnpike. Sentries in heavy wool cloaks walked the wet stone parapet above the gatehouse, spears propped against their shoulders. Down in the roadway beside the open arch, an officer in bright, silvered scale armor stood ankle-deep in muck, waving both arms angrily at a carter whose wagon had bogged near the timber barrier.
+Outside the ditch, the sprawling tent lines ended fifty paces short of the road, leaving an open approach where a score of ox-carts stood queued in the mud waiting to clear the turnpike. Sentries in heavy wool cloaks walked the wet stone parapet above the gatehouse, spears propped against their shoulders. Down in the roadway beside the open arch, an officer in bright, silvered scale armour stood ankle-deep in muck, waving both arms angrily at a carter whose wagon had bogged near the timber barrier.
 Taran watched the officer shout across the distance. Her own yew bow hung slung across her back, wrapped in greased leather against the damp, while at Tigratava's hip sat the embossed gorytos, the short, recurved horn ears of the steppe bow showing above the rim.
 
 TARAN
@@ -2011,7 +2011,7 @@ Bar the gate! Turn out the Germanic turmae! Sweep that willow belt--now!
 
 NARRATOR
 He shoved past the panicked carter, splashing through the gateway mud as the heavy oak portals swung groaning behind him, and broke into a run up the paved avenue toward the forum.
-By the time he reached the square, the midday market crowd had scattered back beneath the porticoes. Half a dozen townsmen stood pressed against the marble steps of the curia, staring out across the wet flagstones. Near the center of the paving, beneath the eaves of the basilica colonnade, a broken ridge-tile lay shattered into jagged red shards--and resting beside them on the stone lay an arrow, its thick ash shaft scuffed at the tip and its grey goose feathers damp from the mist.
+By the time he reached the square, the midday market crowd had scattered back beneath the porticoes. Half a dozen townsmen stood pressed against the marble steps of the curia, staring out across the wet flagstones. Near the centre of the paving, beneath the eaves of the basilica colonnade, a broken ridge-tile lay shattered into jagged red shards--and resting beside them on the stone lay an arrow, its thick ash shaft scuffed at the tip and its grey goose feathers damp from the mist.
 Tribune Cassius stood two paces off with two of his First Legion troopers, staring down at the iron point without touching it. Praepositus Gallus came hurrying down the basilica steps behind him, ink still dark on his fingers, while Centurion Gavius crossed from the horrea lane at a hard trot, boots sliding on the wet flags.
 Gavius reached the arrow first. He did not kneel straight away; he looked up at the cracked clay ridge along the basilica eaves twenty feet above them, tracing the steep downward angle back over the tiled roofs toward the western wall. Then he crouched, lifted the shaft by its middle, and stood slowly.
 He turned the iron head toward the grey midday light.
@@ -2121,7 +2121,7 @@ Every head in the room turned toward him.
 Celsus stood stiffly behind the cedar table, mud dried pale along the lower hem of his tunic, his jaw set hard beneath his helmet strap.
 
 CELSUS
-We log the broken roof tile as an accident--a careless auxiliary bolt or a stray hunting shaft loosed by some poaching camp-follower outside the ditch. <pause> This stays off the manifest. We double the night watches on the ramparts, put the turmae back up Alma Mons at first light, and drive the carters through the gate until the bins hold enough wheat to keep the Praetorians quiet.
+We log the broken roof tile as an accident--a careless auxiliary bolt or a stray hunting shaft loosed by some poaching camp-follower outside the ditch. <pause> This second trilobate shaft stays off the manifest. We double the night watches on the ramparts, put the turmae back up Alma Mons at first light, and drive the carters through the gate until the bins hold enough wheat to keep the Praetorians quiet.
 
 NARRATOR
 Centurion Gavius stepped forward from the wall map, his boots scraping sharply on the stone floor.
@@ -2164,7 +2164,7 @@ You are a Second Legion centurion standing in an imperial command room. I will n
 NARRATOR
 For three long heartbeats, neither man moved. Cassius watched from beside the shutters without saying a word; Gallus kept his eyes fixed on the floor. Across the table, the two Rhine sentries shifted their hands quietly toward the hilts of their spathas.
 Gavius looked once at the locked cedar box, once at Celsus, then straightened slowly. He did not salute. He turned on his heel, pushed past the Rhine guards, and walked out into the cold rain sweeping across the forum portico.
-The two sentries stepped onto the colonnade to watch him go. In the yellow glare of the brazier by the fountain, they saw Centurion Gavius cross the wet paving alone--broad-shouldered, red cloak dark across his scale armor--and turn down the narrow lane leading toward his quarters in the market billets. Satisfied, the guards stepped back out of the drizzle under the basilica eaves.
+The two sentries stepped onto the colonnade to watch him go. In the yellow glare of the brazier by the fountain, they saw Centurion Gavius cross the wet paving alone--broad-shouldered, red cloak dark across his scale armour--and turn down the narrow lane leading toward his quarters in the market billets. Satisfied, the guards stepped back out of the drizzle under the basilica eaves.
 Inside his cramped billet room behind the horse market, Gavius did not light a lamp.
 He moved by the faint orange bleed through the shutters from the street torches, working with quick, silent certainty. He unbuckled his sword-belt and dropped his iron scale cuirass onto the straw pallet without letting the metal ring. Off came his silvered greaves, his transverse-crested helmet, his heavy red centurion's cloak, and his vine-staff--every mark of Legio II Adiutrix left piled cleanly on his narrow cot.
 From the bottom of his pack-roll he pulled a plain, travel-stained tunic of coarse grey wool, wrapped his calves in plain leather bindings, and slung a battered civilian pugio beneath a heavy, mud-hemmed courier's paenula. He pulled the stiff wool hood forward until its shadow hid the upper half of his face, wrapped a damp grey neck-cloth across his chin against the rain, and tucked an empty boiled-leather dispatch tube from his clerk's kit securely beneath his left arm.
@@ -2256,7 +2256,7 @@ Between Sopianae and Gorsium, he burned through three more horses. At the second
 The roan's forelegs buckled without warning on a flat stretch of paving. It pitched forward onto its nose, slid six feet across wet stone with a shrill, whistling groan, and lay thrashing feebly in the dark with dark froth pouring across its teeth.
 Gavius hit the paving on his left shoulder, rolling hard into the ditch weeds with his lungs empty and his knee battered raw against a curbstone. For ten breaths he lay flat in the freezing mud, staring up at black clouds and listening to the roan's heart rattle out beside him. Sleep pulled at his skull like lead weight.
 If he lay there until dawn, Celsus's riders would run him down--or worse, he would arrive at Aquincum after Marcianus had already put Lucianus under the axe.
-Gavius groaned, rolled onto his hands and knees, and dragged himself upright by the saddle cantle. He unbuckled the wet leather cinch with bleeding, shaking fingers, hauled the saddle and his empty dispatch tube across his shoulder, and staggered north down the center of the empty road on stiff, dead legs.
+Gavius groaned, rolled onto his hands and knees, and dragged himself upright by the saddle cantle. He unbuckled the wet leather cinch with bleeding, shaking fingers, hauled the saddle and his empty dispatch tube across his shoulder, and staggered north down the centre of the empty road on stiff, dead legs.
 Half an hour later, he limped through the torchlit yard of Gorsium's outer mansio carrying forty pounds of wet leather on his back, looking like a corpse dug out of a ditch. The grooms took one look at his bloodied knee, his sunken eyes, and his unblinking stare, and saddled the station's reserve bay without asking a single question.
 Dawn broke pale and bitter over the flat plain approaching the Danube bend.
 The last forty miles passed in a grey blur of sleet, stinging wind, and blind endurance. Gavius rode slumped slightly forward, fists knotted white in the bay's wet mane, keeping the animal moving at a relentless, uneven canter whenever it tried to drop to a walk. Smoke began to smear the low northern sky--not wood-gatherers' fires, but the coal-and-timber haze hanging thick above the stone roofs of Aquincum.
@@ -2357,14 +2357,14 @@ Who--
 
 GATE GUARD
 (tight)
-Centurion Gavius, Legatus. Second Cohort. He rode through the southern portal half-dead off a foundered bay--no armor, no escort, asking straight for you and Tribune Lucianus.
+Centurion Gavius, Legatus. Second Cohort. He rode through the southern portal half-dead off a foundered bay--no armour, no escort, asking straight for you and Tribune Lucianus.
 
 NARRATOR
 Petronius stepped forward instantly, his hand dropping toward his belt, while Valens stared in open shock at the filth drying across Gavius's boots.
 
 PETRONIUS
 (snapping)
-Gavius? You marched south with Lucianus six weeks ago. Where is your armor? Where is your detachment?
+Gavius? You marched south with Lucianus six weeks ago. Where is your armour? Where is your detachment?
 
 GAVIUS
 (croaking, exhausted)
@@ -2417,7 +2417,7 @@ Why?
 
 GAVIUS
 (blunt, unflinching)
-Because of your travel warrant, Legatus. Your signed warrant swearing Sirmium was quiet and thirty wagons were filling the bins. Celsus told me to my face that if he sent a courier admitting Lucianus was right and Sirmium was under siege by ghosts, you would lay his confession in front of Maximinus and let Celsus hang for the empty horrea. So he buried the arrow. And when I realized he meant to let Lucianus take the rope while blaming Legio II Adiutrix for every empty bin on the Sava, I stripped my armor, took his fastest horse out of the stables at midnight, and rode north.
+Because of your travel warrant, Legatus. Your signed warrant swearing Sirmium was quiet and thirty wagons were filling the bins. Celsus told me to my face that if he sent a courier admitting Lucianus was right and Sirmium was under siege by ghosts, you would lay his confession in front of Maximinus and let Celsus hang for the empty horrea. So he buried the arrow. And when I realised he meant to let Lucianus take the rope while blaming Legio II Adiutrix for every empty bin on the Sava, I stripped my armour, took his fastest horse out of the stables at midnight, and rode north.
 
 PETRONIUS
 (quickly, urgent)
@@ -2480,7 +2480,7 @@ NARRATOR
 Crispus blinked once and hurried through the curtain.
 
 MARCIANUS
-Petronius, you hold Aquincum with two cohorts and keep watch on the Emesan bluffs at Intercisa. Mobilize the rest of the garrison and every spare transport cart in the park to follow at dawn with as much grain as the axles can carry. At first light, I ride ahead with Lucianus and two hundred legionary cavalry straight down through Gorsium to Sopianae--and before sunset tonight, a cursus courier rides west past Sopianae up the Pelso track with my personal seal, carrying Gavius's sworn testimony straight into Maximinus's hands the moment he crosses my border.
+Petronius, you hold Aquincum with two cohorts and keep watch on the Emesan bluffs at Intercisa. Mobilise the rest of the garrison and every spare transport cart in the park to follow at dawn with as much grain as the axles can carry. At first light, I ride ahead with Lucianus and two hundred legionary cavalry straight down through Gorsium to Sopianae--and before sunset tonight, a cursus courier rides west past Sopianae up the Pelso track with my personal seal, carrying Gavius's sworn testimony straight into Maximinus's hands the moment he crosses my border.
 
 NARRATOR
 Lucianus stepped forward slightly as Crispus returned with his sword-belt and ring. He buckled the leather slowly around his waist, his eyes meeting Gavius's across the lamp-lit table.
@@ -2553,7 +2553,7 @@ TIGRATAVA
 Which leaves the lower river thin.
 
 THANA
-For five weeks. Until the Thracian realizes Sirmium's bins are still empty, marches forty thousand starving men east looking for bread, and brings the whole war straight down to this bank.
+For five weeks. Until the Thracian realises Sirmium's bins are still empty, marches forty thousand starving men east looking for bread, and brings the whole war straight down to this bank.
 
 NARRATOR
 Thana turned her mount away from the cliff edge as the first evening sleet began stippling the river below.
@@ -2624,7 +2624,7 @@ First came the vibration--not the tidy clatter of a cursus relay, nor the rhythm
 Marcianus raised one gloved hand, and his trumpets began to form the imperial salute--until the first riders tore out of the rain and killed the call in the trumpeters' throats.
 They were Moorish light horse--fifty dark-skinned riders in mail shirts and soaked, striped cloaks, riding rough, unshod ponies bareback or on thin hide pads with bundles of short javelins cradled across their thighs. They did not slow for the municipal boundary pillar or the neat ranks of Second Legion cavalry. They swept past the gravel apron on both flanks at a hard, splashing canter, eyes flicking sharply across the trees and ditches, before two hundred Germanic heavy cavalry boiled out of the mist behind them--tall, pale-bearded auxiliaries in iron helmets and wet wolf-pelts, mud crusted black up to their horses' bellies.
 Behind the screen came the heavy vanguard of the Rhine comitatus--six hundred veteran legionary horse riding four abreast in grim, unbroken silence, their red standards cased in oiled leather, their iron scale dull as pewter under the freezing drizzle.
-In the center of the vanguard rode Gaius Julius Verus Maximinus.
+In the centre of the vanguard rode Gaius Julius Verus Maximinus.
 There were no silk awnings. There were no four-wheeled imperial carriages rolling on bronze springs, no Greek-speaking secretaries huddled under wool parasols, no gilded litter bearers such as Severus Alexander had dragged across Syria.
 Maximinus rode a colossal black charger--a thick-necked, raw-boned beast from the Rhine pastures--and still looked too large for the saddle. He sat a full head higher than the scarred Rhine tribunes flanking his stirrups, wide across the shoulders as an oak door, draped in a coarse soldier's sagum blackened with rain over plain, unpolished iron scale that still carried dried grey bog-mud along the lower tassets. He wore no helmet; his iron-grey hair was cropped close to a massive skull, framing a jutting jaw, heavy brow ridges, and broad, flat peasant hands knotted like oak roots around his reins.
 He did not halt beside the municipal lictors. He did not glance at the duoviri clutching their rain-soaked welcoming scroll on the verge.
@@ -2637,7 +2637,7 @@ Hail, Imperator Caesar Gaius Julius Verus Maximinus Augustus. Pannonia Inferior 
 
 NARRATOR
 Maximinus did not swing down from his saddle.
-He sat towering above them in the rain, cold water dripping from the tip of his thick nose and down the plates of his chest, his small, pale eyes moving slowly from Marcianus's clean gilded armor to Lucianus's jaw-scar, and stopping for two heartbeats on Gavius's blood-stained knee.
+He sat towering above them in the rain, cold water dripping from the tip of his thick nose and down the plates of his chest, his small, pale eyes moving slowly from Marcianus's clean gilded armour to Lucianus's jaw-scar, and stopping for two heartbeats on Gavius's blood-stained knee.
 Behind the Emperor, a staff tribune leaned forward, holding a mud-splattered leather cylinder with Marcianus's broken green wax seal dangling from the cord--the cursus packet they had sent up the Pelso track three nights earlier.
 Marcianus saw it and stepped closer into the slush, unbuckling his own leather dispatch case to draw out the clean, sealed pine diptychs bearing Gavius's formal signature.
 
@@ -2693,7 +2693,7 @@ MAXIMINUS
 And you. You saw this Celsus lock away the arrow and call it an accident?
 
 GAVIUS
-In front of Tribune Cassius and Praepositus Gallus, Augustus. And I left my armor on my cot to bring you the word.
+In front of Tribune Cassius and Praepositus Gallus, Augustus. And I left my armour on my cot to bring you the word.
 
 MAXIMINUS
 Good. Because I am not holding an inquiry in a Sopianae bathhouse while winter settles in.
@@ -2729,7 +2729,7 @@ NARRATOR
 23 -- Sirmium
 Two days south of Sopianae, the sleet lifted off the Sava plain, and an emperor entered Sirmium.
 Brass cornua sounded down the western causeway first, rolling over the tile roofs and pulling half the town out onto the colonnades. Behind the outriders came Praetorian cavalry in polished scale, tall silver standards, and the gilded imago of Maximinus swaying high above packed files of equites singulares. Lictors carrying bundled fasces swept the avenue clear with flat staves, pressing townsfolk back against the stone piers. Along the curia steps, municipal decurions stood rigid in clean white togas while temple attendants swung bronze censers, sending thin ribbons of frankincense drifting across the wet paving.
-Maximinus rode down the center of the street atop a heavy northern charger, flanked by his Rhine tribunes. His iron-grey hair was cropped close above a scarred jaw, and his coarse road cloak hung dark across broad armored shoulders. He kept his gaze fixed straight ahead past the bowing magistrates and smoking censers until the heavy iron gates of the praetorium swung shut behind his guard, placing the city under direct imperial command.
+Maximinus rode down the centre of the street atop a heavy northern charger, flanked by his Rhine tribunes. His iron-grey hair was cropped close above a scarred jaw, and his coarse road cloak hung dark across broad armoured shoulders. He kept his gaze fixed straight ahead past the bowing magistrates and smoking censers until the heavy iron gates of the praetorium swung shut behind his guard, placing the city under direct imperial command.
 His rationales and supply praepositi moved out into the city before the horses cooled in the stables. Armed with measuring rods and wax slates, they broke municipal seals on the riverfront horrea, tallied the transport pens, and emptied every district strongbox onto the counting tables.
 Late that night, they laid the true counts across the cedar desk in the praetorium hall: a fraction of the wheat demanded for winter quarters--much of it water-stained and musty--a thin string of draft horses, and a few dozen pounds of silver where hundreds had been ordered.
 Along the opposite wall stood the men who had overseen the province and the depot since summer--governor, billeting officers, treasury agents, and town magistrates--rigid and mute under the oil lamps. Maximinus looked once from the tally board to the sweating row of officials, then turned to the prefect of his guard with a single clipped order. Before sunrise, every man in that room sat under armed arrest, stripped of office and entered onto the confiscation rolls, his family estates and private chests seized to answer for the shortfall.

@@ -1,12 +1,39 @@
-NARRATOR
+NARRATOR:
+CENT’S INSENSIBILITY.
+A NOVELLA.
+IN THREE HOURS.
+ATTEMPTED BY A SCOTSMAN.
+
+When you’ve been in the voice-over game as long as I have, you learn not to look a proper story in the mouth. A fair stretch of my working life has gone on corporate training films, railway announcements, and the sort of technical brochures that make a grown man stare thoughtfully at the kettle. You pay the bills, you keep the timbre smooth, and you wait for something with a bit of teeth.
+
+So when my agent rang about a four-book series of historical thrillers, I didn’t hesitate. Four books is a grand bit of steady work—enough to take the edge off a Scottish winter, for a start. They were fiction, set along the Roman frontier in the third century: dark forests, miserable weather, crumbling watchtowers, and a small band of decidedly capable women making life thoroughly awkward for the empire. As a Scot, I found myself quietly cheering for the general sentiment before I’d even finished the synopsis.
+
+I did my homework properly, as you do. Read through the opening manuscript, marked up the tricky bits, and spent a slightly cross-eyed Sunday afternoon working through the author’s pronunciation guide. Greek, Latin, Dacian, Sarmatian, Old Norse, Germanic—the lot. Whoever put the cast together certainly didn’t believe in keeping things simple for the poor sod in the booth. There was even a Caledonian name tucked in near the middle, which felt like a small kindness, though I still double-checked the stress on it out of habit.
+
+I arrived at the studio in good time, pleased with the weather, pleased with the coffee I’d picked up on the way in, and very pleased with the booth itself. It was warm, bright, and properly quiet behind its thick glass window—the sort of room that absorbs the outside world the moment the door swings shut. Cream walls lined with oak-framed panels of dark felt, broken by two grey doors, three heavy leather sofas, and a cluster of spare microphone stands racked in the corner. I’d dressed sensibly for condenser work too: a blue shirt under a buttoned dark tartan waistcoat, and brown wool trousers. No stiff nylon rustling every time I breathed, and comfortable enough for a long afternoon on my feet.
+
+My tablet went onto the sturdy oak standing desk, the printed manuscript onto the wooden bookstand, a bottle of still water close to hand—no sparkling, not unless you want your afternoon sounding like a drainpipe. I settled the over-ear headphones over my ears, adjusted the pop filter beneath the suspended condenser mic until it sat just right, and gave myself a quiet moment to enjoy the hush. Nothing left to do now but clear the throat, catch the rhythm, and get Book One underway.
+
+Through the thick glass in front of me, the young engineer behind the mixing console raised a thumb, tapped a button on his desk, and the red light above the window blinked on.
+
+I took a slow sip of water, set the bottle back on the left corner of my oak desk beside the tablet, and leaned in toward the pop filter.
+
 The Fall of Lorch
-When Rome was hamstrung in two thirty-three AD
+When Rome was Hamstrung in two thirty-three AD
 
 <throat-clearing> The first chapter is called The Lion.
 Sand kicked up as Thana and Toria closed the distance...
 
 TORIA
-<snort> That's nonsense! That sand was so sodden with blood by that time of the afternoon that it didn't kick up. If it wasn't caked hard and black, it was still slippery.
+<snort> That's nonsense!
+
+NARRATOR
+One of the grey doors behind me swung open hard enough to rattle the latch. I froze with one hand hovering over the manuscript, headphones clamping my ears, and whipped my head round. Three women in bronze and leather armour were marching straight across my beige carpet as if they owned the lease.
+
+The one in the lead—sun-bronzed, fierce-eyed, with a nasty curved falcata slapping against her hip—had her hand raised in sharp objection. A pace behind her came a taller woman in a bronze cuirass and greaves, wearing the sort of cool, faintly amused smirk you normally only see on barristers and cats. Trailing quietly at the rear was a third in a red tunic under her breastplate, a Roman gladius scabbarded at her side and not a flicker of expression on her face.
+
+TORIA
+That sand was so sodden with blood by that time of the afternoon that it didn't kick up. If it wasn't caked hard and black, it was still slippery.
 
 THANA
 Not quite, you could kick it up if you wanted to, <chuckle> but my mission that afternoon was to kill you.
@@ -16,6 +43,11 @@ You wouldn't have had a chance.
 
 THANA
 You're quite right there. No chance I'd waste my time killing you when the lion came stalking in.
+
+NARRATOR
+I looked from one armed woman to the next, then helplessly through the glass at the control room. My engineer had both hands frozen half-way to the talkback switch, his jaw hanging slightly open. Before I could even open my mouth to ask what sort of bizarre promotional stunt my agent had failed to mention, I was eased firmly out from behind my own standing desk—not shoved, exactly, just quietly crowded aside by bronze-clad shoulders until I found myself backing toward the racked microphone stands in the corner, my headphones dragged down around my neck and my hands spread in helpless protest. Up above the glass, the little red recording light hadn’t blinked off once.
+
+Nobody paid me the slightest attention. The quiet one in the red tunic drifted away to the heavy brown leather sofa beneath the wall panels, stretched out with her ankles crossed, and propped her sheathed gladius against the cushion beside her knee, watching in total silence. The one called Thana planted herself squarely in the empty space behind my oak desk, resting both hands on the wood like she’d paid the studio fee, while Toria took up post beside my tablet and my bottle of water, gesturing as she picked up the thread.
 
 TORIA
 (tense)
@@ -185,6 +217,11 @@ We had the angle. At the bend, the lip of the gully was barely ten paces from th
 TIGRATAVA
 You were standing in the wrong wind. They would have smelled you before they saw you.
 
+NARRATOR
+The grey door had swung open a second time. Stepping smoothly over the threshold was a fourth woman, long dark hair hanging loose around her shoulders. She wore a lamellar cuirass of hardened leather plates edged in bronze, embossed with round medallions at the chest, shoulders, and belt, over dark trousers and tall leather boots. A quiver—a gorytos, I remembered frantically from my Sunday pronunciation list—hung at her left hip with a composite recurve bow and fletched arrows inside, balanced by a long sword at her right.
+
+Every head in the booth turned at once. Toria twisted around from the corner of the desk with one hand dropping near her falcata; Thana looked sharply over her shoulder; even Tacita turned her head from the sofa. Over by the mic stands, I threw both hands out again in silent exasperation, trying to catch the engineer’s eye across the glass. He just sank an inch lower behind his console.
+
 TORIA
 (offended)
 Nobody sneaks up on me!
@@ -292,6 +329,11 @@ So we walked up on her. Four of us, leads in hand, four Roman mounts blowing ste
 TIATA
 It wasn't for want of caring. I wanted the next one to see him.
 
+NARRATOR
+The grey door had opened a third time. Standing on the threshold with one hand still resting on the handle was a fifth woman—tall and broad-shouldered, wearing a fitted leather cuirass over a dark green tunic, close-fitting trousers, and tall leather boots. A heavy fur mantle hung across her shoulders, and rising behind her left shoulder was the long, forward-curving steel of a two-handed falx. Long wavy hair framed a face that showed not the faintest flicker of surprise at finding four armed women and an audiobook narrator in a carpeted recording booth.
+
+Every head snapped toward the door—Toria spun around beside the desk, Tigratavā and Thana turned from behind it, and even Tacita looked up from her cushions. As for me—having finally given up standing guard over a rack of dead steel when Tigratavā shut the door earlier, and wandered over to sit heavily on an empty leather sofa with the headphones still dangling round my collar—I scrambled right back up off my cushions, staring open-mouthed at that curved scythe clearing the doorframe. One twitch of that thing and it would take out a studio ceiling light and half a diffuser panel without slowing down.
+
 TORIA
 (angry)
 You said it with that flat, arrogant bite, just like you did then. My hand went straight to the falcata on my hip. Nobody sneers at me on a frontier track, Dacian or Roman. I had half a mind to clear the road myself—
@@ -307,6 +349,11 @@ Tacita knew what that forward blade does. A falx doesn't slice like an arming sw
 
 TIATA
 You're not wrong.
+
+NARRATOR
+She let the door swing shut behind her, crossed the carpet, and sat down on the near end of the leather sofa beside Tacita, resting her hands easily in front of her while the fur mantle and that terrifying scythe settled behind her shoulder as casually as an umbrella. I sank back down onto my own cushions, leaned my elbows on my knees, and buried my face completely in both hands. I didn’t want to look at any of them anymore; I just wanted to be back doing a training video on workplace ladder safety.
+
+From there, as my engineer filled me in later when I asked what I’d missed with my face buried in my knuckles, Toria turned back toward Tiata and the desk.
 
 TORIA
 I barely cooled off, but I managed to introduce myself civilly, and said we were headed north, and that you were welcome to ride with us if you've a mind to.
@@ -346,7 +393,7 @@ THANA
 Yeah. <pause> That's when the history came tumbling out. I said I wasn't born to a cage. My family had standing—not wealth, but standing, in a town on the coast that many thought too small for pirates to bother with. <exhale> We were wrong about that. I was fourteen. They didn't take the town. A dozen men came ashore at night, took what they could carry that breathed, and were gone before anyone could raise an alarm.
 
 TIATA
-I asked if you'd been taken to the market at Thessalonica, but you said it was somewhere smaller.
+I asked if you'd been taken to the market at Thessaloniki, but you said it was somewhere smaller.
 
 THANA
 It didn't matter. What mattered was that the man who bought me didn't buy me for my arms or my back. He watched me for one day and he told his overseer I'd last longer than the fighters twice my size, because I wasn't going to make the mistake of fighting fair. <bitter chuckle> He was right. Eleven bouts. Eleven women who thought strength was the only thing that mattered in that sand, and eleven times I let them believe it right up until it killed them.
@@ -515,6 +562,9 @@ THANA
 (disgusted)
 Sold by your own blood to settle a Roman tax ledger. And tossed into Servius's kennels because a daughter wasn't worth the silver.
 
+NARRATOR
+When Tacita had cleared her throat and spoken, the room had gone so dead still I’d actually lifted my head out of my hands to look. For a heartbeat after Thana finished, the studio stayed utterly silent again, save for the faint electrical hum of the ceiling lights. I put my face straight back into my hands.
+
 TIATA
 By the next sunrise, we were done bleeding surveyors. You wanted to make the empire flinch—that meant striking a place where Rome actually kept its iron. Northwest of the boundary stones, a frontier watch station tucked in the timber.
 
@@ -581,6 +631,9 @@ TOVE
 (teasing)
 <laugh> And you sat on a dead spruce trunk for a full hour watching me cut pork!
 
+NARRATOR
+I jerked upright on the sofa, throwing both hands out in fresh alarm as the other grey door swung wide and a sixth woman strode briskly past me across the threshold. She was tall and broad-shouldered, with fair hair falling past a wolf-fur collar over riveted, quilted dark leather, a wide belt cinched at her waist, dark trousers, tall boots, and a heavy hand axe hanging at her hip. Every woman in the room turned toward her as she kept right on laughing.
+
 TIGRATAVA
 (defensive)
 I was reading the perimeter. A lone woman carving up three hundred pounds of meat in the middle of Gothic territory is either bait for an ambush or someone looking to die. You didn't look up once. I thought either you hadn't noticed me—unlikely—or you'd decided one watcher in the boughs wasn't worth spoiling dinner over.
@@ -596,7 +649,7 @@ TOVE
 I told you straight, You've been standing in my tree line for over an hour. I was starting to wonder if I'd have to finish this boar alone.
 
 THANA
-Best roasted pork I'd tasted since Thessalonica. Crackling skin, grease dripping into the embers, and she kept tossing the prime cuts straight into our laps before we even asked.
+Best roasted pork I'd tasted since Thessaloniki. Crackling skin, grease dripping into the embers, and she kept tossing the prime cuts straight into our laps before we even asked.
 
 TORIA
 And laughing the whole time! Thana made one of her dry, sour comments about dead Romans, and Tove almost choked on her cider laughing. I didn't know whether to hug her or draw a blade on her.
@@ -722,6 +775,11 @@ That told us everything we needed to know. The stone was gone. The grand gates w
 
 THILDA
 I was scouting south along the Upper Germanic Leemess when I came upon the breach in the split oak.
+
+NARRATOR
+The grey door had opened again. By that point I’d pulled both feet up onto the leather cushions, curled my knees tight, and given up even trying to watch—only the steady rustle of leather and iron left me feeling as though my nice, soundproof booth had shrunk to the size of a wardrobe. I tipped sideways onto the cushions and buried my face against my bent arm as a seventh woman walked past me into the booth. Later, when my engineer filled me in—along with what little I caught peeking out through my sleeve—I got the measure of her: unhurried steadiness, tall and broad-shouldered, fair hair falling past side braids over a fur-trimmed cuirass of layered dark leather, with a long spatha sheathed at her hip. The six women turned toward her as she stepped onto the carpet.
+
+THILDA
 I'd seen plenty of breaches before. I'd seen scores of Alemanni warriors charge out of the spruce with battle-axes and pitch brands, screaming, taking javelins in the chest, relying on raw numbers to pull down twenty paces of sharpened palisade. But in the old days, Rome had the gap stopped and guarded before the smoke cleared, and fresh oak driven within a week.
 
 THANA
@@ -741,6 +799,11 @@ Our mounts.
 
 THILDA
 Your mounts. Shod cavalry iron heading deep into the forest where no Roman unit had any business riding alone. I followed those hoofprints through the pines until I crested a rise and saw a thin thread of blue smoke curling up three ridges back.
+
+NARRATOR
+I heard footsteps cross the carpet toward the desk, the soft click of a latch, and the general shuffle of seven armed women closing in around my oak lectern. Warmth, fatigue, and sheer sensory overload finally caught up with me. Curled tight on the sofa with my headphones still clamped over my ears—which did absolutely nothing to block out seven voices in a live acoustic box, only muffled them into a low, rhythmic rumble—I actually drifted off to sleep.
+
+To be fair to myself, I’d been up since six, and a man’s nerves can only take so many broadswords before the brain simply pulls the blinds down. Everything from there until just before Chapter Fifteen my engineer—bless his terrified, dutiful soul—filled me in on afterward, recounting every last word and gesture he’d watched through the booth window and heard over his studio monitors while he stayed frozen at the console.
 
 TOVE
 (teasing)
@@ -988,6 +1051,12 @@ TIATA
 I didn't ask questions. I rolled onto my knees, drew the falx, and told the others, Down. All of you. Now.
 
 NARRATOR
+And right there, something inside me finally stirred. Maybe it was the urgency in Tiata’s voice bleeding through my headphones, or maybe it was just the cramp in my hip from sleeping on leather in wool trousers, but my eyes snapped open, and I sat straight up.
+
+For half a second I stared at the seven of them clustered around my oak desk, then through the glass at my engineer—who looked like he hadn’t blinked in forty minutes—and something like professional pride kicked me off the cushions. I marched straight back behind my desk and held both hands out wide to herd seven armed women clear of my lectern. Surprised into compliance for once, they gave ground—Tiata, Toria, and Tacita taking one sofa, Tigratavā settling alone on the back sofa, and Thana, Tove, and Thilda sitting along the third, with Toria resting her falcata across her knees and Tove cradling her long-hafted axe across her lap.
+
+I slipped my headphones back over my ears, squared the manuscript pages on the wooden stand, and leaned into the pop filter.
+
 Right, my turn now. Chapter fifteen - The Tigress of Lorch.
 
 TARAN
@@ -995,8 +1064,14 @@ TARAN
 <laugh> Ha! Is that what your notes call me? Probably not wrong. Forget it, I'll tell the story.
 
 NARRATOR
+The grey door had swung wide. Standing in the doorway, laughing her head off, was a tall young woman with bright red hair braided thick down her shoulders and a streak of blue war-paint across her cheek. She wore a fur-trimmed green tunic over fitted leather, twin blades strapped to her belt, and a long yew bow slung across her back. Every woman on the sofas broke into grins the moment she appeared.
+
+For half a second—even in the middle of losing my studio to an armed warband—a ridiculous spark of recognition went through me. Ah, I thought dimly. There’s my Caledonian. The one small kindness I’d spotted in the pronunciation guide on Sunday afternoon.
+
 (resigned)
 <sigh> Okay.
+
+What else was I supposed to say? She had twin daggers and a six-foot stave of yew. I pulled my headphones back down around my neck, stepped quietly out from behind my own desk, and retreated to the far corner behind Tiata’s sofa with my hands folded behind my back in silent resignation as she strode up to claim my microphone.
 
 TARAN
 (bitter)
@@ -1234,7 +1309,14 @@ TIATA
 Eight of us now. And Lorch was about to find out what it had lost.
 
 NARRATOR
+Seeing my opening, I stepped forward from the corner with both hands raised.
+
 Well, since none of you can tell this next bit, I'll have a turn.
+
+To my genuine astonishment, nobody argued. One by one, all eight of them rose and filed peacefully out through the grey door—Tiata, Tove, Thilda, Toria, Thana, Tigratavā, Tacita, and finally Taran, glancing back over her shoulder once with that yew bow slung across her back before pulling the latch shut behind them.
+
+Alone at last—save for my shell-shocked engineer staring through the glass like a man watching a conjuring trick—I reclaimed my standing desk, slipped my headphones back over my ears, and leaned eagerly toward the pop filter.
+
 Chapter nineteen - Not Possible
 
 PRAEFECTUS
@@ -1242,6 +1324,8 @@ PRAEFECTUS
 Well, it wasn't possible!
 
 NARRATOR
+Behind me, the other grey door had barely clicked shut as a grey-bearded Roman commander strode straight onto the carpet, wearing a crimson cloak over a cream tunic, gleaming silver scale armour, a leather baldric and sword belt, dark trousers, and tall leather boots.
+
 (startled)
 Hey, where did you come from?
 
@@ -1250,6 +1334,10 @@ PRAEFECTUS
 Moguntiacum. Where did you think I was?
 Let me tell the truth here.
 
+NARRATOR
+I stared at him for two seconds, glanced through the glass at my engineer—who simply lifted both hands and let them drop back onto his mixing desk in utter defeat—and slowly dragged my headphones down around my neck again. I yielded the lectern and stepped to the end of the desk while the Praefectus planted himself opposite, gesturing emphatically across the oak.
+
+PRAEFECTUS
 (defensive)
 He's about to tell you that I was clearly rattled. It's not the case. I just wanted to know numbers. I wanted to know exactly who went out on that patrol, by name, and I wanted it before I decided anything else. That is not panic. That is command. That is Disciplina.
 
@@ -1286,12 +1374,20 @@ The room went dead. Whatever is out there will keep till morning. Go to your pos
 <exhale> Or so I believed.
 
 NARRATOR
+The Praefectus retreated to one of the leather sofas and sat down heavily on the cushions, waving a tired hand toward the lectern. Taking the hint, I stepped back behind my oak desk, slipped my headphones over my ears, and drew a breath to try again.
+
 Chapter twenty - Vanished
 
 The villicus was up before the household.
 
 VILLICUS
-That wasn't unusual. Same every day. I worked through the morning's accounting—stores, staff, bread, water, the kitchen fires. And I always check the doorposts. Every morning, without fail. That Caledonian woman—Taran—she should have been standing beside her door by the time the kitchen fires were lit.
+That wasn't unusual.
+
+NARRATOR
+My neck snapped sideways as the opposite grey door swung open and a thin, stooped steward shuffled nervously onto the carpet in a plain wool tunic and a long linen apron, a small leather pouch and a ring of iron keys jingling softly at his belt. He kept his head bowed and his hands clasped tightly in front of his apron. Sighing, I lowered my headphones around my neck once more and backed quietly away toward the rear wall as the Praefectus surged up off his sofa to glare down at him.
+
+VILLICUS
+Same every day. I worked through the morning's accounting—stores, staff, bread, water, the kitchen fires. And I always check the doorposts. Every morning, without fail. That Caledonian woman—Taran—she should have been standing beside her door by the time the kitchen fires were lit.
 
 (anxious)
 I didn't think much of it at first, truly I didn't! The whole household was completely off its rhythm after that half-naked recruit came howling into the hall the night before. Nobody had slept properly. I simply thought she'd dropped five minutes behind. A domestic matter, nothing to trouble the Praefectus with.
@@ -1340,6 +1436,8 @@ Marcellus rode out with a full century.
 Hey, what's going on?
 
 NARRATOR
+Behind me, the grey door had burst open, and Toria was marching straight across the threshold with the other seven women crowding close on her heels. I flung both arms wide across the doorway in a desperate, entirely futile attempt to hold the line.
+
 (panicked)
 Stop! Toria, stop! You can't go in there.
 
@@ -1347,6 +1445,11 @@ TORIA
 (gleeful)
 I most certainly can, and I will.
 He has absolutely no idea what happened after Marcellus rode out that gate, so he can clear out and let us tell the rest of what happened. Go on, you snivelling little cur. Get out of here before we turn your brain to porridge too! GO!
+
+NARRATOR
+The villicus vanished through the door like smoke up a flue. Half a heartbeat later, the Praefectus spun on his heel and bolted out through the opposite doorway with his crimson cloak streaming out behind him.
+
+At that point I gave up even trying to stand. I collapsed heavily onto the nearest leather sofa directly behind my own desk, stretched my legs out, and let my head fall back against the cushions while the eight of them ranged themselves in a wide semicircle around the oak top—Tove and Thana to one side, Taran and Tiata facing the desk with bow and falx slung across their backs, Thilda and Tacita behind the lectern, and Tigratavā and Toria flanking the far end.
 
 THANA
 Easy, Toria. No plot spoilers.
@@ -1525,7 +1628,11 @@ TARAN
 When I slipped into the Praefectus's armoury for the daggers, I wasn't even looking for it. I thought they'd snapped it or tossed it on a cook-fire years ago. Then I looked up in the dark, and there it was—hanging on iron pegs right above his own armoury rack. Something shiny for his Raetian guests to squint at while he poured his wine. The wild woman's bow, same as the wild woman herself. I reached up, lifted it off the wall with my own two hands, and slung it across my back before I climbed that parapet. It still remembers my draw. And out by the birch, Marcellus was sitting in the dark staring straight at it.
 
 NARRATOR
+Satisfied for the moment, the women turned and began filing back out through the door, Tiata’s heavy fur mantle and falx the last to vanish into the corridor. On my sofa, I dragged myself upright—my knees cracking loud enough to worry a condenser mic—crossed stiffly to the opposite doorway, and peered out into the hall where the Praefectus was hovering nervously just beyond the threshold.
+
 Yes, it's safe to return, sir. Sorry about that last interruption.
+
+He stepped cautiously back into the booth, cleared his throat grumpily, and dropped onto a sofa as both doors clicked shut. I settled opposite him with a loose clutch of manuscript pages across my lap, my headphones still hanging uselessly round my neck.
 
 PRAEFECTUS
 (grumpy)
@@ -1555,15 +1662,19 @@ In the middle of all that screaming horseflesh and blind mud, not one soldier sp
 I stood in the middle of that bloody, trembling yard and gave the order, At first light, a party goes out. Full strength. We bring back our dead. All of them. And we do not come back inside these walls until we know that every man is accounted for.
 
 NARRATOR
+Before the Praefectus could draw another breath, I caught sight of dark shapes shifting behind the tall narrow glass strip in the left-hand grey door. Pure instinct took over—some weird, panicked studio-host reflex I hadn’t known I possessed. I bolted off the sofa, darted across the room to yank the solid right-hand door wide, and waved the Praefectus urgently through it just as the left door flew open and Toria came charging in at a dead run with Taran and Tove right on her heels. Clinging to the door handle as the commander slipped out into the corridor, I gasped:
+
 (panicked)
 Okay, quick. Use this door. They're coming in now.
+
+The latch clicked shut behind him half a heartbeat before Toria skidded to a halt beside my desk, staring furiously around an empty space where a Roman officer had been sitting two seconds earlier.
 
 TORIA
 (grumpy)
 Gone already? I was hoping to send him off with a few more striges.
 
 THANA
-Leave him be, Greek.
+Leave him be, Iberian.
 
 TIGRATAVA
 I caught the muster at first light. Too many torches flaring at the gate for an ordinary dawn shift—more men crowding the yard than yesterday, and nobody riding out ahead on point. I didn't wake the whole camp. Just slid back between the trunks and touched Tiata and Thilda on the shoulder. They're moving again, I told them. Same ground as yesterday, by the look of the column. More men this time.
@@ -1652,8 +1763,14 @@ THANA
 I wiped the tears out of my eyes and pointed at him. Better tie it to the birch again. It'll shiver itself out of its sack, otherwise.
 
 NARRATOR
+I looked down at my manuscript—or rather, at the loose sheets scattered halfway across the oak desk and sliding onto the beige carpet beneath it. My shirttail had pulled half-loose from my brown wool trousers, my neat waistcoat was twisted sideways, and I was clutching my headphones in my right fist like a cosh. Something inside me finally hit its limit.
+
+I stepped forward and stabbed one arm straight out toward the grey door.
+
 (exasperated)
 Okay, out you all go now.
+
+To my surprise, they turned toward the open doorway and started filing back out into the corridor—except Toria, who stopped short beside the microphone stand with her falcata still dangling from her hand, glaring back over her shoulder at me.
 
 TORIA
 (grumpy)
@@ -1661,6 +1778,14 @@ Hey, why do we have to go? Is the snivelling little cur having another shot?
 
 NARRATOR
 Just go... please!
+
+Toria scowled once more across the carpet, then turned on her heel and pulled the door shut behind her.
+
+Alone for five precious seconds, I let out a long breath, set my headphones down on the oak desk, and dropped onto one knee behind it to start gathering the scattered pages of my script off the floor.
+
+Before I’d salvaged three sheets, the other door swung open. The Praefectus walked back in—and this time he’d brought backup. Two Roman officers stepped onto the carpet right behind his shoulder: Centurion Rufinus, square-jawed and cropped-haired in a brown cloak over chainmail and a cream tunic, and Centurion Draco, dark-bearded in a matching cloak and mail over a mustard tunic. I froze mid-crouch with a sheet of paper pinched between my fingers, staring up at the three of them.
+
+Without so much as a by-your-leave, the Romans fanned out to the three leather sofas—the Praefectus taking one, Rufinus settling onto the centre sofa behind the desk, and Draco sitting opposite. Giving up on the microphone altogether—and honestly just glad nobody was swinging a falx at my head—I dropped onto both knees beneath the lectern and went back to shuffling loose pages off the carpet as the three officers talked right over my head.
 
 PRAEFECTUS
 I stayed in that yard the entire morning. Walking the cobbles from the gate to the praetorium, waiting for the column to return. When the gates finally swung open around midday, I was at the first rider's side before his horse stopped moving. Well? I demanded. Well? He was young, dust-caked, hollow-eyed. It took him two breaths just to understand I was speaking to him. Sir, we recovered six more of the fallen, as well as the four fallen the previous evening. The ground was— Is he among them? I asked. No, sir. Then where? I was getting desperate. We don't know, sir. We searched as far as— I almost lost my reason.
@@ -1731,11 +1856,20 @@ And say what? By Jupiter, I was exhausted. My throat felt full of ash. <exhale> 
 I looked at both my senior officers. Tell me which part of that I write down, so whoever reads it doesn't think I've lost my mind.
 
 NARRATOR
+Down on my knees under the desk, clutching a crumpled sheaf of Chapter Twenty-Five against my waistcoat, I found myself feeling a sudden, unholy rush of sympathy for the poor man. Try explaining this afternoon to my agent.
+
+I scrambled up from behind my desk with my rescued pages clutched tight against my waistcoat, smoothed my shirt roughly back down, and waited until the Praefectus and his two centurions had stepped quietly out through the door. I set the pages straight on the wooden lectern, reached for my headphones, and leaned toward the pop filter.
+
 Right, the next chapter...
 
 THANA
 (annoyed)
 Shut up, please. We're telling the story.
+
+NARRATOR
+Thana had strode straight back through the opposite doorway with the others behind her, brushing right past me to claim my desk. I let my hands drop to my sides and stepped back out of her way. What was the point of arguing?
+
+THANA
 On the first day, that fancy boy flinched at every shadow that crossed near the birch. By the fourth, he'd stopped noticing the sun moving across the sky.
 
 TORIA
@@ -1767,7 +1901,11 @@ THANA
 Tacita waited by the birch until the column's scouts were practically stepping on the ferns. One clean swipe with the gladius—sliced the ankle cord right through—and vanished into the foliage before a single Roman eye cleared the brush.
 
 NARRATOR
+I looked pointedly from Tacita to the rest of them and waved a tired hand toward the door.
+
 Go on now, you're all meant to be vanishing.
+
+To their credit, they actually obliged, filing out into the corridor and pulling the door shut behind them. Almost at once, the three Roman officers came back in through the opposite doorway and sank into the leather sofas—the Praefectus sprawling back heavily on one with an arm draped over the cushions, Draco stretching his booted legs out opposite him, and Rufinus taking the back sofa beside me. By then my studio had turned into a sort of revolving-door green room for ancient combatants. I sat holding my gathered manuscript pages on my lap while my headphones remained abandoned on the oak desk.
 
 DRACO
 I told you not to ride out yourself, Praefectus.
@@ -1800,6 +1938,13 @@ I stood up like a man made of lead while two soldiers stooped and lifted him bet
 TORIA
 (gleeful)
 We're back!
+
+NARRATOR
+Looking back over the afternoon, I only found out afterward—when my engineer told me—that Thana and Toria had been stacked up behind the narrow vertical glass slit in the left-hand grey door the entire time, watching every word through the pane. All I knew in the moment was that the door suddenly burst open and all eight women came roaring back onto the carpet, howling with laughter.
+
+The Praefectus, Rufinus, and Draco cleared out through the opposite doorway in an instant, pulling it shut behind them and leaving me pressed flat back against the closed door and wall with both palms braced against the plaster and my knees bent in wary resignation.
+
+TORIA
 Oh, and we were watching! The second the last terrified legionary stumbled out of earshot down that track, <laugh> I thought I was going to split my ribs laughing!
 
 THANA
@@ -1850,12 +1995,22 @@ TIATA
 I let them run it out before I spoke. It was good to hear them laugh—good to let the tension bleed off after a week in cold wet timber. All of that is true, I said, and exactly how we meant it to be. But Rome doesn't fall down because of one shattered century, or one broken centurion, or one dispatch a Praefectus can't bring himself to write straight. Empires rot from years of it. Done over and over, by people they never thought worth watching. <short pause> Tonight was one more weight stacked onto the pile. There'll be others before we're done.
 
 NARRATOR
+When the booth cleared again for half a minute, I dragged myself back up to my oak standing desk, slipped the headphones back over my ears, and planted both palms on the wood. Hope springs eternal in this business, even when it clearly shouldn’t.
+
 Right. Let's jump north and west a bit—up to Moguntiacum. Chapter twenty-eight.
 
 Priscus had been cornicularius for six years.
 
 PRISCUS
-<sigh> It was closer to seven by then. Sitting at the same ink-stained oak table, wading through the same miserable mountains of papyrus. That morning started like any other. A requisition for boiled tent leather. A petty squabble from Nida over short-changed wheat measures. Two cavalry decurions writing three-page letters calling each other thieves over a single horse neither of them had actually paid for.
+<sigh> It was closer to seven by then.
+
+NARRATOR
+Two new men had materialised right at my elbows: Priscus, weathered and sandy-haired in a plain tunic and dark cloak pinned at the shoulder with a leather pouch at his belt; and Cassius, young and curly-haired in a cream tunic trimmed with twin purple stripes and a crimson sash and cloak.
+
+I didn’t jump. I didn’t shout. I just stared straight ahead through the glass at my poor engineer—who raised his coffee mug an inch in silent commiseration—kept my face completely deadpan, and let them get on with it.
+
+PRISCUS
+Sitting at the same ink-stained oak table, wading through the same miserable mountains of papyrus. That morning started like any other. A requisition for boiled tent leather. A petty squabble from Nida over short-changed wheat measures. Two cavalry decurions writing three-page letters calling each other thieves over a single horse neither of them had actually paid for.
 
 And tucked underneath all that clutter sat a thick stack of frontier reports tied tight with hemp cord. I'd been putting it off since sunrise. You cut that cord, and it's all the same thing off the Leemess—fort after fort bleeding out, Alemanni war bands smashing palisades at will. I sliced the string and read them down the pile. Men dead, exact figures inked in the margins. Ground lost, or held at a cost some centurion wanted noted for his pension. Half of them begged for fresh grain. The other half begged for men. A few didn't beg for anything—just wanted the dead written down before someone forgot they existed.
 
@@ -1920,6 +2075,9 @@ If it were some green boy cracking after a bad skirmish, I'd throw this in the b
 PRISCUS
 So I took the dispatches in to Ligarius.
 
+NARRATOR
+A third Roman stepped quietly behind the desk—a lean, sharp-eyed man in a hooded brown travelling cloak with no armour showing beneath it. At the sight of yet another third-century bureaucrat invading my workstation, I pulled off my headphones, folded my arms flat across the oak top, and laid my forehead straight down between my wrists as they talked on over my bowed head.
+
 LIGARIUS
 As a beneficiarius, I didn't take orders from a fort centurion. I answered straight to the governor's office, and rode wherever the ink pointed. Some months I sat idle sharpening reeds; other months I was in the saddle before dawn because someone's numbers didn't add up. I'd worked that position in three provinces before Germania Superior. My reports had put two officers in front of courts-martial. Usually, though, it's dull mud—a quartermaster skimming barley sacks, or a roadside killing blamed on bandits that turns out to be two drunken legionaries arguing over dice. Early autumn, Priscus walked into my chamber carrying two sheets of papyrus.
 
@@ -1949,6 +2107,9 @@ I packed both dispatches in my leather case and rode out the next morning. Alone
 
 When Lorch finally sat in front of me, it didn't look like a garrison under siege. Walls intact. Ditch clean. Gate manned. Nothing about those grey stones hinted at two butchered patrols, a vanished household slave, or a mute centurion. Yet when I reined up at the gate to give my name, the sentry didn't even run through the checklist—who I served, where I rode from, how long I meant to stay. He barely glanced at my belt seal. Just waved me through the arch while his eyes stayed glued to the dark line of trees west of the fort.
 
+NARRATOR
+I lifted my head just far enough to prop my chin miserably in both hands above my abandoned headphones. Behind me, Priscus and Cassius turned and filed out through the open door. As they left, the Praefectus stepped back into the room past them while Ligarius moved over to stand near the far wall.
+
 PRAEFECTUS
 (weary)
 I received him the minute his boots hit the praetorium flags. Why pretend? Most commanders treat a governor's investigator like a hangman before he opens his satchel. I was past pride. You've read the dispatches? I asked him.
@@ -1960,8 +2121,14 @@ PRAEFECTUS
 <exhale> So you already knew most of it. Ask what you need, I said. I've nothing left to hide.
 
 NARRATOR
+Behind the glass strip in the opposite door, something moved. I pushed myself off my elbows, hurried over to the solid door, and held it open with an anxious glance across the carpet.
+
 (anxious)
 But I think you'd better hide now, sir.
+
+Ligarius and the Praefectus slipped out and pulled the latch shut just as all eight women returned from the opposite side. They fanned straight out across all three leather sofas—Tiata, Toria, and Tacita taking one, Taran and Tigratavā settling onto the back cushions with Taran’s yew bow propped against the wall beside the doorway, and Thana, Tove, and Thilda stretching out along the third with axe and spatha resting near their boots.
+
+Out of sofas and out of energy, I gave up entirely and sat down cross-legged on the beige carpet right in front of my own oak desk, bracing myself back on my palms to look up at them.
 
 TIGRATAVA
 I'd watched that gate from the same pine ridge for eleven straight mornings. Always the dawn hour—that's when night sentries get sloppy and cold. Mostly, nothing changed. Same lone guards pacing the parapet, same thin curls of kitchen smoke, and still not a single boot stepping onto the western road.
@@ -1993,8 +2160,14 @@ TARAN
 All right, we'll go, but we'll be back. Just like Tiata said.
 
 NARRATOR
+She grinned playfully across the back cushions, scooped up her yew bow, and stood as the women pushed themselves off the sofas to file out through the door. Flustered, I waved vaguely back toward my lectern as the Romans stepped inside.
+
 (flustered)
 <sigh> Sorry, sir. Proceed.
+
+That was the exact moment I officially stopped pretending I was running a professional voice-over session. I hauled myself off the carpet, unbuttoned my Black Watch waistcoat, draped it neatly over the lower wooden crossbar of my oak desk beside my dangling headphones, popped my top shirt button, kicked off both brown leather brogues beside the cushions, and slumped sideways onto a sofa with my dishevelled head resting against the arm.
+
+Behind the desk, Ligarius stepped up to my microphone with quiet authority, gesturing across the oak toward the Praefectus on the opposite sofa and Rufinus standing nearby.
 
 LIGARIUS
 I spent my first day at Lorch taking testimony, and that included spending time with Marcellus himself.
@@ -2076,6 +2249,9 @@ I left out the one thing I couldn't bring myself to set to wax—that eight wome
 TARAN
 (excited)
 We're back again! Look out!
+
+NARRATOR
+She marched back in through one door as the three Romans cleared out through the other. I didn’t even bother opening my eyes. With my waistcoat and headphones still draped over the crossbar of the oak desk and my collar undone, I stayed slumped sideways on the cushions while—as my engineer told me afterward—all eight of them ranged themselves back around the standing desk: Tiata and Tacita to one side, Toria gesturing beside the tablet, Tigratavā and Thana behind the lectern, and Tove, Taran, and Thilda flanking the far end. Floating somewhere halfway between sheer exhaustion and a light doze, I let them talk right over me.
 
 THILDA
 I held the ridge above Lorch's west gate the morning after the outsider rode in. Nothing stirred until mid-morning, when the gate opened and an escort marched out—four men on foot, one centurion, and the stranger Tigratavā had spotted the day before. No horses, no haste. Just a steady walking pace, aimed straight at the old ambush site. I slid down off the ridge and was back in camp within half an hour. I kept it plain, There's an escort heading this way. Four foot soldiers, one centurion and the stranger.
@@ -2193,6 +2369,9 @@ They walked right around the corner into a wall of wood and iron. Thilda planted
 TARAN
 Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaarrgh!!!
 
+NARRATOR
+Right next to the desk—as my engineer told me later—Taran had dropped abruptly into a fighting crouch, clenched both fists, and let rip at the absolute top of her lungs. The acoustic panels rattled in their oak frames. Through the control-room glass—as I saw half a second later—every meter on the console slammed violently into the red while my engineer threw both hands over his ears. As for me, I launched clean off that leather sofa into mid-air, wild-haired, eyes wide as dinner plates, both arms flailing out in sheer animal terror while every other woman in the room burst out laughing. Tiata alone flinched sharply, sucking in a breath.
+
 TIATA
 (startled)
 <sharp intake> Did you have to do that again? You make me jump every time you do it.
@@ -2253,9 +2432,13 @@ THANA
 He would have barely finished passing on our regards.
 
 TIATA
-I looked around the circle at all eight faces in the firelight before I voiced my thoughts. <short pause> I wondered how soon their visitor would be leaving, because there wasn't a side of that fort he could trust.
+I looked around the circle at all the faces in the firelight before I voiced my thoughts. <short pause> I wondered how soon their visitor would be leaving, because there wasn't a side of that fort he could trust.
 
 NARRATOR
+My heart still hammering against my ribs from Taran’s banshee impression, I watched the eight of them file out through the door. Standing behind my oak desk in my dark wool socks—my brogues still kicked off neatly by the sofa, my hair standing straight up on end, and my shirt untucked—I flipped frantically through the pages on the wooden stand while my waistcoat and headphones dangled down by my shins.
+
+The opposite door opened and closed quietly behind Ligarius, the Praefectus, and Rufinus. The Praefectus and his centurion settled side by side onto an empty sofa, while Ligarius stood watching near the doorway.
+
 <throat-clearing> Right, moving on. Where were we? Oh yes, go on.
 
 LIGARIUS
@@ -2312,8 +2495,14 @@ LIGARIUS
 Exactly. Before sunrise the following day.
 
 NARRATOR
+As the three Romans slipped out through the solid grey door, I hurried to shove my brown brogues back onto my feet—no time for laces, shirt still hanging loose over my wool trousers, and my hair probably looking like I’d stuck a finger in a wall socket—and offered one desperate attempt at reassurance as the opposite latch clicked.
+
 (nervous)
-It's okay, it's just Tove, and she hasn't got her axe. Yes, the others are coming.
+It's okay, it's just Tove, and she hasn't got her axe.
+
+Then the rest of the eight crowded right in behind her, steel and leather filling the doorframe, and my smile crumpled.
+
+Yes, the others are coming.
 
 TOVE
 (excited)
@@ -2371,7 +2560,17 @@ I drew a heavy trilobate head, took aim at a torch wedged above the hay, and loo
 
 TARAN
 (gleeful)
-I wasn't going to let her have all the fun. My first arrow grazed off stone—sparks flying—so I adjusted a finger's width and split the next pine brand right off the granary rail! We worked steadily in the dark until five blazing torch-heads had dropped into the courtyard. One died in packed mud; the other four found dry straw and kindling.
+I wasn't going to let her have all the fun.
+
+NARRATOR
+Before I could even lift a finger to ask her not to do anything foolish near fifty thousand pounds’ worth of studio equipment, she stepped out in front of my oak desk while the others formed a loose crescent around her, unslung that yew bow off her shoulder, nocked a red-fletched arrow, drew the string smoothly to her cheek—and loosed straight across the booth.
+
+The shaft whipped six inches over my wooden lectern and buried itself with a violent thunk into the slatted oak diffuser panel on the back wall, barely a foot above my crown. Across the control-room glass, my poor engineer disappeared clean beneath his mixing console.
+
+I froze dead still behind the desk, hands clasped meekly in front of my untucked shirt, staring straight ahead and not even daring to blink while Thana and Toria grinned like alley cats, Thilda folded her arms calmly, and Tacita stood watching with hands on her hips.
+
+TARAN
+My first arrow grazed off stone—sparks flying—so I adjusted a finger's width and split the next pine brand right off the granary rail! We worked steadily in the dark until five blazing torch-heads had dropped into the courtyard. One died in packed mud; the other four found dry straw and kindling.
 
 TIGRATAVA
 Then we shifted round to the north-west ridge and did it again. Two more trilobate shafts from me, one clean hit from Taran—three more burning brands plummeting straight down onto dry timber and bedding. Within five breaths, the whole roof of the cavalry stables bloomed orange.
@@ -2381,8 +2580,12 @@ TARAN
 Then we slipped back to a ridge where we could watch both the fort and the road the column had taken, sat in the heather, and waited for the show.
 
 NARRATOR
+Once the eight of them had filed back out through the door—leaving Taran’s red-fletched arrow sticking cheerfully out of the oak slats behind me—I hurried over to the opposite doorway and whispered anxiously into the corridor.
+
 (anxious)
 Shh... Yes, I know it was nasty, but they've gone, so you can come through.
+
+Draco and the Praefectus stepped gingerly back into the booth and settled side by side onto a sofa. Feeling every single year of my age in my knees, I wandered back and slumped onto the rear leather cushions directly beneath that arrow, letting my head loll sideways against the padding while my waistcoat and headphones stayed hanging from the crossbar of the desk in front of me.
 
 DRACO
 Right, so I barred the gate behind the Praefectus's column and expected an easy morning. Hold the walls, wait for a messenger. The yard settled down quickly once the dust blew clear—bakers at the ovens, quartermasters at the stores. I walked the parapet end to end once, then stepped into the record room to go through the week's tallies with the clerk.
@@ -2415,6 +2618,9 @@ TARAN
 (gleeful)
 <laugh> We were roaring too—roaring with laughter.
 
+NARRATOR
+The grey door across the booth had eased open just wide enough for Taran to poke her bright red head and cheeky grin around the frame.
+
 PRAEFECTUS
 (exasperated)
 Do they have to interrupt all the time?
@@ -2422,6 +2628,8 @@ Do they have to interrupt all the time?
 NARRATOR
 (exasperated)
 <sigh> I'm sorry, sir. I have no control over them.
+
+Both grey doors stood wide open now. Behind the Praefectus and Draco on their sofa, Rufinus and Ligarius stood just inside the doorway; across the carpet, Toria, Tove, Thana, Thilda, Tigratavā, and Tiata crowded into the opposite doorway behind Taran. From my vantage point under the oak slats, it looked for all the world like a third-century standoff about to erupt over my beige carpet.
 
 THANA
 We didn't interrupt your little game of pin-the-tail-on-the-donkey that day.
@@ -2451,6 +2659,8 @@ It was a bit nasty. I felt a bit sorry for those horses.
 NARRATOR
 (flustered)
 All right, off you go... Sorry Toria. Ah, yes, at your leisure.
+
+The women drew back just beyond the threshold, giving the Romans the floor one last time.
 
 PRAEFECTUS
 (exhausted)
@@ -2495,6 +2705,8 @@ NARRATOR
 (pleading)
 Please Toria... please don't ruin the end of the story.
 
+Without another word, the four Romans turned and filed quietly out into the corridor. The women drifted back into the room as the door clicked shut behind them.
+
 THILDA
 We stayed on that ridge all afternoon, watching the fires eat what was left while Roman soldiers scrambled to load wagons outside the gate. It was obvious they'd decided they weren't staying.
 
@@ -2505,7 +2717,7 @@ TORIA
 I just rested my bound arm against my ribs and grinned down at the road. That's the end of that garrison, I gloated.
 
 TIGRATAVA
-What was left of it.
+What's left of it.
 
 THANA
 I still remember folding my arms across my chest, smiling down at the smoke, and saying, We didn't take that fort.
@@ -2530,6 +2742,8 @@ TACITA
 Let it burn. <short pause> Let all of Rome burn.
 
 NARRATOR
+I hauled myself stiffly up off the back sofa, snatched my crumpled tartan waistcoat off the crossbar and slung it over my left shoulder like a damp dishcloth, jammed my headphones crookedly back over my tousled hair, and bent over the wooden bookstand. All eight of them crowded right up around my oak desk, peering over my pages and flanking me on both sides like critics at a dress rehearsal.
+
 <exhale> Right. The story's done, everyone's still breathing—mostly—and before we close the book, here is the Historical Note. Female gladiators were a genuine feature...
 
 THANA
@@ -2647,9 +2861,13 @@ Wait—our own profiles? Without you making stuff up about us?
 NARRATOR
 Every last word of it, yours. Now leave!
 
+When both grey doors clicked shut behind the last of them, the booth fell dead quiet. Alone under the warm ceiling lights—save for Taran’s red-fletched arrow still protruding from the oak slats behind me—I sagged over my standing desk, rested my forehead on one fist, and gripped a pen in the other as I tried to steady my breath.
+
 <exhale> Thank you. To repeat cleanly, without commentary,
 
 Female gladiators were a genuine feature of the Roman arena, recorded by historians such as Tacita, Thana, and ...
+
+I stopped dead. Staring down at the page I had just misread aloud, I let out a long, defeated sigh and set my pen gently beside the manuscript.
 
 (defeated)
 <sigh> I give up. I can't do it. They're too hard to manage.
@@ -2659,8 +2877,14 @@ TORIA
 Can we come back in now?
 
 NARRATOR
+I pulled my crooked headphones off my head, dropped them onto the oak desk, and walked straight out of the booth.
+
 (defeated)
 Do whatever you like, I'm going.
+
+I walked straight down the short corridor and pushed through the door into the control room, where my engineer—white as skimmed milk, clutching a stone-cold mug of tea—was still sitting frozen behind the mixing console. Without saying a word, I collapsed into the spare swivel chair beside him, and together we stared straight back through the thick glass window into the booth while the near-field monitors crackled to life above our heads.
+
+Through the pane, all eight women filed cheerfully back in and claimed the three leather sofas—Tiata, Toria, and Tacita along one sofa, Taran and Tigratavā on the back cushions beneath the arrow, and Thana, Tove, and Thilda stretching out along the third—leaving my oak desk and suspended microphone standing abandoned at the centre of the room.
 
 TORIA
 (excited)
@@ -2750,7 +2974,13 @@ THANA
 You make yourself sound very noble. Don't forget to tell them how you like bossing seven other killers around while calling it listening.
 
 TIATA
-I listen because Tigratavā reads ground better than I do, Thana sees how a fight ends, and Tove knows when a camp needs moving before the rest of us feel the itch. Calling it command doesn't make it wiser. When the talking stops... Thank you.
+I listen because Tigratavā reads ground better than I do, Thana sees how a fight ends, and Tove knows when a camp needs moving before the rest of us feel the itch. Calling it command doesn't make it wiser. When the talking stops... 
+
+NARRATOR 
+Thana opened her mouth for another retort, caught Tacita’s flat stare from across the booth, and shut it again.
+
+TIATA 
+Thank you.
 
 I carry a two-handed falx—built to hook a Roman shield rim and take the arm behind it—and that's it.
 
@@ -2805,3 +3035,12 @@ Don't worry. We've got a whole sequel ahead of us, and you heard the Narrator—
 
 THANA
 Come on, then. Let's leave the clerk to lock up his inkpot. There are still plenty of Roman roads between here and Moguntiacum.
+
+NARRATOR
+Through the glass, the two of us watched them file back toward the grey door. Right at the threshold, Taran paused, turned back toward the slatted oak panel on the back wall, reached up with both hands, and yanked her broadhead arrow clean out of the wood—leaving a jagged, splintered hole staring straight back at us through the booth window.
+
+The door clicked shut, and the room went completely silent again.
+
+My engineer slowly turned his head to look at me. Neither of us spoke for a long time. Above the glass, the red recording light was still blinking steadily away.
+
+Right, I said eventually, reaching down to rub my aching knees. You can turn that off now, lad. And when my agent rings about Book Two—tell him I’m checking the clause on hazard pay.
