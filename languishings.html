@@ -463,7 +463,117 @@
   border-radius: 4px;
 }
 
+  /* Series title */
+.series-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.series-title h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1.15;
+}
+
+.series-title p {
+  margin-top: 0.5rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  font-style: italic;
+  color: var(--rust);
+}
+
+    /* Title-page covers: one fixed size for all */
+    .game-tile .game-face.cover-face {
+      width: 300px;
+      height: 450px;
+      padding: 0;
+      border-radius: 0;
+    }
+
+    .cover {
+      display: block;
+      width: 300px;
+      height: 450px;
+      padding: 7px;
+      background: var(--aged);
+      border: 3px double var(--ink);
+      color: var(--ink);
+      font-family: 'IM Fell English', Georgia, serif;
+      text-align: center;
+      text-decoration: none;
+      line-height: 1.35;
+    }
+
+    .cover-inner {
+      height: 100%;
+      padding: 16px 12px;
+      border: 1px solid var(--ink);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .cover-title {
+      font-size: 25px;
+      line-height: 1.1;
+      letter-spacing: 0.04em;
+    }
+
+    .cover-title span {
+      display: block;
+    }
+
+    .cover-title .small {
+      font-size: 0.55em;
+      margin: 0.4em 0;
+    }
+
+    .cover hr {
+      width: 60%;
+      border: 0;
+      border-top: 3px double var(--ink);
+      margin: 22px 0;
+    }
+
+    .cover hr.short {
+      width: 25%;
+      border-top: 1px solid var(--ink);
+    }
+
+    .cover p {
+      letter-spacing: 0.1em;
+    }
+
+    .cover .novella {
+      font-size: 17px;
+    }
+
+    .cover .hours {
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .cover .author {
+      font-family: 'IM Fell English SC', Georgia, serif;
+      font-size: 14px;
+      letter-spacing: 0.04em;
+    }
+
+    .cover .author + .author {
+      margin-top: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .game-tile .game-face.cover-face {
+        align-self: center;
+      }
+    }
+
   </style>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
 </head>
 
@@ -475,50 +585,90 @@
     </div>
   </header>
   <section class="gallery-section fade-in">
+    <div class="series-title">
+      <h1>I Survived the Crisis of the Third Century</h1>
+      <p>from the original languishings</p>
+    </div>
+
 
     <div class="tile-grid-2">
       <div class="game-tile">
-        <div class="game-face">
-          <a href="cents-insensibility.html" target="_blank" class="tile-image-link"><img alt="cent's Insensibility" src="images/the-fall-of-lorch.webp" style="display:block; margin:0 auto 20px auto; max-width:100%; height:auto; border-radius: 4px;"/></a>
+        <div class="game-face cover-face">
+          <a href="cents-insensibility.html" target="_blank" class="cover" aria-label="Cent's Insensibility">
+            <div class="cover-inner">
+              <span class="cover-title"><span>CENT’S</span> <span>INSENSIBILITY:</span></span>
+              <hr>
+              <p class="novella">A NOVELLA.</p>
+              <p class="hours">IN THREE HOURS.</p>
+              <hr class="short">
+              <p class="author">Attempted by a Scotsman.</p>
+            </div>
+          </a>
         </div>
         <div class="tile-body">
           <p class="tile-excerpt">
           <h2>Cent's Insensibility</h2>
           </p>
-          <p class="tile-excerpt">Escaping the Byzantium arena, three former gladiatrices journey across the empire's northern frontier, uniting with fierce outcast warriors from Dacia, Sarmatia, Scandinavia, and Caledonia to form a band of eight women whose audacious campaign of psychological warfare turns a Roman garrison's own arrogance against itself, bringing down the formidable fortress of Lorch.</p>
+          <p class="tile-excerpt">When a Scottish narrator begins a historical thriller, his quiet booth passes to armed women and indignant Romans, leaving his authority in genteel ruin. Forced onto a corner sofa, the practical Scotsman hides his heartbreak over an unavailable microphone, while impulsive fighters commandeer his desk—blind to a steadier ally waiting quietly behind the glass.</p>
         </div>
       </div>
       <div class="game-tile">
-        <div class="game-face">
-          <a href="pride-and-praefectus.html" target="_blank" class="tile-image-link"><img alt="Pride and Praefectus" src="images/pride-before-limesfall.webp" style="display:block; margin:0 auto 20px auto; max-width:100%; height:auto; border-radius: 4px;"/></a>
+        <div class="game-face cover-face">
+          <a href="pride-and-praefectus.html" target="_blank" class="cover" aria-label="Pride and Praefectus">
+            <div class="cover-inner">
+              <span class="cover-title"><span>PRIDE</span> <span class="small">AND</span> <span>PRAEFECTUS:</span></span>
+              <hr>
+              <p class="novella">A NOVELLA.</p>
+              <p class="hours">IN THREE HOURS.</p>
+              <hr class="short">
+              <p class="author">Attempted by the Narrator of “Cent’s Insensibility.”</p>
+            </div>
+          </a>
         </div>
         <div class="tile-body">
           <p class="tile-excerpt">
           <h2>Pride and Praefectus</h2>
           </p>
-          <p class="tile-excerpt">Following their covert destruction of Fort Lorch, the eight rogue warrior women target the Raetian frontier, using phantom raids and sabotage to paralyze Rome's elite thousand-strong cavalry and pull down the imperial monument at Dalkingen, triggering a wave of panicked military cover-ups that sparks widespread mutiny across the empire.</p>
+          <p class="tile-excerpt">With a mortgage due and a four-book contract, the narrator faces ruin unless Book Two goes smoothly. When Roman officers crowd the booth, they bring along not only a catatonic centurion in a wheelchair, but also the pompous Praefectus Alae Marcus Aurelius Antoninus Raeticus, who overhears his introduction and takes the desk—while eight women reclaim the sofas. Convinced he can keep his dignity, the Scotsman soon learns how badly first impressions and stubborn pride can mislead.</p>
         </div>
       </div>
       <div class="game-tile">
-        <div class="game-face">
-          <a href="rime-and-perishment.html" target="_blank" class="tile-image-link"><img alt="Rime and Perishment" src="images/limesgruppe.webp" style="display:block; margin:0 auto 20px auto; max-width:100%; height:auto; border-radius: 4px;"/></a>
+        <div class="game-face cover-face">
+          <a href="rime-and-perishment.html" target="_blank" class="cover" aria-label="Rime and Perishment">
+            <div class="cover-inner">
+              <span class="cover-title"><span>RIME</span> <span class="small">AND</span> <span>PERISHMENT:</span></span>
+              <hr>
+              <p class="novella">A ROMAN REALITY NOVELLA.</p>
+              <hr class="short">
+              <p class="author">Attempted by the same Scotsman.</p>
+            </div>
+          </a>
         </div>
         <div class="tile-body">
           <p class="tile-excerpt">
           <h2>Rime and Perishment</h2>
           </p>
-          <p class="tile-excerpt">Continuing their journey east, the eight rogue warrior women wage a campaign of sabotage against Roman customs posts, and freight wagons across Noricum and Pannonia, triggering administrative paralysis that starves the Rhine legions and topples an emperor—all while Roman command frantically blames a phantom army of deserters known as the Limesgruppe.</p>
+          <p class="tile-excerpt">A reluctant Scotsman convinces himself in his soundproof booth that he can still run the session, and that murdering <em>Limesgruppe</em> as “Limes gruppy” will pass unnoticed. He goes through with it and retreats to a sofa, only to be trapped in his socks with a soaked script as eight women, customs clerks, and paranoid Roman investigators circle ever closer.</p>
         </div>
       </div>
       <div class="game-tile">
-        <div class="game-face">
-          <a href="warring-peace.html" target="_blank" class="tile-image-link"><img alt="Warring Peace" src="images/erysichthon.webp" style="display:block; margin:0 auto 20px auto; max-width:100%; height:auto; border-radius: 4px;"/></a>
+        <div class="game-face cover-face">
+          <a href="warring-peace.html" target="_blank" class="cover" aria-label="Warring Peace">
+            <div class="cover-inner">
+              <span class="cover-title"><span>WARRING</span> <span>PEACE:</span></span>
+              <hr>
+              <p class="novella">A HYSTERICAL NOVELLA.</p>
+              <hr class="short">
+              <p class="author">Translated into Chaos by a Greek and an Iberian and a Sarmatian and a Dacian and a Rugian and a German and a Caledonian and a Roman Lady</p>
+              <p class="author">And Attempted in English by the same Scotsman.</p>
+            </div>
+          </a>
         </div>
         <div class="tile-body">
           <p class="tile-excerpt">
           <h2>Warring Peace</h2>
           </p>
-          <p class="tile-excerpt"> As the new Emperor Maximinus Thrax marches forty thousand Rhine veterans to winter at Sirmium, the eight rogue warrior women turn Rome's ruthless competence against itself. Every disciplined countermeasure only deepens the gridlock—until an emperor facing empty granaries turns his starving army loose to devour his own empire.</p>
+          <p class="tile-excerpt">As the gigantic soldier-emperor, Gaius Julius Verus Maximinus (Thrax), advances on the booth, Rome’s bureaucracy moves through pompous speeches, grain tallies, and reckless lies. Following a battle-weary Scotsman, an idealistic sound engineer, and eight lively young women through an emperor’s rampage and a dead poet’s indignation, <em>Warring Peace</em> shows what becomes of a narrator’s ambitions and loyalties when the cast tears a studio apart.</p>
         </div>
       </div>
     </div>
